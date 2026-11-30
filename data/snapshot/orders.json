@@ -1396,8 +1396,8 @@
   "pdf": "/pdf/1834b0d3b5aa0976.pdf",
   "draft": true,
   "topics": [
-   "green-energy-oa",
-   "open-access"
+   "open-access",
+   "green-energy-oa"
   ],
   "significance": 4,
   "parties": [
@@ -1565,7 +1565,7 @@
   },
   "commercial": null,
   "summary": "RERC has dismissed Shree Cement's petition under Section 142 against JVVNL. Shree Cement's Jobner grinding unit has a contract demand of 7.40 MVA and a 7.08 MW behind-the-meter captive solar plant commissioned in March 2023. It asked JVVNL to reduce its contract demand to 3,540 kVA and add BESS, relying on the fourth and fifth provisos to Regulation 5(ii) of the RERC (Terms and Conditions for Green Energy Open Access) Regulations, 2025, which allow captive RE capacity up to 200% of contract demand with BESS for energy from capacity above 100%. JVVNL refused. The Commission held that the GEOA Regulations deal expressly with existing plants through the one-time conversion option in Regulation 7, so the saving clause in Regulation 31 cannot be used to bring in the 200% limit for a plant that stays under the earlier regime, where captive capacity was capped at 100% of contract demand. Read with its object, the enhanced limit is meant to encourage additional RE capacity, not to let a consumer reduce contract demand and fixed charges with no new capacity. RERC agreed that, on a plain reading, the provisos limit a behind-the-meter plant to contract demand, and noted that the petitioner had made the same suggestion in the GEOA procedure hearings (order of 12.12.2025) without disclosing it.",
-  "headline": "RERC refuses Shree Cement's bid to cut contract demand under the 200% captive limit",
+  "headline": "RERC dismisses Shree Cement's plea to reduce its contract demand under 200% captive limit",
   "reviewed_by": null,
   "approved_at": null,
   "revised_at": null,
