@@ -5038,7 +5038,7 @@
   "path": "/orders/rerc/2026/2345-2025-ff779e",
   "commission": "rerc",
   "doc_type": "order",
-  "title": "Shri. Om Agro Products",
+  "title": "Shri Om Agro Product's challenge to imposition of surrender charges and subsequent disconnections",
   "case_number": "Petition No. 2345/2025",
   "date": "2026-11-17",
   "source_url": "https://rerc.rajasthan.gov.in/rerc-user-files/office-orders",
@@ -5068,10 +5068,10 @@
     "role": "respondent"
    }
   ],
-  "issue": "Whether a wind generator that switched 0.75 MW of long-term open access capacity from captive use to sale to the discom, through an amended PPA, must pay surrender (relinquishment) charges under Regulation 14 of the RERC Open Access Regulations, 2016, when it argued that no transmission capacity was left stranded.",
-  "outcome": "The Commission held that the relinquishment charges under Regulation 14(2) are normative, so they do not depend on actual stranded capacity, and that the petitioner is liable to pay them. It directed the petitioner to deposit the balance with RVPN, beyond the 25% already required under the interim order of 30.07.2025.",
+  "issue": "Is a wind generator liable to pay relinquishment charges under Regulation 14(2) of the RERC (Terms and Conditions for Open Access) Regulations, 2016, when no transmission capacity is stranded because the capacity earlier used for captive consumption continues to be used over the same network for sale to the DISCOM?",
+  "outcome": "RERC held that the relinquishment charges under Regulation 14(2) are normative, so they do not depend on actual stranded capacity, and that the Petitioner is liable to pay them. It held that the Petitioner had admittedly not able to utilize the generated power for captive purpose at its\nunit and decided to sell it to Discom. The Petitioner, therefore, has to\nrelinquish its long term open access capacity of 0.75 MW and has not\navailed the Open Access transmission rights for the term of its\nRERC held that the Petitioner had admittedly not able to utilize the generated power for captive purpose at its unit and had decided to sell it to DISCOM, and therefore has to relinquish its LTOA capacity of 0.75 MW. It further held that the premature relinquishment of the Open Access Capacity for any justified reason, before the expiry of its stipulated period, cannot absolve the Petitioner of its statutory and contractual liabilities towards RVPN. It held that the relinquishment charges under Regulation 14(2) are normative, so they do not depend on actual stranded capacity, and that the Petitioner is liable to pay them. It directed the Petitioner to deposit the balance charges with RVPN, beyond the 25% already required under the interim order of 30.07.2025.",
   "impact": null,
-  "rating": null,
+  "rating": "low",
   "figures": [
    {
     "type": "timeline",
@@ -5187,8 +5187,8 @@
    "numbers": true
   },
   "commercial": null,
-  "summary": "Shri Om Agro Products owns a 1.5 MW wind plant. In 2013 it signed a tripartite wheeling agreement with RVPN and Suzlon Energy covering 0.75 MW for captive use. An amended PPA dated 15.07.2024 moved that 0.75 MW to sale to the discom at Rs 2.44/kWh. RVPN then demanded Rs 15,86,864 in surrender charges under Regulation 14 of the RERC Open Access Regulations, 2016. When the petitioner did not pay, RVPN had the plant disconnected on 28.05.2025. The petitioner argued that these charges compensate only for stranded capacity, and that none existed because the discom now used the same transmission system. The Commission held that Regulation 14(2) sets the charges on a normative basis: 66% of transmission and wheeling charges, for at most three years. Actual stranded capacity therefore need not be shown, and the Commission added that it cannot be assessed with certainty in a meshed network. It read stranded capacity as relinquished capacity and held that the sale to the discom did not waive the liability. It had earlier ordered reconnection on deposit of 25% of the charges, and it now directed the petitioner to pay the balance. The order does not separately rule on the disconnection or the compensation claim.",
-  "headline": "Wind generator moving captive power to discom sale must pay RVPN relinquishment charges",
+  "summary": "Shri Om Agro Products (Petitioner) owns a 1.5 MW wind power plant. On 28.03.2013, the Petitioner executed a Tripartite Wheeling Agreement with RVPN and Suzlon Energy Limited for wheeling 0.75 MW for captive use. On 15.07.2024, the Power Purchase Agreement was amended, and the Petitioner switched the said 0.75 MW from captive consumption to sale to the DISCOM at INR 2.44/kWh. RVPN treated this as a relinquishment of open access capacity and demanded surrender charges of INR 15,86,864 under Regulation 14 of the RERC (Terms and Conditions for Open Access) Regulations, 2016, for non-utilisation of 0.75 MW of open access transmission capacity with effect from 15.07.2024. When the Petitioner disputed the demand and did not pay, RVPN had the Petitioner's plant disconnected from the pooling station on 28.05.2025.\n\nThe Petitioner contended that since the power was merely switched from captive use to sale to the DISCOM, no transmission capacity was stranded, and therefore no relinquishment charges were payable.\n\nRERC held that Regulation 14(2) prescribes relinquishment charges on a normative basis, at 66% of the transmission and wheeling charges for a maximum period of three years, and therefore actual stranded capacity need not be established. It added that stranded capacity cannot in any case be assessed with certainty in a meshed network. It read \"stranded capacity\" as \"relinquished capacity\" and held that the sale of power to the DISCOM did not absolve the Petitioner of this liability. Having earlier, by its interim order dated 30.07.2025, directed reconnection on deposit of 25% of the charges, RERC directed the Petitioner to pay the balance. The order does not rule on the legality of the disconnection or on the claim for compensation, though both were specifically prayed for.",
+  "headline": "Premature relinquishment of Open Access Capacity leading to relinquishment charges on Wind Generator",
   "reviewed_by": null,
   "approved_at": null,
   "revised_at": null,
