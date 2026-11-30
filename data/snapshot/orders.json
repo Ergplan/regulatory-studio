@@ -5044,7 +5044,7 @@
   "source_url": "https://rerc.rajasthan.gov.in/rerc-user-files/office-orders",
   "source_listing": true,
   "pdf": "/pdf/ff779e3e8ce7333d.pdf",
-  "draft": true,
+  "draft": false,
   "topics": [
    "open-access",
    "wheeling"
@@ -5189,8 +5189,8 @@
   "commercial": null,
   "summary": "Shri Om Agro Products (Petitioner) owns a 1.5 MW wind power plant. On 28.03.2013, the Petitioner executed a Tripartite Wheeling Agreement with RVPN and Suzlon Energy Limited for wheeling 0.75 MW for captive use. On 15.07.2024, the Power Purchase Agreement was amended, and the Petitioner switched the said 0.75 MW from captive consumption to sale to the DISCOM at INR 2.44/kWh. RVPN treated this as a relinquishment of open access capacity and demanded surrender charges of INR 15,86,864 under Regulation 14 of the RERC (Terms and Conditions for Open Access) Regulations, 2016, for non-utilisation of 0.75 MW of open access transmission capacity with effect from 15.07.2024. When the Petitioner disputed the demand and did not pay, RVPN had the Petitioner's plant disconnected from the pooling station on 28.05.2025.\n\nThe Petitioner contended that since the power was merely switched from captive use to sale to the DISCOM, no transmission capacity was stranded, and therefore no relinquishment charges were payable.\n\nRERC held that Regulation 14(2) prescribes relinquishment charges on a normative basis, at 66% of the transmission and wheeling charges for a maximum period of three years, and therefore actual stranded capacity need not be established. It added that stranded capacity cannot in any case be assessed with certainty in a meshed network. It read \"stranded capacity\" as \"relinquished capacity\" and held that the sale of power to the DISCOM did not absolve the Petitioner of this liability. Having earlier, by its interim order dated 30.07.2025, directed reconnection on deposit of 25% of the charges, RERC directed the Petitioner to pay the balance. The order does not rule on the legality of the disconnection or on the claim for compensation, though both were specifically prayed for.",
   "headline": "Premature relinquishment of Open Access Capacity leading to relinquishment charges on Wind Generator",
-  "reviewed_by": null,
-  "approved_at": null,
+  "reviewed_by": "Kartik",
+  "approved_at": "2026-11-30 10:22:35",
   "revised_at": null,
   "language": "en",
   "sample": false,
