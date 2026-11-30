@@ -4820,7 +4820,7 @@
   "path": "/orders/rerc/2026/2290-2025-3d8af5",
   "commission": "rerc",
   "doc_type": "order",
-  "title": "Shri Om Agro Products",
+  "title": "Shri Om Agro Products's challenge to DISCOM's non-payment of injected energy",
   "case_number": "Petition No. 2290/2025",
   "date": "2026-11-17",
   "source_url": "https://rerc.rajasthan.gov.in/rerc-user-files/office-orders",
@@ -4828,10 +4828,9 @@
   "pdf": "/pdf/3d8af5db8af7b442.pdf",
   "draft": true,
   "topics": [
-   "banking",
-   "wheeling",
    "open-access",
-   "ppa-adoption"
+   "banking",
+   "wheeling"
   ],
   "significance": 3,
   "parties": [
@@ -4856,8 +4855,8 @@
     "role": "respondent"
    }
   ],
-  "issue": "Whether the Discoms must pay a 1.5 MW wind generator for energy it injected into the grid from its 50% captive share, which it did not consume, from 2015 until the supplementary PPA of 15.07.2024.",
-  "outcome": "The Commission rejected the petition. No PPA covered the captive share during the claim period and the respondents had declined to buy it, so no compensation was payable under the Electricity Act or the Contract Act. The Commission refused to consider the banking claim raised for the first time in written submissions.",
+  "issue": "Is a 1.5 MW Wind Generator entitled to compensation for the energy from its 50% captive share that it injected into the grid but did not draw, from 2015 until the supplementary PPA dated 15.07.2024, when the DISCOM received that energy but no PPA covered its purchase during that period?",
+  "outcome": "RERC rejected the petition. It held that the original PPA never covered the 50% captive share, so its earlier decisions on generators injecting power after a PPA expired did not apply. The Wheeling and Banking Agreement allowed that share to be injected only for drawal at the captive end, not for supply to the DISCOM against payment, so the Respondents were under no obligation to direct the Petitioner to stop injecting. Since the Respondents had expressly declined to buy that share by letter dated 05.11.2018, the undrawn energy could not be treated as a supply to the DISCOM, and no compensation was payable even under the Contract Act. \n\nRERC added that mere availability of unused captive energy created no obligation to procure it, as procurement depends on demand, feasibility and the requisite approvals. It found no basis to attribute the entire delay before the supplementary PPA to the Respondents, noting that the Petitioner's proposals kept changing as to quantum, recipient and tariff. It also noted that the Petitioner had sought compensation at INR 2.44 per unit in the body of the petition but at INR 4.89 per unit in the prayer. \n\nFinally, RERC refused to consider the banking claim under Clause 5.3(b), as it was raised for the first time in written submissions filed after the order was reserved.",
   "impact": null,
   "rating": null,
   "figures": [
@@ -5024,8 +5023,8 @@
   ],
   "checked": null,
   "commercial": null,
-  "summary": "Shri Om Agro Products runs a 1.5 MW wind plant in Jaisalmer under a 2013 PPA-cum-wheeling and banking agreement. Under it, 50% of generation was sold to the Discom at Rs 4.89 per unit and 50% was kept for the firm's own captive use. After its factory consumption fell to almost nothing, the firm asked from 2015 onwards to sell more of its power to the Discom. RUVITL rejected the request on 05.11.2018. A later offer to sell the captive share at Rs 2.44 per unit was approved by the Board in 2023, and a supplementary PPA followed on 15.07.2024. The firm asked to be paid for the unconsumed captive energy it had injected between 2015 and July 2024. The Commission found that no PPA covered that share during this period. The agreement allowed injection only for captive drawal, and the respondents had expressly declined to buy the energy, so no claim arose under Section 70 of the Contract Act. The Commission did not blame the respondents for the delay, since the petitioner's proposals kept changing. It also noted that the petition sought two different rates. It refused to consider the banking-settlement claim because it was first raised after the order had been reserved.",
-  "headline": "Rajasthan wind generator denied payment for unused captive energy injected from 2015 to 2024",
+  "summary": "Shri Om Agro Products (Petitioner) owns a 1.5 MW wind power plant in Jaisalmer. Under a PPA-cum-Wheeling and Banking Agreement dated 28.03.2013, 50% of the generation was sold to the Discom at INR 4.89 per unit, and the remaining 50% was earmarked for the Petitioner's captive use. After its factory consumption fell to almost nothing, the Petitioner sought, from 2015 onwards, to sell more of its power to the Discom. RUVITL rejected its proposal for 100% sale on 05.11.2018. A later offer to sell the captive share at INR 2.44 per unit was approved by RUVITL's Board on 17.08.2023 and by the Commission on 27.06.2024, and a supplementary PPA was executed on 15.07.2024. The Petitioner then sought payment for the unconsumed captive energy it had injected into the grid from 2015 until 15.07.2024.\n\nThe Commission rejected the petition. It held that no PPA covered the captive share during the claim period. The agreement permitted injection only for drawal at the captive end, not for supply to the Discom against payment, and the Respondents had expressly declined to buy that energy, so no claim arose even under Section 70 of the Contract Act. The Commission found no basis to attribute the entire delay to the Respondents, since the Petitioner's proposals kept changing as to quantum, recipient and tariff. It also noted that the petition sought INR 2.44 per unit in its body but INR 4.89 per unit in the prayer. It refused to consider the claim for settlement of banked energy, as this was first raised in written submissions filed after the order had been reserved.",
+  "headline": "Payment for supplied but unused captive power denied in absence of any subsisting agreement",
   "reviewed_by": null,
   "approved_at": null,
   "revised_at": null,
