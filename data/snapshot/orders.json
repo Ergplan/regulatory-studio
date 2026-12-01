@@ -1853,14 +1853,16 @@
   "path": "/orders/tnerc/2026/m-p-no-21-of-2026-58bbcc",
   "commission": "tnerc",
   "doc_type": "order",
-  "title": "CE/PPP, TNPDCL",
+  "title": "CE/PPP, TNPDCL: To procure 600 MW of Firm and Dispatchable Renewable Energy (FDRE) power with 300 MW/1800 MWh Energy Storage Systems (ESS) for 6 hours from M/s. Solar Energy Corporation of India Limit",
   "case_number": "M.P.No.21 of 2026",
   "date": "2026-10-22",
   "source_url": "https://tnerc.tn.gov.in/Orders/files/CO-MPNo21%20221020261438.pdf",
   "source_listing": false,
   "pdf": "/pdf/58bbccf942f90361.pdf",
-  "draft": true,
-  "topics": [],
+  "draft": false,
+  "topics": [
+   "ppa-adoption"
+  ],
   "significance": 4,
   "parties": [
    {
@@ -1872,8 +1874,8 @@
     "role": "Intermediary procurer (not a party)"
    }
   ],
-  "issue": "Whether TNPDCL may buy 600 MW of solar power with 300 MW/1,800 MWh of storage from SECI's ISTS-connected Tranche XXI scheme for 25 years at the tariff discovered in SECI's 9 January 2026 e-reverse auction.",
-  "outcome": "Approved. TNERC allowed the 25-year purchase at Rs 3.12/kWh plus SECI's trading margin of Rs 0.07/kWh, subject to the bidding guidelines, scheme conditions and its regulations. TNPDCL must come back separately for adoption of the tariff under Section 63.",
+  "issue": "Whether TNPDCL's projected peak deficit justifies a 25-year solar-plus-storage tie-up with SECI?",
+  "outcome": "Approved. TNERC allowed the 25-year procurement at Rs 3.12/kWh plus SECI's trading margin of Rs 0.07/kWh, subject to the applicable bidding guidelines, scheme conditions and its Regulations. The order does not adopt the tariff. TNPDCL must file separately under Section 63 for that after finalising the tender.",
   "impact": {
    "headline": "Tamil Nadu buys six hours of evening power from solar and storage at Rs 3.12/kWh",
    "checks": [
@@ -2074,10 +2076,10 @@
    "numbers": true
   },
   "commercial": null,
-  "summary": "TNERC has approved TNPDCL's purchase of 600 MW of solar power with 300 MW/1,800 MWh of energy storage from SECI's ISTS-connected Tranche XXI scheme for 25 years, at the e-reverse auction tariff of Rs 3.12/kWh plus SECI's trading margin of Rs 0.07/kWh. The contract gives TNPDCL solar power during solar hours and 300 MW for six hours a day, which TNPDCL picks within a peak window from 6 pm to 9 am. Supply is due 24 months from the PPA's effective date. Penalties are 1.5 times the tariff for missing 70% of peak energy in a month or 85% in a year. TNPDCL justified the purchase with its own peak-hour deficit study: even after the medium-term tenders, pumped storage, SECI and SJVN FDRE and two BESS tenders it has lined up, it expects a peak deficit of about 7,037 MW in 2026-27 rising to 14,457 MW by 2034-35. The Commission accepted the need on the resource adequacy plan, the RPO trajectory and the competitive tariff, and asked TNPDCL to file separately for tariff adoption.",
-  "headline": "Tamil Nadu buys 600 MW of solar with 1,800 MWh of storage at Rs 3.12/kWh",
-  "reviewed_by": null,
-  "approved_at": null,
+  "summary": "TNERC has approved TNPDCL's procurement of 600 MW of solar power with 300 MW/1,800 MWh of energy storage from SECI under the ISTS-connected Tranche XXI scheme for 25 years. The price is the tariff of Rs 3.12/kWh discovered in the e-reverse auction of 09.01.2026, plus SECI's trading margin of Rs 0.07/kWh. TNPDCL will receive 600 MW of solar power during solar hours and 300 MW for six hours a day, which it selects within a peak window running from 6 pm to 9 am the next day. Supply is to begin 24 months from the effective date of the PPA. Under the tender terms, peak-hour supply below 70% in a month or 85% in a year attracts a penalty of 1.5 times the PPA tariff, and the higher of the two applies. A shortfall in solar-hour supply is penalised separately. TNPDCL justified the purchase with its own peak-hour deficit study. It projects a peak deficit of 7,037 MW in 2026-27 after its medium-term tenders and pumped storage tie-up. It projects 14,457 MW by 2034-35 even after the SECI and SJVN FDRE, two BESS tenders and a solar-plus-BESS tender it has lined up. The Commission accepted the need on the basis of the deficit study, the Resource Adequacy Plan, the RPO targets, the competitively discovered tariff and TNPDCL's Board approval. It directed TNPDCL to file separately for tariff adoption under Section 63.",
+  "headline": "TNERC approves TNPDCL's 25-year purchase of 600 MW solar with 300 MW/1,800 MWh storage from SECI at Rs 3.12/kWh",
+  "reviewed_by": "Kartik",
+  "approved_at": "2026-12-01 07:36:39",
   "revised_at": null,
   "language": "en",
   "sample": false,
