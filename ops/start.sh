@@ -70,7 +70,7 @@ say "5/7  Publishing: approved items to the public site, everything else to the 
 run regstudio deploy
 
 say "6/7  Starting the background jobs (scan, review screen, sync, publishing)"
-if ops/install_mac.sh >> "$LOG" 2>&1; then echo "     running"; else PROBLEMS+=("background jobs: $(grep 'NOT INSTALLED' "$LOG" | tail -1)"); fi
+if ops/install_mac.sh >> "$LOG" 2>&1; then echo "     running"; else PROBLEMS+=("background jobs: $(grep -E 'NOT INSTALLED|Bootstrap failed' "$LOG" | tail -1 | sed 's/^NOT INSTALLED: //')"); fi
 sleep 4
 
 say "7/7  Connecting to the review site ($(python -c 'from regstudio import config; print(config.REVIEW_SITE)'))"

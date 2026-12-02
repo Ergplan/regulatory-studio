@@ -61,9 +61,17 @@ def _call(prompt: str) -> str:
         raise ClaudeError("this shell cannot run Claude Code; run the stage from the Mac's own Terminal")
     blob = (out + " " + err).lower()
     if proc.returncode != 0:
+        reason = err or out
+        try:   # the JSON envelope carries the actual reason in "result"; the rest is token counts
+            env = json.loads(out)
+            reason = str(env.get("result") or env.get("error") or env.get("subtype") or reason)
+        except (json.JSONDecodeError, AttributeError):
+            pass
         if any(h in blob for h in LIMIT_HINTS):
-            raise UsageLimitReached(err or out)
-        raise ClaudeError(f"claude exited {proc.returncode}: {(err or out)[:500]}")
+            raise UsageLimitReached(reason)
+        if any(h in reason.lower() for h in ("log in", "login", "/login", "not logged", "authenticat", "api key", "credit balance")):
+            reason += " (open Terminal on the Mac, run `claude` once and sign in)"
+        raise ClaudeError(f"claude exited {proc.returncode}: {reason[:500]}")
     try:
         envelope = json.loads(out)
     except json.JSONDecodeError:

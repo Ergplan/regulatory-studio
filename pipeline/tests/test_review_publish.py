@@ -716,3 +716,16 @@ def test_retry_sends_ai_failures_back_and_a_file_can_say_all(server, tmp_path):
     flagged = _db().execute("SELECT count(*) FROM orders WHERE pending_public = 1").fetchone()[0]
     proposed = _db().execute("SELECT count(*) FROM orders WHERE summary IS NOT NULL AND summary_status = 'proposed'").fetchone()[0]
     assert flagged == proposed
+
+
+def test_a_failed_claude_call_reports_the_reason_not_the_token_counts(monkeypatch):
+    import subprocess
+    from regstudio import claude_runner
+    out = '{"type":"result","is_error":true,"result":"Invalid API key · Please run /login","usage":{"output_tokens":0}}'
+    monkeypatch.setattr(subprocess, "run", lambda *a, **k: subprocess.CompletedProcess(a, 1, out, ""))
+    try:
+        claude_runner._call("x")
+    except claude_runner.ClaudeError as e:
+        assert "Please run /login" in str(e) and "sign in" in str(e) and "output_tokens" not in str(e)
+    else:
+        raise AssertionError("no error")

@@ -23,14 +23,22 @@ git -C "$REPO" ls-remote --exit-code origin main >/dev/null 2>&1 || fail "this M
 git -C "$REPO" push --dry-run origin HEAD:refs/heads/_regstudio_push_test >/dev/null 2>&1 || fail "this Mac cannot push to GitHub. Sign in once with: gh auth login"
 
 mkdir -p "$AGENTS" "$REPO/data/store/logs"
+FAILED=()
 launchctl bootout "gui/$(id -u)/in.jouleWise.regulatorystudio" 2>/dev/null || true   # the old weeknight job
 unload tunnel                                                                          # the earlier Cloudflare route
 for j in $JOBS; do
   unload $j
   sed "s|REPO_PATH|$REPO|g" "$REPO/ops/launchd/$j.plist" > "$AGENTS/in.joulewise.regstudio.$j.plist"
-  launchctl bootstrap "gui/$(id -u)" "$AGENTS/in.joulewise.regstudio.$j.plist"
-  echo "started: $j"
+  # bootout returns before the job is gone; bootstrap then fails with "5: Input/output error". Wait and retry.
+  ok=0
+  for attempt in 1 2 3 4 5; do
+    if launchctl bootstrap "gui/$(id -u)" "$AGENTS/in.joulewise.regstudio.$j.plist" 2>/dev/null; then ok=1; break; fi
+    sleep 2
+  done
+  [ $ok = 1 ] || ! launchctl print "gui/$(id -u)/in.joulewise.regstudio.$j" >/dev/null 2>&1 || ok=1   # loaded after all
+  if [ $ok = 1 ]; then echo "started: $j"; else echo "NOT INSTALLED: $j could not start (log out and in, or restart the Mac, then run this again)"; FAILED+=($j); fi
 done
+[ ${#FAILED} -eq 0 ] || exit 1
 echo
 echo "Done. Check: launchctl list | grep regstudio     Logs: $REPO/data/store/logs/"
 echo "The jobs run while this user is logged in. Turn on automatic login and stop the Mac sleeping (see docs/MAC_MINI_SERVER.md)."
