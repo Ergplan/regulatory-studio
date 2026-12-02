@@ -2339,7 +2339,95 @@
   "outcome": "Yes. The Commission accepted the Committee's recommendation to extend the scheduled commissioning date to 08.08.2025. The project is eligible for the waiver as if it had achieved COD on or before 30.06.2025.",
   "impact": null,
   "rating": null,
-  "figures": [],
+  "figures": [
+   {
+    "type": "flow",
+    "title": "How Regulation 13(2)(h) was applied to Ambuja's 150 MW project",
+    "items": [
+     {
+      "label": "SCOD on or before 30 June 2025",
+      "basis": [
+       "p10.4",
+       "p10.5"
+      ],
+      "detail": "The Committee found the project's SCOD was June 2025 (original SCOD 30.06.2025)."
+     },
+     {
+      "label": "Delay not attributable to the generator",
+      "basis": [
+       "p10.4",
+       "p9.6"
+      ],
+      "detail": "Delay from Force Majeure or reasons not attributable to the REGS; the Committee found the delay beyond the Petitioner's control."
+     },
+     {
+      "label": "COD on or before the extended date",
+      "basis": [
+       "p10.4",
+       "p10.5"
+      ],
+      "detail": "SCOD extended to 08.08.2025 on the Committee's recommendation; the Petitioner achieved COD on 08.08.2025."
+     },
+     {
+      "label": "Waiver of inter-State transmission charges",
+      "basis": [
+       "p10.6"
+      ],
+      "detail": "Eligible for the waiver as if the project had achieved COD on or before 30.06.2025."
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "title": "Ambuja's 150 MW project: scheduled date, park charging, COD and Committee report",
+    "items": [
+     {
+      "label": "Original SCOD",
+      "basis": [
+       "p8.7"
+      ],
+      "start": "2025-06-30"
+     },
+     {
+      "label": "Solar park pooling station charged",
+      "basis": [
+       "p7.5",
+       "p8.7"
+      ],
+      "start": "2025-07-08"
+     },
+     {
+      "label": "COD of 70 MW",
+      "basis": [
+       "p8.7"
+      ],
+      "start": "2025-08-02"
+     },
+     {
+      "label": "COD of full 150 MW (extended SCOD)",
+      "basis": [
+       "p8.7",
+       "p10.5"
+      ],
+      "start": "2025-08-08"
+     },
+     {
+      "label": "Application to the Committee",
+      "basis": [
+       "p8.7"
+      ],
+      "start": "2025-11-11"
+     },
+     {
+      "label": "Committee report recommends extension",
+      "basis": [
+       "p9.1"
+      ],
+      "start": "2026-01-05"
+     }
+    ]
+   }
+  ],
   "checked": {
    "reviewers": 2,
    "numbers": true
@@ -4802,7 +4890,115 @@
   "outcome": "Adopted for 500 MW: 250 MW of base capacity and 250 MW of greenshoe capacity. GUVNL must file the signed PPAs with an affidavit that they contain no deviations beyond those approved, and publish the successful bidders and their tariffs on its website for 30 days.",
   "impact": null,
   "rating": null,
-  "figures": [],
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Wind capacity allotted to each successful bidder (base plus greenshoe)",
+    "items": [
+     {
+      "label": "NLC India Renewables Limited",
+      "basis": [
+       "p65.21",
+       "p69.29"
+      ],
+      "value": 300,
+      "tag": "adopted"
+     },
+     {
+      "label": "CU-Built Renewable Energy Pvt Ltd",
+      "basis": [
+       "p65.21",
+       "p69.29"
+      ],
+      "value": 100,
+      "tag": "adopted"
+     },
+     {
+      "label": "Powerica Limited",
+      "basis": [
+       "p65.21",
+       "p69.29"
+      ],
+      "value": 50,
+      "tag": "adopted"
+     },
+     {
+      "label": "Juniper Green Energy Limited",
+      "basis": [
+       "p65.21",
+       "p69.29"
+      ],
+      "value": 50,
+      "tag": "adopted"
+     }
+    ],
+    "unit": "MW",
+    "note": "Total of 500 MW: 250 MW base and 250 MW greenshoe, as adopted by the Commission"
+   },
+   {
+    "type": "timeline",
+    "title": "Wind (Phase XI) tender, from the RfS to the adoption order",
+    "items": [
+     {
+      "label": "RfS issued",
+      "basis": [
+       "p66.7"
+      ],
+      "start": "2026-04-30"
+     },
+     {
+      "label": "Pre-bid meeting",
+      "basis": [
+       "p12.9"
+      ],
+      "start": "2026-05-07"
+     },
+     {
+      "label": "Bid deadline (moved from 26.05.2026)",
+      "basis": [
+       "p13.1"
+      ],
+      "start": "2026-06-02"
+     },
+     {
+      "label": "Technical bids opened",
+      "basis": [
+       "p13.2"
+      ],
+      "start": "2026-06-05"
+     },
+     {
+      "label": "Financial bids opened; e-reverse auction",
+      "basis": [
+       "p15.8",
+       "p15.22"
+      ],
+      "start": "2026-07-09"
+     },
+     {
+      "label": "GUVNL Board approves LoIs and greenshoe offer",
+      "basis": [
+       "p58.7"
+      ],
+      "start": "2026-07-29"
+     },
+     {
+      "label": "Greenshoe capacity offered to successful bidders",
+      "basis": [
+       "p59.2"
+      ],
+      "start": "2026-08-12"
+     },
+     {
+      "label": "Unaccepted 100 MW offered to NLC India Renewables",
+      "basis": [
+       "p60.1"
+      ],
+      "start": "2026-09-16"
+     }
+    ]
+   }
+  ],
   "checked": {
    "reviewers": 2,
    "numbers": true
@@ -5391,7 +5587,93 @@
   "outcome": "Extended by five years from expiry, or to 25 years from commissioning, whichever is earlier, at Rs 2.44/kWh as agreed by the parties. RUVITL was told to start future extensions well before the agreements expire.",
   "impact": null,
   "rating": null,
-  "figures": [],
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Tariff per wind generator: last PPA tariff and tariff for the extended period",
+    "items": [
+     {
+      "label": "Beyyond Rocks: last tariff",
+      "basis": [
+       "p2.25"
+      ],
+      "value": 3.92,
+      "tag": "last tariff",
+      "context": true
+     },
+     {
+      "label": "Zaveri & Co. Exports: last tariff",
+      "basis": [
+       "p2.25"
+      ],
+      "value": 3.36,
+      "tag": "last tariff",
+      "context": true
+     },
+     {
+      "label": "Both generators: extended period",
+      "basis": [
+       "p9.7"
+      ],
+      "value": 2.44,
+      "tag": "allowed by RERC"
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "Last tariffs are from the petitioner's table. Rs 2.44/kWh is the tariff the order sets for the extended period, as agreed by the parties."
+   },
+   {
+    "type": "timeline",
+    "title": "PPA expiry, Board approval, petition and order dates",
+    "items": [
+     {
+      "label": "Beyyond Rocks PPA expired",
+      "basis": [
+       "p9.4"
+      ],
+      "start": "2024-12-28"
+     },
+     {
+      "label": "Zaveri & Co. Exports PPA expired",
+      "basis": [
+       "p9.4"
+      ],
+      "start": "2025-03-23"
+     },
+     {
+      "label": "RUVITL Board approves extensions (71st meeting)",
+      "basis": [
+       "p3.6",
+       "p9.4"
+      ],
+      "start": "2026-03-30"
+     },
+     {
+      "label": "Petition filed",
+      "basis": [
+       "p9.4",
+       "p9.5"
+      ],
+      "start": "2026-09-23"
+     },
+     {
+      "label": "Hearing",
+      "basis": [
+       "p1.9"
+      ],
+      "start": "2026-11-06"
+     },
+     {
+      "label": "Order",
+      "basis": [
+       "p1.10"
+      ],
+      "start": "2026-11-17"
+     }
+    ],
+    "note": "Expiry dates are those stated by the Commission in para 13. The petitioner's table gives 29.03.2025 for the end of Zaveri's initial term."
+   }
+  ],
   "checked": {
    "reviewers": 2,
    "numbers": true
@@ -5828,7 +6110,124 @@
   "outcome": "Approved, at the individual tariffs CERC adopted on 14.10.2026 in Petition No. 179/AT/2026. Both agreements are approved. If SECI does not give the wind developers an escrow arrangement or an irrevocable, unconditional revolving letter of credit, its trading margin is limited to Rs. 0.02/kWh.",
   "impact": null,
   "rating": null,
-  "figures": [],
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Capacity utilisation factor declared at bid and revised at PPA signing",
+    "items": [
+     {
+      "label": "K.P. Energy – declared at bid",
+      "basis": [
+       "p7.4"
+      ],
+      "value": 22,
+      "tag": "declared at bid",
+      "context": true
+     },
+     {
+      "label": "K.P. Energy – revised at PPA",
+      "basis": [
+       "p7.4"
+      ],
+      "value": 24.2,
+      "tag": "revised at PPA"
+     },
+     {
+      "label": "Waaree Forever – declared at bid",
+      "basis": [
+       "p7.4"
+      ],
+      "value": 33,
+      "tag": "declared at bid",
+      "context": true
+     },
+     {
+      "label": "Waaree Forever – revised at PPA",
+      "basis": [
+       "p7.4"
+      ],
+      "value": 29.98,
+      "tag": "revised at PPA"
+     }
+    ],
+    "unit": "%",
+    "note": "As UPPCL submitted in its additional affidavit. Clause 8.1 of the RfS allowed a revision of up to 10% at PPA signing."
+   },
+   {
+    "type": "bars",
+    "title": "SECI trading margin under the PSA and the cap without escrow or letter of credit",
+    "items": [
+     {
+      "label": "Trading margin under PSA dated 30.03.2026",
+      "basis": [
+       "p4.2"
+      ],
+      "value": 0.07,
+      "tag": "PSA margin"
+     },
+     {
+      "label": "Cap if no escrow or revolving letter of credit",
+      "basis": [
+       "p12.9",
+       "p13.1"
+      ],
+      "value": 0.02,
+      "tag": "cap"
+     }
+    ],
+    "unit": "Rs/kWh"
+   },
+   {
+    "type": "timeline",
+    "title": "Tranche-XIX wind procurement: bidding, agreements and tariff adoption",
+    "items": [
+     {
+      "label": "SECI issues Request for Selection (1200 MW)",
+      "basis": [
+       "p2.11"
+      ],
+      "start": "2025-10-15"
+     },
+     {
+      "label": "Letters of Award issued",
+      "basis": [
+       "p10.4"
+      ],
+      "start": "2026-02-10"
+     },
+     {
+      "label": "PSA between UPPCL and SECI",
+      "basis": [
+       "p4.2"
+      ],
+      "start": "2026-03-30"
+     },
+     {
+      "label": "PPAs signed with developers",
+      "basis": [
+       "p10.7"
+      ],
+      "start": "2026-04-15",
+      "end": "2026-05-20"
+     },
+     {
+      "label": "Supplementary PSA (revised CUF)",
+      "basis": [
+       "p7.2",
+       "p7.5"
+      ],
+      "start": "2026-10-01"
+     },
+     {
+      "label": "CERC adopts tariffs for 1200 MW",
+      "basis": [
+       "p10.2"
+      ],
+      "start": "2026-10-14"
+     }
+    ]
+   }
+  ],
   "checked": {
    "reviewers": 2,
    "numbers": true
@@ -5874,7 +6273,153 @@
   "outcome": "Adopted. The tariff is Rs 6.46/kWh for MKC Kashivisvanath Ji Energy Private Limited, and the agreement dated 03.06.2026 is approved for 15 years from commercial operation. The parties must act for timely completion; the scheduled commissioning date is 07.12.2027.",
   "impact": null,
   "rating": null,
-  "figures": [],
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Battery storage tariffs: adopted tariff and UPPCL's comparison figures",
+    "items": [
+     {
+      "label": "MKC (adopted)",
+      "basis": [
+       "p15.8",
+       "p16.2"
+      ],
+      "value": 6.46,
+      "tag": "adopted"
+     },
+     {
+      "label": "Lowest tariff in this e-reverse auction (L1)",
+      "basis": [
+       "p12.4"
+      ],
+      "value": 6.45,
+      "tag": "L1 in this tender",
+      "context": true
+     },
+     {
+      "label": "Earlier NVVN storage procurement",
+      "basis": [
+       "p15.7"
+      ],
+      "value": 6.64,
+      "tag": "UPPCL's submission",
+      "context": true
+     },
+     {
+      "label": "Earlier NVVN storage procurement",
+      "basis": [
+       "p15.7"
+      ],
+      "value": 6.65,
+      "tag": "UPPCL's submission",
+      "context": true
+     },
+     {
+      "label": "SECI FDRE-VII, estimated landed tariff",
+      "basis": [
+       "p8.1"
+      ],
+      "value": 6.59,
+      "tag": "UPPCL's estimate",
+      "context": true
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "Comparison figures are UPPCL's submissions. NVVN tariffs exclude the Rs 0.07/kWh trading margin. The SECI figure is UPPCL's estimate for a 25-year contract."
+   },
+   {
+    "type": "timeline",
+    "title": "From bidding to scheduled commissioning",
+    "items": [
+     {
+      "label": "Commission approves bidding documents",
+      "basis": [
+       "p9.9"
+      ],
+      "start": "2026-03-20"
+     },
+     {
+      "label": "Last date for bid submission",
+      "basis": [
+       "p4.3"
+      ],
+      "start": "2026-04-16"
+     },
+     {
+      "label": "e-Reverse Auction",
+      "basis": [
+       "p12.2"
+      ],
+      "start": "2026-05-02"
+     },
+     {
+      "label": "Letter of Award to MKC Green Energy",
+      "basis": [
+       "p12.6"
+      ],
+      "start": "2026-05-08"
+     },
+     {
+      "label": "BEDPA executed",
+      "basis": [
+       "p16.2"
+      ],
+      "start": "2026-06-03"
+     },
+     {
+      "label": "Hearing",
+      "basis": [
+       "p2.5"
+      ],
+      "start": "2026-10-01"
+     },
+     {
+      "label": "Scheduled Commissioning Date",
+      "basis": [
+       "p16.2"
+      ],
+      "start": "2027-12-07"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "title": "How capacity was awarded in the 375 MW tender",
+    "items": [
+     {
+      "label": "Within L1 + 2%",
+      "basis": [
+       "p6.1"
+      ],
+      "detail": "Only bidders whose tariff falls within L1 + 2% are declared successful (Clause 44.2 of the RfS)",
+      "otherwise": "Not a successful bidder"
+     },
+     {
+      "label": "Bucket filling",
+      "basis": [
+       "p6.1",
+       "p12.4"
+      ],
+      "detail": "Successful bidders fill the 375 MW tender capacity in order"
+     },
+     {
+      "label": "Partial capacity to last bidder",
+      "basis": [
+       "p6.4"
+      ],
+      "detail": "If the offered part is at least 50% of the quoted capacity and more than 50 MW, the last bidder must accept it (Clause 44.6)",
+      "otherwise": "If the bidder refuses, UPPCL may encash the EMD"
+     },
+     {
+      "label": "Result for MKC",
+      "basis": [
+       "p6.4"
+      ],
+      "detail": "MKC Green Energy was allotted 125 MW of its quoted 187.5 MW"
+     }
+    ]
+   }
+  ],
   "checked": {
    "reviewers": 2,
    "numbers": true
@@ -5920,7 +6465,85 @@
   "outcome": "Adopted. The tariff is Rs 6.45/kWh for KCC BESS Private Limited, and the agreement dated 01.06.2026 is approved for 15 years from commercial operation.",
   "impact": null,
   "rating": null,
-  "figures": [],
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Adopted BESS tariff and UPPCL's earlier NVVN storage tariffs",
+    "items": [
+     {
+      "label": "Adopted tariff, KCC BESS (VGF Rs 18 lakh/MWh)",
+      "basis": [
+       "p16.2",
+       "p15.8"
+      ],
+      "value": 6.45,
+      "tag": "adopted"
+     },
+     {
+      "label": "Earlier NVVN storage procurement",
+      "basis": [
+       "p15.8"
+      ],
+      "value": 6.64,
+      "tag": "UPPCL's comparison",
+      "context": true
+     },
+     {
+      "label": "Earlier NVVN storage procurement",
+      "basis": [
+       "p15.8"
+      ],
+      "value": 6.65,
+      "tag": "UPPCL's comparison",
+      "context": true
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "NVVN figures are UPPCL's comparison, not the Commission's finding, and exclude the Rs 0.07/kWh trading margin."
+   },
+   {
+    "type": "timeline",
+    "title": "From the e-reverse auction to scheduled commissioning",
+    "items": [
+     {
+      "label": "e-Reverse Auction held",
+      "basis": [
+       "p5.2",
+       "p12.4"
+      ],
+      "start": "2026-05-02"
+     },
+     {
+      "label": "Letter of Award to KCC Buildcon",
+      "basis": [
+       "p6.7"
+      ],
+      "start": "2026-05-08"
+     },
+     {
+      "label": "BEDPA signed with KCC BESS",
+      "basis": [
+       "p7.3"
+      ],
+      "start": "2026-06-01"
+     },
+     {
+      "label": "Hearing; Commission seeks full bid documents",
+      "basis": [
+       "p8.6"
+      ],
+      "start": "2026-10-01"
+     },
+     {
+      "label": "Scheduled Commissioning Date",
+      "basis": [
+       "p16.4"
+      ],
+      "start": "2027-12-07"
+     }
+    ]
+   }
+  ],
   "checked": {
    "reviewers": 2,
    "numbers": true
@@ -5966,7 +6589,91 @@
   "outcome": "Adopted. The tariff is Rs 6.45/kWh for Agastya Solar UP1 Private Limited, and the agreement dated 08.06.2026 is approved for 15 years from commercial operation.",
   "impact": null,
   "rating": null,
-  "figures": [],
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Adopted BESS tariff and earlier NVVN storage tariffs",
+    "items": [
+     {
+      "label": "Agastya Solar UP1 (this order)",
+      "basis": [
+       "p16.3",
+       "p15.6"
+      ],
+      "value": 6.45,
+      "tag": "adopted"
+     },
+     {
+      "label": "Earlier NVVN procurement",
+      "basis": [
+       "p15.6"
+      ],
+      "value": 6.64,
+      "tag": "UPPCL's figure",
+      "context": true
+     },
+     {
+      "label": "Earlier NVVN procurement",
+      "basis": [
+       "p15.6"
+      ],
+      "value": 6.65,
+      "tag": "UPPCL's figure",
+      "context": true
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "UPPCL gave the NVVN figures, excluding the Rs 0.07/kWh trading margin. The Commission did not find them."
+   },
+   {
+    "type": "timeline",
+    "title": "From bid submission to scheduled commissioning",
+    "items": [
+     {
+      "label": "Last date for bid submission",
+      "basis": [
+       "p4.2"
+      ],
+      "start": "2026-04-16"
+     },
+     {
+      "label": "e-Reverse Auction",
+      "basis": [
+       "p5.2"
+      ],
+      "start": "2026-05-02"
+     },
+     {
+      "label": "Letter of Award issued",
+      "basis": [
+       "p6.6"
+      ],
+      "start": "2026-05-08"
+     },
+     {
+      "label": "BEDPA executed",
+      "basis": [
+       "p7.4"
+      ],
+      "start": "2026-06-08"
+     },
+     {
+      "label": "Hearing",
+      "basis": [
+       "p2.6"
+      ],
+      "start": "2026-10-01"
+     },
+     {
+      "label": "Scheduled Commissioning Date",
+      "basis": [
+       "p16.6"
+      ],
+      "start": "2027-12-07"
+     }
+    ]
+   }
+  ],
   "checked": {
    "reviewers": 2,
    "numbers": true
