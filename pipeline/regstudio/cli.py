@@ -181,6 +181,10 @@ def main(argv: list[str] | None = None) -> None:
     sd = sub.add_parser("send-digest", help="email an approved, published digest via Resend")
     sd.add_argument("--week", default=None, help="digest id such as 2026-W46; default the latest published")
     sd.add_argument("--send", action="store_true", help="send now; without it a draft broadcast is created")
+    sd.add_argument("--test-to", help="send one copy to this address only, to check it first")
+    rs = sub.add_parser("resend-setup", help="connect Resend for the subscriber digest (asks for the API key)")
+    rs.add_argument("--verify", action="store_true", help="ask Resend to check the DNS records and show their status")
+    rs.add_argument("--website-secret", action="store_true", help="make (or show again) the SUBSCRIBE_SECRET for the website")
     args = p.parse_args(argv)
 
     config.ensure_dirs()
@@ -381,9 +385,24 @@ def main(argv: list[str] | None = None) -> None:
     elif args.cmd == "send-digest":
         from . import send_digest
         try:
-            print(json.dumps(send_digest.run(args.week, args.send), indent=2))
+            print(json.dumps(send_digest.run(args.week, args.send, args.test_to), indent=2))
         except send_digest.DigestError as e:
             raise SystemExit(f"send-digest: {e}")
+    elif args.cmd == "resend-setup":
+        from . import resend_setup as rs_
+        try:
+            if args.website_secret:
+                print("Add this on Vercel as SUBSCRIBE_SECRET (project regulatory-studio, Production):")
+                print(rs_.new_subscribe_secret())
+            else:
+                st = rs_.verify() if args.verify else rs_.setup()
+                print(f"Domain {st['domain']}: {st['status']}   Subscriber list: {st['segment_id']}   Sending as: {st['from']}")
+                for r in st["records"]:
+                    print(f"  {r['status'] or '':12} {r['type']:5} {r['host']}  ->  {r['value'][:60]}{'...' if len(r['value']) > 60 else ''}")
+                if st["status"] != "verified":
+                    print("When the DNS records are in, run:  regstudio resend-setup --verify")
+        except rs_.SetupError as e:
+            raise SystemExit(f"resend-setup: {e}")
 
 
 if __name__ == "__main__":

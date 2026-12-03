@@ -115,7 +115,11 @@ or sent anywhere). Then `regstudio mail-test`.
 - After each scan, `regstudio mail-review` sends the waiting queue, by priority, to `REGSTUDIO_MAIL_REVIEW` (once a day).
 - Every message is logged in `mail_log` under (kind, ref) and never sent twice; `regstudio mail-log` shows the last 20.
   Tests use `REGSTUDIO_MAIL=outbox`, which writes .eml files instead of sending. Never send real mail from tests.
-- The subscriber newsletter (`send-digest`) stays on Resend; Gmail is not for bulk mail.
+- The subscriber newsletter stays on Resend; Gmail is not for bulk mail. Setup on the Mac: `regstudio resend-setup` (asks
+  for a full-access key, adds the domain rgstudio.joulewise.tech and the subscriber list, writes ops/studio.env; DNS records
+  in data/store/resend_setup.json; `--verify` checks them; `--website-secret` makes SUBSCRIBE_SECRET for Vercel). The website
+  needs RESEND_API_KEY, RESEND_SEGMENT_ID, RESEND_FROM and SUBSCRIBE_SECRET. `regstudio send-digest` mails only an approved
+  edition and only reviewed items in it; it makes a Resend draft unless `--send`; `--test-to` sends one copy.
 
 ## Comments, memory and commercial illustrations
 

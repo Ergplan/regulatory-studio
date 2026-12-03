@@ -70,22 +70,34 @@ Read every order in full on <a href="{site}{digest["path"]}" style="color:#0f5c8
 </table></td></tr></table></body></html>"""
 
 
-def run(week: str | None = None, send: bool = False) -> dict:
+def run(week: str | None = None, send: bool = False, test_to: str | None = None) -> dict:
+    from .resend_setup import load_env
+    load_env()
     snap = config.SNAPSHOT
     digests = json.loads((snap / "digests.json").read_text()) if (snap / "digests.json").exists() else []
     if not digests:
         raise DigestError("no published digest; approve one and run `regstudio publish` first")
-    digest = next((d for d in digests if d["id"] == week), None) if week else digests[0]
+    # Only an edition a reviewer approved is mailed, never one shown as "awaiting legal review".
+    approved = [d for d in digests if d.get("reviewed_by") and not d.get("draft")]
+    digest = next((d for d in approved if d["id"] == week), None) if week else (approved[0] if approved else None)
     if not digest:
-        raise DigestError(f"digest {week} is not published")
-    orders = {o["id"]: o for o in json.loads((snap / "orders.json").read_text())}
+        raise DigestError(f"digest {week} is not approved yet" if week else "no approved digest is published yet")
+    # and only reviewed items go in it: unreviewed drafts on the site are left out of the email
+    orders = {o["id"]: o for o in json.loads((snap / "orders.json").read_text()) if o.get("reviewed_by")}
     if (snap / "consultations.json").exists():
         orders |= {c["id"]: {**c, "date": c.get("comment_deadline") and f"comments by {c['comment_deadline']}"}
-                   for c in json.loads((snap / "consultations.json").read_text())}
-    site = _env("REGSTUDIO_SITE_URL").rstrip("/")
+                   for c in json.loads((snap / "consultations.json").read_text()) if c.get("reviewed_by")}
+    site = (os.environ.get("REGSTUDIO_SITE_URL") or config.PUBLIC_SITE).rstrip("/")
+    subject = f"Regulatory Studio weekly digest, {digest.get('edition') or digest['to']}"
+    if test_to:   # one copy to one address, to look at before the broadcast
+        from .resend_setup import SetupError, test_mail
+        try:
+            return {"digest": digest["id"], "test_sent_to": test_to, "id": test_mail(test_to, build_html(digest, orders, site), subject)}
+        except SetupError as e:
+            raise DigestError(str(e)) from e
     body = {
         "segment_id": _env("RESEND_SEGMENT_ID"), "from": _env("RESEND_FROM"),
-        "subject": f"Regulatory Studio weekly digest, {digest.get('edition') or digest['to']}",
+        "subject": subject,
         "name": f"Weekly digest {digest['id']}", "html": build_html(digest, orders, site), "send": bool(send),
     }
     req = urllib.request.Request("https://api.resend.com/broadcasts", data=json.dumps(body).encode(), method="POST",
