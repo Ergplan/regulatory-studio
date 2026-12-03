@@ -6687,5 +6687,174 @@
   "language": "en",
   "sample": false,
   "links": []
+ },
+ {
+  "id": "87d6f5e5bea3234997359f1fe42378a46c8ba0183983f9c8e0f06dc8cd0961d5",
+  "path": "/orders/cerc/2026/956-mp-2025-87d6f5",
+  "commission": "cerc",
+  "doc_type": "order",
+  "title": "Indian Oil NTPC Green Energy Private Limited: Petition under Section 79(1)(c) of the Electricity Act, 2003 read with Regulation 41 and 42 of the Central Electricity Regulatory Commission (Connectivity",
+  "case_number": "Petition No. 956/MP/2025",
+  "date": "2026-11-27",
+  "source_url": "https://cercind.gov.in/2026/orders/956-MP-2025.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/87d6f5e5bea32349.pdf",
+  "draft": false,
+  "topics": [
+   "open-access",
+   "connectivity-gna",
+   "ists-charges"
+  ],
+  "significance": 4,
+  "parties": [
+   {
+    "name": "Indian Oil NTPC Green Energy Private Limited (INGEL)",
+    "role": "petitioner"
+   },
+   {
+    "name": "Central Transmission Utility of India Limited (CTUIL)",
+    "role": "respondent"
+   },
+   {
+    "name": "NTPC Renewable Energy Limited (NTPC-REL)",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether CTUIL should be directed to extend the deadline for INGEL's land documents beyond 04.12.2025 and to return the Rs. 60 crore Land BG under Regulation 11A(1) of the GNA Regulations, 2022, for its 600 MW connectivity at Bhuj PS. Also whether CTUIL should accept as valid land documents the Land Use Right Agreement executed by NTPC-REL in INGEL's favour.",
+  "outcome": "The Commission held that INGEL did not comply with the GNA Regulations, because it submitted its land documents on 20.02.2026, after the deadline. It exercised its power to relax under Regulation 41. CTUIL must scrutinise the documents within 15 days. INGEL must then pay 5% of the total land BG amount as compensation within 15 days of CTUIL's intimation. If the documents are not in order or the payment is not made in time, CTUIL will act under the GNA Regulations.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "timeline",
+    "title": "INGEL's 600 MW Bhuj connectivity: grant, land deadline and land documents",
+    "items": [
+     {
+      "label": "Connectivity application",
+      "basis": [
+       "p4.5",
+       "p16.17"
+      ],
+      "start": "2024-03-12"
+     },
+     {
+      "label": "In-principle connectivity grant",
+      "basis": [
+       "p4.6",
+       "p17.1"
+      ],
+      "start": "2024-06-04"
+     },
+     {
+      "label": "Final connectivity grant",
+      "basis": [
+       "p4.6",
+       "p17.1"
+      ],
+      "start": "2025-01-21"
+     },
+     {
+      "label": "Land allotted to NTPC-REL",
+      "basis": [
+       "p17.3"
+      ],
+      "start": "2025-11-09"
+     },
+     {
+      "label": "Last date for land documents",
+      "basis": [
+       "p21.2",
+       "p21.4"
+      ],
+      "start": "2025-12-03"
+     },
+     {
+      "label": "Gujarat clarification allowing LURA",
+      "basis": [
+       "p17.3",
+       "p16.1"
+      ],
+      "start": "2025-12-20"
+     },
+     {
+      "label": "Tripartite agreement signed",
+      "basis": [
+       "p16.2",
+       "p17.5"
+      ],
+      "start": "2026-02-16"
+     },
+     {
+      "label": "LURA executed and filed with CTUIL",
+      "basis": [
+       "p17.4",
+       "p17.5",
+       "p21.2"
+      ],
+      "start": "2026-02-20"
+     }
+    ],
+    "note": "The Commission puts the land-document deadline at 03.12.2025 (paras 23, 25). Elsewhere the order gives 04.12.2025."
+   },
+   {
+    "type": "flow",
+    "title": "What the Commission directed after relaxing the land-document deadline",
+    "items": [
+     {
+      "label": "CTUIL scrutinises the documents",
+      "basis": [
+       "p21.5",
+       "p21.6"
+      ],
+      "detail": "CTUIL checks the land documents filed on 20.2.2026 under the GNA Regulations within 15 days of the order and informs INGEL"
+     },
+     {
+      "label": "Documents found in order",
+      "basis": [
+       "p21.6",
+       "p22.1"
+      ],
+      "detail": "CTUIL tells INGEL the land documents are in order",
+      "otherwise": "CTUIL proceeds with action under the GNA Regulations"
+     },
+     {
+      "label": "INGEL pays compensation",
+      "basis": [
+       "p21.6",
+       "p22.1"
+      ],
+      "detail": "5% of the total land BG amount, paid to CTUIL within 15 days of CTUIL's intimation, for the delay",
+      "otherwise": "CTUIL proceeds with action under the GNA Regulations"
+     },
+     {
+      "label": "Use of the compensation",
+      "basis": [
+       "p22.2"
+      ],
+      "detail": "The amount is used to reduce monthly transmission charges under the 2020 Sharing Regulations"
+     }
+    ]
+   }
+  ],
+  "checked": null,
+  "commercial": null,
+  "summary": "Indian Oil NTPC Green Energy (INGEL) is a 50:50 joint venture of IOCL and NTPC Green. It holds 600 MW connectivity at Bhuj PS for a solar project in Kutch under the Land BG route. Regulation 11A(1) of the GNA Regulations, 2022 required it to submit documents for at least 50% of the project land within 18 months of the in-principle grant of 04.06.2024. After a combined application, the land was allotted on 09.11.2025 to its group company NTPC-REL as park developer. CTUIL would not accept documents in NTPC-REL's name. On 20.12.2025 the Government of Gujarat clarified that NTPC-REL could execute a Land Use Rights Agreement (LURA) in INGEL's favour. The LURA was executed and submitted to CTUIL on 20.02.2026. The Commission noted that under the Gujarat policy a park developer can itself be the generation project developer. It found that INGEL had missed the deadline, but, given the Gujarat clarification and the project's advanced stage, it used its power to relax under Regulation 41. CTUIL must scrutinise the documents within 15 days. INGEL must then pay 5% of the total land BG amount as compensation, which will be used to reduce monthly transmission charges.",
+  "headline": "CERC relaxes INGEL's missed land-document deadline for 600 MW Bhuj connectivity; 5% BG compensation",
+  "reviewed_by": "mahak mittal",
+  "approved_at": "2026-12-03 06:26:00",
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": [
+   {
+    "type": "applies",
+    "kind": "act_section",
+    "target": "ea2003/s79",
+    "cited_as": "Section 79(1)(c) of the Electricity Act, 2003",
+    "pid": "p1.5",
+    "excerpt": "Petition under Section 79(1)(c) of the Electricity Act, 2003 read with Regulation 41 and 42",
+    "page": 1
+   }
+  ]
  }
 ]
