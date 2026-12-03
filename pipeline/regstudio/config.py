@@ -36,7 +36,24 @@ MEMORY = Path(os.environ.get("REGSTUDIO_MEMORY", DATA / "memory"))   # approved 
 # (local password or Cloudflare Access): their verified emails, comma-separated. Empty by default.
 SENIOR_REVIEWERS = {e.strip().lower() for e in os.environ.get("REGSTUDIO_SENIOR_REVIEWERS", "").split(",") if "@" in e}
 COMMENTS = Path(os.environ.get("REGSTUDIO_COMMENTS", DATA / "comments"))  # Studio comment drafts as Markdown files
-CLAUDE_BIN = os.environ.get("REGSTUDIO_CLAUDE_BIN", "claude")
+def _find_claude() -> str:
+    """Background jobs start with a bare PATH, so look where Claude Code is usually installed."""
+    import glob
+    import shutil
+    if os.environ.get("REGSTUDIO_CLAUDE_BIN"):
+        return os.environ["REGSTUDIO_CLAUDE_BIN"]
+    found = shutil.which("claude")
+    if found:
+        return found
+    home = os.path.expanduser("~")
+    for d in [f"{home}/.local/bin", f"{home}/.claude/local", "/opt/homebrew/bin", "/usr/local/bin",
+              *sorted(glob.glob(f"{home}/.nvm/versions/node/*/bin"), reverse=True), f"{home}/.npm-global/bin"]:
+        if os.access(f"{d}/claude", os.X_OK):
+            return f"{d}/claude"
+    return "claude"
+
+
+CLAUDE_BIN = _find_claude()
 CLAUDE_MODEL = os.environ.get("REGSTUDIO_CLAUDE_MODEL", "")
 CLAUDE_TIMEOUT_S = int(os.environ.get("REGSTUDIO_CLAUDE_TIMEOUT", "900"))
 
