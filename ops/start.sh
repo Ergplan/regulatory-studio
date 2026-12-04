@@ -4,6 +4,7 @@
 #   ~/Downloads/regulatory-studio/ops/start.sh
 # Safe to run again at any time: every step carries on from where the last run stopped.
 set -u
+setopt null_glob 2>/dev/null || true
 cd "$(dirname "$0")/.."
 say() { echo; echo "▶ $*"; }
 # macOS does not let background jobs read Downloads, Desktop or Documents. If the project is there, move it to the

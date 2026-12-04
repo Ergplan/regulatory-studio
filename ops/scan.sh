@@ -5,6 +5,7 @@
 # Nothing reaches the public site from here: that needs a reviewer's approval.
 # Each stage resumes from database state, so a run cut short by a usage limit is finished by the next.
 set -u
+setopt null_glob 2>/dev/null || true   # a pattern with no match (e.g. no ~/.nvm) must not stop the scan
 cd "$(dirname "$0")/.."
 source .venv/bin/activate
 [ -f ops/studio.env ] && { set -a; source ops/studio.env; set +a; }
