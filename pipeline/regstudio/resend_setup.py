@@ -64,9 +64,10 @@ def _records(domain: dict) -> list[dict]:
     sub = DOMAIN[: -len(zone) - 1] if DOMAIN != zone else ""
     out = []
     for r in domain.get("records", []):
-        name = r["name"]
-        host = f"{name}.{DOMAIN}" if name and name != "@" else DOMAIN
-        rel = ".".join(p for p in (name if name != "@" else "", sub) if p)
+        name = r["name"] if r["name"] != "@" else ""
+        # Resend gives names relative to the root domain ("send.rgstudio"); older replies were relative to DOMAIN ("send")
+        rel = name if (not sub or name == sub or name.endswith("." + sub)) else ".".join(p for p in (name, sub) if p)
+        host = f"{rel}.{zone}" if rel else zone
         out.append({"purpose": r.get("record"), "type": r["type"], "host": host, "zone": zone, "name_in_zone": rel,
                     "value": r["value"], "priority": r.get("priority"), "status": r.get("status")})
     return out

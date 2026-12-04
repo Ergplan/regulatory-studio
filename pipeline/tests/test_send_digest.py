@@ -63,7 +63,7 @@ def test_resend_setup_adds_the_domain_and_list_and_keeps_the_key_out_of_shared_f
         if url.endswith("/domains"):
             return R({"id": "dom1", "name": json["name"], "status": "not_started", "records": [
                 {"record": "DKIM", "name": "resend._domainkey", "type": "TXT", "value": "p=ABC", "status": "not_started"},
-                {"record": "SPF", "name": "send", "type": "MX", "value": "feedback-smtp.us-east-1.amazonses.com", "priority": 10}]})
+                {"record": "SPF", "name": "send.rgstudio", "type": "MX", "value": "feedback-smtp.us-east-1.amazonses.com", "priority": 10}]})
         if url.endswith("/segments") and method == "GET":
             return R({"data": []})
         return R({"id": "seg1", "name": json["name"]})
@@ -72,6 +72,7 @@ def test_resend_setup_adds_the_domain_and_list_and_keeps_the_key_out_of_shared_f
     assert ("POST", "/domains", {"name": "rgstudio.joulewise.tech"}) in calls
     assert st["segment_id"] == "seg1" and st["from"].endswith("<digest@rgstudio.joulewise.tech>")
     assert [r["name_in_zone"] for r in st["records"]] == ["resend._domainkey.rgstudio", "send.rgstudio"]
+    assert st["records"][1]["host"] == "send.rgstudio.joulewise.tech"
     assert "re_test_123" not in (tmp_path / "resend_setup.json").read_text()
     envtext = (tmp_path / "studio.env").read_text()
     assert 'RESEND_API_KEY="re_test_123"' in envtext and oct((tmp_path / "studio.env").stat().st_mode)[-3:] == "600"
