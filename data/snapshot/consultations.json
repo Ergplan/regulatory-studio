@@ -241,7 +241,109 @@
    "reviewers": 2,
    "numbers": true
   },
-  "commercial": null,
+  "commercial": {
+   "title": "What the transmission-charge waiver could be worth to a buyer of solar power",
+   "question": "How much in inter-State transmission charges could a full waiver save on a 100 MW solar project's supply in a year, compared with a half waiver?",
+   "inputs": [
+    {
+     "id": "cap_mw",
+     "label": "Contracted solar capacity",
+     "value": 100,
+     "unit": "MW",
+     "assumption": "A round, typical size for an inter-State solar project under a long-term PPA."
+    },
+    {
+     "id": "cuf",
+     "label": "Capacity utilisation factor",
+     "value": 0.25,
+     "unit": "",
+     "assumption": "About 25% is a common annual figure for utility-scale solar in India."
+    },
+    {
+     "id": "hours",
+     "label": "Hours in a year",
+     "value": 8760,
+     "unit": "h",
+     "assumption": "Standard number of hours in a non-leap year."
+    },
+    {
+     "id": "ists_rate",
+     "label": "Inter-State transmission charge on drawal",
+     "value": 0.5,
+     "unit": "Rs/kWh",
+     "assumption": "A round illustrative level for ISTS charges. The document does not state a rate."
+    },
+    {
+     "id": "w_full",
+     "label": "Waiver at the top step of Table 6",
+     "value": 100,
+     "unit": "%",
+     "basis": [
+      "p2.6",
+      "p2.8"
+     ]
+    },
+    {
+     "id": "w_half",
+     "label": "Waiver at the 1.7.2026 to 30.6.2027 step of Table 6",
+     "value": 50,
+     "unit": "%",
+     "basis": [
+      "p2.6"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "id": "energy_kwh",
+     "label": "Energy delivered in a year",
+     "expr": "cap_mw * 1000 * hours * cuf",
+     "value": 219000000.0,
+     "shown": "21,90,00,000",
+     "unit": "kWh"
+    },
+    {
+     "id": "charge_cr",
+     "label": "Transmission charges in a year with no waiver",
+     "expr": "energy_kwh * ists_rate / 1e7",
+     "value": 10.95,
+     "shown": "10.95",
+     "unit": "Rs crore"
+    },
+    {
+     "id": "saved_full",
+     "label": "Yearly saving at the full waiver",
+     "expr": "charge_cr * w_full / 100",
+     "value": 10.95,
+     "shown": "10.95",
+     "unit": "Rs crore"
+    },
+    {
+     "id": "saved_half",
+     "label": "Yearly saving at the half waiver",
+     "expr": "charge_cr * w_half / 100",
+     "value": 5.47,
+     "shown": "5.47",
+     "unit": "Rs crore"
+    },
+    {
+     "id": "gap",
+     "label": "Difference between the full and half waiver each year",
+     "expr": "saved_full - saved_half",
+     "value": 5.47,
+     "shown": "5.47",
+     "unit": "Rs crore"
+    }
+   ],
+   "takeaway": "On these assumptions, a full waiver would save about Rs 10.95 crore of transmission charges a year, against Rs 5.47 crore at the half step, a gap of Rs 5.47 crore a year for up to the contract tenure.",
+   "caveats": [
+    "The ISTS charge rate and solar output are assumptions. Actual charges depend on the CERC sharing mechanism and the buyer's drawal.",
+    "The text of Table 6 as extracted is garbled. Which waiver step applies under sub-clause (h-i) should be confirmed against the original.",
+    "This is a draft open for comments. The waiver also depends on reaching COD within two months of GNA becoming effective and on the PPA or PSA staying in force."
+   ],
+   "approved_by": null,
+   "draft": true
+  },
   "comments": {},
   "source_url": "https://cercind.gov.in/2026/draft_reg/Supplementary-Draft-Notification2026.pdf",
   "related": [
