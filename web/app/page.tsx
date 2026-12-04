@@ -18,7 +18,7 @@ const CHOICES: [GroupKey | null, string, string, string][] = [
   [null, "Regulatory or legal team", "Open consultations and cues for comments", "/consultations"],
 ];
 
-function blocksFor(code: string): { blocks: Block[]; total: number; drafts: number; orders: number } {
+function blocksFor(code: string): { blocks: Block[]; all: Block[]; total: number; drafts: number; orders: number } {
   const drafts = consultations.filter((c) => c.commission === code);
   const open = drafts.filter(isOpen).sort(byDeadline);
   const ords = orders.filter((o) => o.commission === code);
@@ -30,16 +30,19 @@ function blocksFor(code: string): { blocks: Block[]; total: number; drafts: numb
     ...ords.map((o) => ({ id: o.id, href: o.path, kind: "Order" as const, title: o.headline || o.title || orderLabel(o), summary: o.summary, date: o.date ?? "",
       tab: `Order · ${fmtDate(o.date)}`, impact: o.impact, draftable: false, unreviewed: !!o.draft, rating: o.rating })),
   ];
-  // rated high by the team first, then items with an impact assessment; otherwise drafts by deadline and orders by date
-  all.sort((a, b) => Number(b.rating === "high") - Number(a.rating === "high") || Number(!!b.impact) - Number(!!a.impact));
-  return { blocks: all.slice(0, PER_CHAPTER), total: all.length, drafts: drafts.length, orders: ords.length };
+  // newest first, so a new order or draft always shows; among items of the same date, those rated high by the team first
+  all.sort((a, b) => b.date.localeCompare(a.date) || Number(b.rating === "high") - Number(a.rating === "high") || Number(!!b.impact) - Number(!!a.impact));
+  return { blocks: all.slice(0, PER_CHAPTER), all, total: all.length, drafts: drafts.length, orders: ords.length };
 }
 
 export default function Home() {
   const codes = Object.keys(GEO).filter((k) => site.commissions[k]);
   const chapters = codes.map((code) => ({ code, ...blocksFor(code) }));
   const live = chapters.filter((c) => c.blocks.length);
-  const updates = live.flatMap((c) => c.blocks.map((b) => ({ ...b, code: c.code }))).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 8);
+  // the newest items across all commissions, not only those shown in each commission's section
+  const updates = chapters.flatMap((c) => c.all.map((b) => ({ ...b, code: c.code }))).filter((b) => b.date)
+    .sort((a, b) => b.date.localeCompare(a.date)).slice(0, 8);
+  const onPage = new Set(live.flatMap((c) => c.blocks.map((b) => b.id)));
 
   return (<>
     <section className="cover-hero wide">
@@ -61,10 +64,10 @@ export default function Home() {
           <h2 className="label">Key regulatory updates</h2>
           {updates.length ? (
             <ol className="updates">{updates.map((u) => (
-              <li key={u.id}><a href={`#u-${u.id.slice(0, 10)}`}>
+              <li key={u.id}><a href={onPage.has(u.id) ? `#u-${u.id.slice(0, 10)}` : u.href}>
                 <span className="u-code">{u.code.toUpperCase()}</span>
                 <span className="u-title">{u.rating === "high" && <HighBadge />}{u.impact?.headline || u.title}</span>
-                <span className="u-meta">{u.kind}{u.date ? ` · ${fmtDate(u.date)}` : ""}</span>
+                <span className="u-meta">{u.kind}{u.date ? ` · ${fmtDate(u.date)}` : ""}{u.unreviewed ? " · awaiting legal review" : ""}</span>
               </a></li>))}</ol>
           ) : <p className="muted">The first reviewed updates are being prepared. Coverage: {codes.map((k) => k.toUpperCase()).join(", ")}.</p>}
         </section>
