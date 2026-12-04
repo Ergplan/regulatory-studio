@@ -6689,6 +6689,747 @@
   "links": []
  },
  {
+  "id": "1d6eee4514026ba54583418da29aa415eb8d5ef227dccbec5e983f853aa91120",
+  "path": "/orders/cerc/2026/1-rp-2025-along-with-ia-01-2025-in-12-tt-2023-1d6eee",
+  "commission": "cerc",
+  "doc_type": "order",
+  "title": "Damodar Valley Corporation",
+  "case_number": "Petition No. 1/RP/2025 along with IA 01/2025 in 12/TT/2023",
+  "date": "2026-11-23",
+  "source_url": "https://cercind.gov.in/2026/Orders/1-RP-2025.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/1d6eee4514026ba5.pdf",
+  "draft": true,
+  "topics": [
+   "transmission-tariff"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Damodar Valley Corporation",
+    "role": "petitioner"
+   },
+   {
+    "name": "West Bengal State Electricity Distribution Company Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Jharkhand Bijlee Vitran Nigam Limited",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether the Commission's order of 19.5.2024 in Petition No. 12/TT/2023 had an error apparent on the face of the record. That order directed DVC to segregate its existing T&D network into transmission and distribution assets as on 31.3.2019, with their capital cost, and to consult the CEA on future changes to the network. DVC also asked the Commission to clarify that CEA approval is needed only for assets above 66 kV that have regional importance.",
+  "outcome": "The Commission condoned the 89-day delay in filing. It held that a clarification is outside review jurisdiction and that DVC's contentions on CEA consultation and segregation lacked merit. It found no apparent errors in the impugned order and disposed of the review petition.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "timeline",
+    "title": "From the impugned order to the review decision",
+    "items": [
+     {
+      "label": "Impugned order in Petition No. 12/TT/2023",
+      "basis": [
+       "p2.1"
+      ],
+      "start": "2024-05-19"
+     },
+     {
+      "label": "Last day to file the review (40-day limit)",
+      "basis": [
+       "p10.7"
+      ],
+      "start": "2024-06-30"
+     },
+     {
+      "label": "Review petition filed",
+      "basis": [
+       "p10.7"
+      ],
+      "start": "2024-09-25"
+     },
+     {
+      "label": "Hearing; order reserved",
+      "basis": [
+       "p9.5",
+       "p10.1"
+      ],
+      "start": "2025-02-20"
+     },
+     {
+      "label": "APTEL judgment in Appeal No. 227 of 2025",
+      "basis": [
+       "p18.1"
+      ],
+      "start": "2026-04-24"
+     },
+     {
+      "label": "Review petition disposed of",
+      "basis": [
+       "p1.5",
+       "p23.1"
+      ],
+      "start": "2026-11-23"
+     }
+    ],
+    "note": "The Commission put the 40-day limit at 30.6.2024 and condoned the delay of about 89 days."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Damodar Valley Corporation (DVC) sought review of CERC's order of 19.5.2024 in Petition No. 12/TT/2023. That order allowed tariff for four transmission assets for 2019-24. It also directed DVC to segregate its existing T&D network into transmission and distribution assets as on 31.3.2019, with their capital cost, and to consult the CEA before future additions or changes to the network. DVC argued three points. Section 22 of the DVC Act empowers it to build transmission lines. The CEA's Transmission Planning Criteria Manual requires approval only at 66 kV and above for assets of regional importance. Its network has long been treated as a unified deemed ISTS with a single annual fixed charge. The Commission condoned the 89-day delay in filing. It held that Section 22 sets no procedure or voltage threshold that exempts DVC from CEA approval, and that a clarification is outside review jurisdiction. It also held that the Manual does not restrict CEA approval below 66 kV, noting that DVC itself had sought CEA approval for works up to 33 kV. Relying on APTEL's judgment of 24.4.2026 in Appeal No. 227 of 2025, it held that segregation is essential. Finding no apparent errors, it disposed of the petition.",
+  "headline": "CERC keeps DVC's duty to split T&D assets and consult CEA on network changes",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "074c5e25436b547648d804a26f58e9f2684112bb7803e6da8d1898d56f165e73",
+  "path": "/orders/tnerc/2026/m-p-no-16-of-2026-074c5e",
+  "commission": "tnerc",
+  "doc_type": "order",
+  "title": "Chief Financial Controller/Regulatory Cell, TNPDCL",
+  "case_number": "M.P.No.16 of 2026",
+  "date": "2026-11-24",
+  "source_url": "https://tnerc.tn.gov.in/Orders/files/CO-MPNo16%20261120261809.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/074c5e25436b5476.pdf",
+  "draft": true,
+  "topics": [
+   "additional-surcharge",
+   "open-access"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "The Chief Financial Controller/Regulatory Cell, Tamil Nadu Power Distribution Corporation Ltd. (TNPDCL)",
+    "role": "petitioner"
+   }
+  ],
+  "issue": "Whether an additional surcharge should be levied on open access consumers buying power through third-party sale and power exchanges for 01-04-2026 to 30-09-2026. The question was whether TNPDCL's power purchase commitments were stranded, based on data for April to September 2025.",
+  "outcome": "The Commission found that the adjusted demand charges of Rs.512.97 crore were higher than the Rs.269.05 crore in fixed charges for capacity stranded by open access. It set the additional surcharge at Nil for 01-04-2026 to 30-09-2026 and disposed of M.P.No.16 of 2026.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Fixed charges of stranded capacity against adjusted demand charges, Apr–Sep 2025",
+    "items": [
+     {
+      "label": "Fixed charges of stranded capacity (549.61 MW)",
+      "basis": [
+       "p7.2",
+       "p6.4"
+      ],
+      "value": 269.05,
+      "tag": "stranded fixed cost"
+     },
+     {
+      "label": "Adjusted demand charges",
+      "basis": [
+       "p7.2",
+       "p6.4"
+      ],
+      "value": 512.97,
+      "tag": "adjusted demand charges"
+     }
+    ],
+    "unit": "Rs crore",
+    "note": "Figures are from TNPDCL's calculation, which the Commission accepted after scrutiny. No surcharge is due because the first is lower."
+   },
+   {
+    "type": "timeline",
+    "title": "Data period, surcharge period, hearing and order",
+    "items": [
+     {
+      "label": "Data period used for the calculation",
+      "basis": [
+       "p5.2"
+      ],
+      "start": "2025-04-01",
+      "end": "2025-09-30"
+     },
+     {
+      "label": "Period the surcharge covers (set at Nil)",
+      "basis": [
+       "p1.3",
+       "p7.2"
+      ],
+      "start": "2026-04-01",
+      "end": "2026-09-30"
+     },
+     {
+      "label": "Daily order: petition put online for objections",
+      "basis": [
+       "p5.1"
+      ],
+      "start": "2026-09-23"
+     },
+     {
+      "label": "Final hearing",
+      "basis": [
+       "p1.2"
+      ],
+      "start": "2026-10-29"
+     },
+     {
+      "label": "Order",
+      "basis": [
+       "p1.1"
+      ],
+      "start": "2026-11-24"
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "TNPDCL filed a miscellaneous petition asking the Tamil Nadu Electricity Regulatory Commission to set the additional surcharge for open access consumers buying power through third-party sale and power exchanges. The period was 1 April 2026 to 30 September 2026, using data for April to September 2025. TNPDCL itself asked for the surcharge to be set at Nil. Under Section 42(4) of the Electricity Act, 2003 and Regulation 24 of the Grid Connectivity and Intra-State Open Access Regulations, 2014, the surcharge applies only if the licensee's power purchase commitments are stranded or it has an unavoidable obligation to bear fixed costs under such a contract. The petition was posted online for objections and none were received. The Commission followed the method it used in M.P.No.18 of 2020, which the Appellate Tribunal for Electricity upheld. It examined the availability and scheduling of power block by block, in 15-minute blocks. It found an average of 549.61 MW stranded because of open access, with fixed charges of Rs.269.05 crore. The adjusted demand charges of Rs.512.97 crore were higher than that amount, so the Commission held that no additional surcharge is due and set it at Nil for the period. The petition was disposed of.",
+  "headline": "Tamil Nadu sets additional surcharge for open access consumers at nil for April–September 2026",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "bf6a71f10fb279f8516b5e9a7a4c10fe29885fae6a507fa3c139272cd6a1dc2a",
+  "path": "/orders/tnerc/2026/m-p-no-17-of-2026-bf6a71",
+  "commission": "tnerc",
+  "doc_type": "order",
+  "title": "Chief Financial Controller/Regulatory Cell, TNPDCL",
+  "case_number": "M.P.No.17 of 2026",
+  "date": "2026-11-24",
+  "source_url": "https://tnerc.tn.gov.in/Orders/files/CO-MPNo17%20261120261810.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/bf6a71f10fb279f8.pdf",
+  "draft": true,
+  "topics": [
+   "additional-surcharge",
+   "open-access"
+  ],
+  "significance": 4,
+  "parties": [
+   {
+    "name": "Tamil Nadu Power Distribution Corporation Ltd. (TNPDCL), represented by its CFC/Regulatory Cell",
+    "role": "petitioner"
+   }
+  ],
+  "issue": "Whether TNPDCL's power purchase commitments were stranded because of open access, and what additional surcharge under Section 42(4) of the Electricity Act, 2003 and Regulation 24 of the TNERC Grid Connectivity and Intra-State Open Access Regulations, 2014 open access consumers should pay for 01.10.2026 to 31.03.2027, based on data for 01.10.2025 to 31.03.2026.",
+  "outcome": "The Commission allowed the petition. It held that TNPDCL's power purchase obligations were and continue to be stranded. It fixed the additional surcharge at Rs 0.63/kWh, applicable from 01.10.2026 to 31.03.2027. The surcharge applies to open access consumers buying power through third-party sale and power exchanges and is charged on energy they actually draw.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Fixed cost of stranded capacity, demand charges adjusted, and net amount to recover",
+    "items": [
+     {
+      "label": "Fixed charges of stranded capacity",
+      "basis": [
+       "p31.3",
+       "p29.6"
+      ],
+      "value": 384.18,
+      "tag": "approved"
+     },
+     {
+      "label": "Demand charges to be adjusted",
+      "basis": [
+       "p30.1"
+      ],
+      "value": 203.28,
+      "tag": "deducted"
+     },
+     {
+      "label": "Net stranded charges recoverable",
+      "basis": [
+       "p30.1"
+      ],
+      "value": 180.91,
+      "tag": "approved"
+     }
+    ],
+    "unit": "Rs crore",
+    "note": "Commission's approved figures (Table 2), using data for October 2025 to March 2026"
+   },
+   {
+    "type": "bars",
+    "title": "Capacity not availed, OA allowed and capacity stranded due to OA (six-month averages)",
+    "items": [
+     {
+      "label": "Capacity not availed (avg.)",
+      "basis": [
+       "p28.2",
+       "p30.3"
+      ],
+      "value": 926.24,
+      "context": true
+     },
+     {
+      "label": "OA allowed (avg.)",
+      "basis": [
+       "p20.5"
+      ],
+      "value": 712.25,
+      "context": true
+     },
+     {
+      "label": "Capacity stranded due to OA",
+      "basis": [
+       "p28.5",
+       "p30.3"
+      ],
+      "value": 486.76,
+      "tag": "adopted"
+     }
+    ],
+    "unit": "MW",
+    "note": "Averages for October 2025 to March 2026; only the stranded figure due to OA is used to set the surcharge"
+   },
+   {
+    "type": "timeline",
+    "title": "Data period, filing, reconstitution, hearing, order and surcharge period",
+    "items": [
+     {
+      "label": "Data period used",
+      "basis": [
+       "p2.4",
+       "p2.5"
+      ],
+      "start": "2025-10-01",
+      "end": "2026-03-31"
+     },
+     {
+      "label": "Petition filed",
+      "basis": [
+       "p32.6"
+      ],
+      "start": "2026-08-20"
+     },
+     {
+      "label": "Commission constituted (G.O. No. 101)",
+      "basis": [
+       "p32.6"
+      ],
+      "start": "2026-09-18"
+     },
+     {
+      "label": "Petition admitted and heard",
+      "basis": [
+       "p32.7"
+      ],
+      "start": "2026-09-23"
+     },
+     {
+      "label": "Order dated",
+      "basis": [
+       "p1.2"
+      ],
+      "start": "2026-11-24"
+     },
+     {
+      "label": "Surcharge of Rs 0.63/kWh applies",
+      "basis": [
+       "p34.1"
+      ],
+      "start": "2026-10-01",
+      "end": "2027-03-31"
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "TNPDCL asked the Tamil Nadu Electricity Regulatory Commission to set the additional surcharge under Section 42(4) of the Electricity Act for October 2026 to March 2027, using data from October 2025 to March 2026. The Commission used the method from M.P. 18 of 2020, which APTEL upheld in Appeal No. 177 of 2021. It accepted fixed capacity charges of Rs 8,795.16 crore for the six months. That works out to Rs 0.79 crore per MW of average availability (11,143.42 MW). It used 15-minute SLDC block data and took the lower of open access scheduled energy and capacity not availed in each block. This gave an average stranded capacity due to open access of 486.76 MW, with a fixed cost of Rs 384.18 crore. It deducted Rs 203.28 crore of net demand charges recovered from open access consumers. The remaining Rs 180.91 crore, spread over 2,891.13 MU, gave a surcharge of Rs 0.63/kWh. The surcharge applies from 1 October 2026 to energy actually drawn by open access consumers buying through third-party sale and power exchanges. The Commission said the order was late because the Commission was only reconstituted on 18 September 2026. It repeated its direction to file six-monthly petitions in advance.",
+  "headline": "Tamil Nadu sets Rs 0.63/kWh additional surcharge on open access for Oct 2026–Mar 2027",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "918c96070ea55c53b568cd9ec924edfbd8baa0b6d3228606b1f93d3a30aa4437",
+  "path": "/orders/tnerc/2026/m-p-no-53-of-2025-918c96",
+  "commission": "tnerc",
+  "doc_type": "order",
+  "title": "Chief Financial Controller/Regulatory Cell, TNPDCL",
+  "case_number": "M.P.No.53 of 2025",
+  "date": "2026-11-24",
+  "source_url": "https://tnerc.tn.gov.in/Orders/files/CO-MPNo53%20261120261817.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/918c96070ea55c53.pdf",
+  "draft": true,
+  "topics": [
+   "additional-surcharge",
+   "open-access"
+  ],
+  "significance": 4,
+  "parties": [
+   {
+    "name": "Tamil Nadu Power Distribution Corporation Ltd. (TNPDCL), represented by its CFC/Regulatory Cell",
+    "role": "petitioner"
+   }
+  ],
+  "issue": "Whether TNPDCL's power purchase commitments were stranded by open access, and what additional surcharge open access consumers should pay for 01.10.2025 to 31.03.2026, based on data for 01.10.2024 to 31.03.2025. TNPDCL claimed Rs 1.14 per kWh.",
+  "outcome": "The Commission allowed the petition. It held that the licensee's power purchase obligations have been and continue to be stranded. It set the additional surcharge at Rs 1.12 per kWh, not the Rs 1.14 claimed, collectable for 1 October 2025 to 31 March 2026 on open access power actually drawn by consumers buying through third-party sale and power exchanges.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Additional surcharge: TNPDCL's claim, the Commission's rate and earlier rates",
+    "items": [
+     {
+      "label": "TNPDCL claim, Oct 2025–Mar 2026",
+      "basis": [
+       "p61.6",
+       "p9.1"
+      ],
+      "value": 1.14,
+      "tag": "petitioner's claim"
+     },
+     {
+      "label": "Approved by TNERC, Oct 2025–Mar 2026",
+      "basis": [
+       "p61.6",
+       "p66.3"
+      ],
+      "value": 1.12,
+      "tag": "adopted"
+     },
+     {
+      "label": "M.P. 19 of 2024",
+      "basis": [
+       "p13.12"
+      ],
+      "value": 0.29,
+      "tag": "earlier rate",
+      "context": true
+     },
+     {
+      "label": "M.P. 13 of 2025 (up to 30.09.2025)",
+      "basis": [
+       "p14.1"
+      ],
+      "value": 0.1,
+      "tag": "earlier rate",
+      "context": true
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "Earlier rates come from REPA's list of dates (M.P. 19 of 2024 and M.P. 13 of 2025) and are shown for comparison only."
+   },
+   {
+    "type": "bars",
+    "title": "Average capacity, October 2024 to March 2025: not availed, open access, stranded by OA",
+    "items": [
+     {
+      "label": "Capacity not availed (avg.)",
+      "basis": [
+       "p60.8",
+       "p61.5"
+      ],
+      "value": 1000.75
+     },
+     {
+      "label": "OA allowed (avg.)",
+      "basis": [
+       "p60.8"
+      ],
+      "value": 601.73
+     },
+     {
+      "label": "Capacity stranded due to OA",
+      "basis": [
+       "p60.8",
+       "p62.1"
+      ],
+      "value": 441.83,
+      "tag": "adopted"
+     }
+    ],
+    "unit": "MW",
+    "note": "Six-month averages in the table the Commission approved (Table-3)."
+   },
+   {
+    "type": "timeline",
+    "title": "Data period, levy period and the course of the petition",
+    "items": [
+     {
+      "label": "Data period",
+      "basis": [
+       "p50.3"
+      ],
+      "start": "2024-10-01",
+      "end": "2025-03-31"
+     },
+     {
+      "label": "Petition filed",
+      "basis": [
+       "p9.3"
+      ],
+      "start": "2025-08-06"
+     },
+     {
+      "label": "High Court interim injunction",
+      "basis": [
+       "p64.1"
+      ],
+      "start": "2025-08-28"
+     },
+     {
+      "label": "Levy period",
+      "basis": [
+       "p50.3",
+       "p66.3"
+      ],
+      "start": "2025-10-01",
+      "end": "2026-03-31"
+     },
+     {
+      "label": "Writ petition dismissed",
+      "basis": [
+       "p64.2"
+      ],
+      "start": "2026-02-09"
+     },
+     {
+      "label": "Commission's order",
+      "basis": [
+       "p1.1"
+      ],
+      "start": "2026-11-24"
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "TNPDCL asked the Commission to fix the additional surcharge payable by open access consumers for 1 October 2025 to 31 March 2026. It used data for October 2024 to March 2025 and claimed Rs 1.14 per kWh. Stakeholders, including the Renewable Energy Producers Association, objected. They argued that the levy period had ended, that TNPDCL was short of power during the data period and that the computation was flawed. The Commission followed the block-wise method of M.P. 18 of 2020, which APTEL upheld in Appeal No. 177 of 2021. It noted that the Supreme Court appeal against that judgment is pending but has no stay. In each 15-minute block it compared capacity not availed with open access scheduled, and accepted 441.83 MW of capacity stranded by open access. It limited the fixed cost of TNPGCL and TNGECL stations to their FY 2024-25 true-up orders. That cut total fixed cost from Rs 8,877.84 crore to Rs 8,790.78 crore and gave a rate of Rs 1.12 per kWh. It held that the delay caused by the High Court injunction is not a ground for not levying the surcharge. The rate applies for the whole period to power actually drawn by open access consumers buying through third-party sale and power exchanges. Requests to pay in instalments may be considered.",
+  "headline": "Tamil Nadu sets open access additional surcharge at Rs 1.12/kWh for October 2025–March 2026",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "ae6d29e3ab8c03638b9fddfcf74b852634a29da8c288f47044915dd10fceae85",
+  "path": "/orders/cerc/2026/287-tt-2023-ae6d29",
+  "commission": "cerc",
+  "doc_type": "order",
+  "title": "Assam Electricity Grid Corporation Limited",
+  "case_number": "Petition No. 287/TT/2023",
+  "date": "2026-11-26",
+  "source_url": "https://cercind.gov.in/2026/Orders/287-TT-2023.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/ae6d29e3ab8c0363.pdf",
+  "draft": true,
+  "topics": [
+   "transmission-tariff",
+   "ists-charges"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Assam Electricity Grid Corporation Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "Power Grid Corporation of India Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Meghalaya Power Transmission Corporation Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Manipur State Power Company Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Department of Power, Nagaland",
+    "role": "respondent"
+   },
+   {
+    "name": "Tripura State Electricity Corporation Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "North Eastern Region Power Committee",
+    "role": "respondent"
+   },
+   {
+    "name": "North Eastern Region Load Dispatch Centre",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether CERC should set 2019-24 transmission tariff, for inclusion in Point of Connection charges, for five AEGCL lines that connect Assam with other States and for eight intra-State AEGCL lines that AEGCL says are incidental to inter-State transmission.",
+  "outcome": "CERC condoned the late filing but denied carrying costs up to 9.6.2023. It allowed only normative O&M expenses and interest on working capital for the five natural inter-State lines and refused O&M for their line bays. It rejected the tariff claim for all eight incidental lines for the whole 2019-24 period.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Annual fixed charges approved for 2019-20, natural inter-State lines",
+    "items": [
+     {
+      "label": "132 kV D/C Kahilipara - Umtru I & II",
+      "basis": [
+       "p30.17",
+       "p19.12"
+      ],
+      "value": 4.96,
+      "tag": "approved"
+     },
+     {
+      "label": "132 kV S/C Jiribam - Pailapool",
+      "basis": [
+       "p30.17",
+       "p20.15"
+      ],
+      "value": 3.95,
+      "tag": "approved"
+     },
+     {
+      "label": "132 kV S/C Dimapur - Bokajan",
+      "basis": [
+       "p30.17",
+       "p20.16"
+      ],
+      "value": 4.08,
+      "tag": "approved"
+     },
+     {
+      "label": "132 kV S/C Dullavcherra - Dharmanagar",
+      "basis": [
+       "p30.17",
+       "p20.17"
+      ],
+      "value": 6.84,
+      "tag": "approved"
+     },
+     {
+      "label": "132 kV S/C Panchgram - Lumshnong",
+      "basis": [
+       "p30.17",
+       "p20.18"
+      ],
+      "value": 7.9,
+      "tag": "approved"
+     }
+    ],
+    "unit": "Rs lakh",
+    "note": "Commission's approved figures. AEGCL had claimed Rs 20.73 to 38.52 lakh per line for 2019-20."
+   },
+   {
+    "type": "flow",
+    "title": "How CERC dealt with the eight incidental lines, 2019-24",
+    "items": [
+     {
+      "label": "FY 2019-20 to 31.10.2020: 2010 Sharing Regulations",
+      "basis": [
+       "p21.6",
+       "p21.7",
+       "p25.4",
+       "p25.5"
+      ],
+      "detail": "The line must be certified by the RPC as carrying inter-State power",
+      "otherwise": "None of the eight was certified for this period (only Agia-BTPS I & II, above 50%, and only for 2016-17), so the claim is rejected"
+     },
+     {
+      "label": "From 1.11.2020: 2020 Sharing Regulations",
+      "basis": [
+       "p26.1",
+       "p28.5",
+       "p28.6"
+      ],
+      "detail": "The line must have been planned, developed or approved as part of the ISTS",
+      "otherwise": "Never planned as ISTS. Later inter-State use does not give it that status, so the claim is rejected"
+     },
+     {
+      "label": "Result",
+      "basis": [
+       "p30.18"
+      ],
+      "detail": "AFC approved of 0.00 for all eight incidental lines in every year of 2019-24"
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "title": "Filing dates and the Sharing Regulations applied",
+    "items": [
+     {
+      "label": "Due date for the 2019-24 tariff application",
+      "basis": [
+       "p6.7"
+      ],
+      "start": "2019-10-31"
+     },
+     {
+      "label": "Incidental lines assessed under 2010 Sharing Regulations",
+      "basis": [
+       "p21.6",
+       "p21.7"
+      ],
+      "start": "2019-04-01",
+      "end": "2020-10-31"
+     },
+     {
+      "label": "Incidental lines assessed under 2020 Sharing Regulations",
+      "basis": [
+       "p21.7",
+       "p26.2"
+      ],
+      "start": "2020-11-01",
+      "end": "2024-03-31"
+     },
+     {
+      "label": "Petition filed; no carrying cost up to this date",
+      "basis": [
+       "p6.7"
+      ],
+      "start": "2023-06-09"
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Assam Electricity Grid Corporation Limited (AEGCL) asked CERC to approve 2019-24 transmission tariff for five natural inter-State lines and for eight intra-State lines it called incidental to inter-State transmission, so that they could be included in Point of Connection charges. CERC condoned the late filing but denied carrying costs up to 9.6.2023, the filing date. Capital cost data were not available, so AEGCL claimed only O&M expenses and interest on working capital for the natural lines. CERC disallowed O&M for line bays because its 2012 order certified only the five lines, and it applied the per-km O&M norms of the 2019 Tariff Regulations. For example, it approved Rs 4.96 lakh for the Kahilipara-Umtru line for 2019-20, against Rs 38.52 lakh claimed. For the eight incidental lines, CERC rejected tariff up to 31.10.2020 because the regional power committee had not certified any of them as carrying inter-State power for that period. Only Agia-BTPS I and II had been found above 50%, and only for 2016-17. From 1.11.2020 it rejected them because they were never planned as inter-State lines, and later use does not give them that status. The approved charges are to be adjusted against AEGCL's ARR approved by AERC. They enter the pool based on availability certified by the regional power committee.",
+  "headline": "CERC cuts AEGCL's inter-State line tariff claims and rejects all eight incidental lines",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
   "id": "87d6f5e5bea3234997359f1fe42378a46c8ba0183983f9c8e0f06dc8cd0961d5",
   "path": "/orders/cerc/2026/956-mp-2025-87d6f5",
   "commission": "cerc",
@@ -6856,5 +7597,664 @@
     "page": 1
    }
   ]
+ },
+ {
+  "id": "1c7d039c9da7b40c9f2b884b01ff2337bf8b275f80da1f2d99c715e0b4e0466a",
+  "path": "/orders/cerc/2026/258-gt-2026-1c7d03",
+  "commission": "cerc",
+  "doc_type": "order",
+  "title": "NHPC Limited",
+  "case_number": "Petition No. 258/GT/2026",
+  "date": "2026-12-02",
+  "source_url": "https://cercind.gov.in/2026/Orders/258-GT-2026.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/1c7d039c9da7b40c.pdf",
+  "draft": true,
+  "topics": [
+   "generation-tariff"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "NHPC Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "Uttar Pradesh Power Corporation Ltd.",
+    "role": "respondent"
+   },
+   {
+    "name": "Haryana Power Purchase Centre",
+    "role": "respondent"
+   },
+   {
+    "name": "Chandigarh Power Distribution Limited (CPDL)",
+    "role": "respondent"
+   },
+   {
+    "name": "Jaipur Vidyut Vitaran Nigam Ltd. (JVVNL)",
+    "role": "respondent"
+   },
+   {
+    "name": "Ajmer Vidyut Vitaran Nigam Ltd.",
+    "role": "respondent"
+   },
+   {
+    "name": "Jodhpur Vidyut Vitaran Nigam Ltd.",
+    "role": "respondent"
+   },
+   {
+    "name": "Punjab State Power Corporation Ltd (PSPCL)",
+    "role": "respondent"
+   },
+   {
+    "name": "Chhattisgarh State Power Distribution Co. Ltd",
+    "role": "respondent"
+   },
+   {
+    "name": "Gujarat Urja Vikas Nigam Limited (GUVNL)",
+    "role": "respondent"
+   },
+   {
+    "name": "M.P. Power Management Company Limited (MPPMCL)",
+    "role": "respondent"
+   },
+   {
+    "name": "Maharashtra State Electricity Distribution Co. Ltd. (MSEDCL)",
+    "role": "respondent"
+   },
+   {
+    "name": "Electricity Department, Govt. of Goa",
+    "role": "respondent"
+   },
+   {
+    "name": "Manipur State Power Distribution Co. Ltd",
+    "role": "respondent"
+   },
+   {
+    "name": "Department of Power, Govt. of Nagaland",
+    "role": "respondent"
+   },
+   {
+    "name": "Assam power Distribution Co. Ltd",
+    "role": "respondent"
+   },
+   {
+    "name": "Tripura, State Electricity Corporation Limited (TSECL)",
+    "role": "respondent"
+   },
+   {
+    "name": "Power and Electricity Department, Govt. of Mizoram",
+    "role": "respondent"
+   },
+   {
+    "name": "Department of Power, Govt. of Arunachal Pradesh",
+    "role": "respondent"
+   },
+   {
+    "name": "Meghalaya Power Distribution Corporation Ltd",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether NHPC should be granted an interim tariff, at 90% of the tariff claimed, for the Subansiri Lower HE Project (2000 MW) from the COD of Unit-II (23.12.2025) to 31.3.2029, pending determination of the final tariff, when only four of its eight units have achieved COD.",
+  "outcome": "The Commission granted interim tariff for Units I to IV only, at 85% of the AFC worked out on the capital cost as on the COD of Unit-IV, from 23.12.2025 till 31.3.2029 or the final tariff, whichever is earlier. It left time and cost overrun and the capital cost objections to the final determination.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Capital cost of Subansiri Lower HE Project: sanctioned cost and NHPC's figures",
+    "items": [
+     {
+      "label": "Sanctioned cost (IA, 9.9.2003)",
+      "basis": [
+       "p24.5",
+       "p8.1"
+      ],
+      "value": 6285.33,
+      "tag": "sanctioned",
+      "context": true
+     },
+     {
+      "label": "Audited cost as on COD of Unit-IV (about)",
+      "basis": [
+       "p10.2"
+      ],
+      "value": 21198.78,
+      "tag": "petitioner's figure"
+     },
+     {
+      "label": "Claimed in the Petition",
+      "basis": [
+       "p7.6"
+      ],
+      "value": 29948.22,
+      "tag": "petitioner's claim"
+     },
+     {
+      "label": "RCE approved by NHPC Board (4.8.2026)",
+      "basis": [
+       "p10.2",
+       "p25.1"
+      ],
+      "value": 30071.97,
+      "tag": "petitioner's claim"
+     },
+     {
+      "label": "Revised tariff forms (5.8.2026)",
+      "basis": [
+       "p7.6"
+      ],
+      "value": 32520.77,
+      "tag": "petitioner's claim"
+     }
+    ],
+    "unit": "Rs Crore",
+    "note": "Only the sanctioned cost is not NHPC's figure. The Commission left capital cost to final tariff. For interim tariff it used cost at Unit-IV COD."
+   },
+   {
+    "type": "bars",
+    "title": "Annual fixed charges for 2028-29: claimed, worked out, and allowed as interim",
+    "items": [
+     {
+      "label": "AFC claimed by NHPC",
+      "basis": [
+       "p6.23",
+       "p28.15"
+      ],
+      "value": 571007.48,
+      "tag": "petitioner's claim",
+      "context": true
+     },
+     {
+      "label": "AFC worked out by the Commission",
+      "basis": [
+       "p30.8",
+       "p29.3"
+      ],
+      "value": 361155.21,
+      "tag": "worked out"
+     },
+     {
+      "label": "Interim AFC allowed @ 85%",
+      "basis": [
+       "p30.8",
+       "p29.3"
+      ],
+      "value": 306981.93,
+      "tag": "allowed"
+     }
+    ],
+    "unit": "Rs lakh",
+    "note": "The claim covers all eight units. The worked-out AFC covers Units I to IV only. 85% of it is allowed for interim billing."
+   },
+   {
+    "type": "timeline",
+    "title": "Unit CODs and the interim tariff period",
+    "items": [
+     {
+      "label": "Interim tariff period",
+      "basis": [
+       "p29.3"
+      ],
+      "start": "2025-12-23",
+      "end": "2029-03-31"
+     },
+     {
+      "label": "Unit-II COD (actual)",
+      "basis": [
+       "p5.17"
+      ],
+      "start": "2025-12-23"
+     },
+     {
+      "label": "Unit-III COD (actual)",
+      "basis": [
+       "p5.17"
+      ],
+      "start": "2026-02-01"
+     },
+     {
+      "label": "Unit-I COD (actual)",
+      "basis": [
+       "p5.17"
+      ],
+      "start": "2026-03-20"
+     },
+     {
+      "label": "Unit-IV COD (actual)",
+      "basis": [
+       "p5.17"
+      ],
+      "start": "2026-05-08"
+     },
+     {
+      "label": "Unit-V COD (anticipated)",
+      "basis": [
+       "p5.17"
+      ],
+      "start": "2026-08-10"
+     },
+     {
+      "label": "Unit-VI COD (anticipated)",
+      "basis": [
+       "p5.17"
+      ],
+      "start": "2026-09-15"
+     },
+     {
+      "label": "Unit-VII COD (anticipated)",
+      "basis": [
+       "p5.17"
+      ],
+      "start": "2027-02-28"
+     }
+    ],
+    "note": "Units V to VIII dates are NHPC's anticipated CODs. The interim tariff ends at 31.3.2029 or at the final tariff, whichever is earlier."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "NHPC Limited sought tariff for the 2000 MW Subansiri Lower HE Project for the period from 23.12.2025 (COD of Unit-II) to 31.3.2029. It also asked for an interim tariff of 90% of the tariff claimed under Regulations 9(1) and 10(3) of the CERC 2024 Tariff Regulations. Several respondents opposed it. They pointed to a capital cost claim of Rs. 32520.77 Crore against a sanctioned Rs. 6285.33 Crore, time overrun not vetted by CEA beyond December 2022, and documents for the prudence check not furnished. The Commission held that interim tariff does not arise for Units V to VIII, which have not achieved COD. It restricted the capital cost to that corresponding to the COD of Unit-IV and excluded the projected additional capital expenditure. It left time and cost overrun, and the objections to capital cost and AFC components, to the final determination. Citing the substantial delay and the high share of IDC and IEDC in the capital cost claimed, it allowed interim tariff at 85% of the AFC worked out. This runs from 23.12.2025 till 31.3.2029 or the final tariff, whichever is earlier. NAPAF was provisionally considered at 67.43%, auxiliary consumption at 1.0% and design energy at 7421.59 MU. The interim tariff is subject to adjustment.",
+  "headline": "CERC grants NHPC interim tariff at 85% of AFC for four Subansiri Lower units",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "909cc701ccdb88043e681ec799966bec73ce3149e6a2b86eadff4918281ed242",
+  "path": "/orders/cerc/2026/16-mp-2026-909cc7",
+  "commission": "cerc",
+  "doc_type": "order",
+  "title": "1. Cannice Renewables Energy Pvt. Ltd., 2. Foxtrot Solar Renewables Energy Pvt. Ltd.",
+  "case_number": "Petition No. 16/MP/2026",
+  "date": "2026-12-02",
+  "source_url": "https://cercind.gov.in/2026/Orders/16-MP-2026.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/909cc701ccdb8804.pdf",
+  "draft": true,
+  "topics": [
+   "connectivity-gna"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Cannice Renewables Energy Pvt. Ltd.",
+    "role": "petitioner"
+   },
+   {
+    "name": "Foxtrot Solar Renewables Energy Pvt. Ltd.",
+    "role": "petitioner"
+   },
+   {
+    "name": "Central Transmission Utility of India Ltd.",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether the Commission should allow, including by relaxing Regulation 11A(6) of the GNA Regulations, 2022, a change in the controlling shareholding of the two Petitioners in favour of Serentica Renewables India Private Limited before the commercial operation date of their projects, and whether their case is covered by CTUIL's Detailed Procedure dated 10.04.2026.",
+  "outcome": "CREPL, which is a Connectivity Grantee, was directed to apply to CTUIL for change in control under the Detailed Procedure. FSREPL, which holds only an in-principle grant, was held not eligible and relaxation was not found justified; it was given one month from the order to withdraw its connectivity applications in terms of the order in Petition No. 666/MP/2025, or alternatively under amended Regulation 3.10. The decision is not to be quoted as precedent.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "flow",
+    "title": "Who can seek CTUIL approval for a change in control before COD",
+    "items": [
+     {
+      "label": "Control must be retained until COD",
+      "basis": [
+       "p8.4",
+       "p8.5",
+       "p8.7"
+      ],
+      "detail": "Promoters of a REGS or ESS Connectivity Grantee retain control from the connectivity application up to COD; any deviation needs CTUIL's prior approval."
+     },
+     {
+      "label": "Is the entity a Connectivity Grantee?",
+      "basis": [
+       "p10.1",
+       "p10.4",
+       "p10.10"
+      ],
+      "detail": "It must hold a final grant of Connectivity and have signed the Connectivity Agreement (Cat-1). CREPL does.",
+      "otherwise": "Not eligible to apply until it becomes a Connectivity Grantee. FSREPL holds only an in-principle grant."
+     },
+     {
+      "label": "Is there a ground listed in the Detailed Procedure?",
+      "basis": [
+       "p9.4",
+       "p9.5",
+       "p9.6"
+      ],
+      "detail": "CTUIL considers applications on the listed grounds only, one being the exit of a foreign company from India, with a board resolution and exit documents."
+     },
+     {
+      "label": "Apply to CTUIL before the change takes place",
+      "basis": [
+       "p9.2",
+       "p9.7"
+      ],
+      "detail": "CTUIL processes the application within 60 days of receiving complete documents.",
+      "otherwise": "A change without prior approval, or applied for after the fact, leads to revocation of connectivity and encashment of the Bank Guarantee."
+     },
+     {
+      "label": "CREPL: directed to apply to CTUIL",
+      "basis": [
+       "p10.8"
+      ],
+      "detail": "CERC directed CREPL to apply for change in control under the process in the Detailed Procedure."
+     },
+     {
+      "label": "FSREPL: no relaxation; may withdraw applications",
+      "basis": [
+       "p12.1",
+       "p13.3"
+      ],
+      "detail": "Within a month of the order, per the order in Petition No. 666/MP/2025: 50% of the application fee forfeited, Land BGs and Conn-BGs returned."
+     }
+    ],
+    "note": "Regulation 11A(6) of the GNA Regulations, 2022 and Clause 16 of CTUIL's Detailed Procedure dated 10.04.2026, as applied by CERC."
+   },
+   {
+    "type": "timeline",
+    "title": "Key dates: grants, Regulation 11A(6), Detailed Procedure and the order",
+    "items": [
+     {
+      "label": "FSREPL in-principle grants (100 MW and 80 MW)",
+      "basis": [
+       "p2.12"
+      ],
+      "start": "2024-10-15"
+     },
+     {
+      "label": "Statkraft declares divestment of India business",
+      "basis": [
+       "p3.4"
+      ],
+      "start": "2024-10-23"
+     },
+     {
+      "label": "FSREPL in-principle grant (74 MW)",
+      "basis": [
+       "p2.12",
+       "p3.1"
+      ],
+      "start": "2024-12-13"
+     },
+     {
+      "label": "CREPL final grant of Connectivity (320 MW)",
+      "basis": [
+       "p2.10"
+      ],
+      "start": "2024-12-20"
+     },
+     {
+      "label": "CREPL signs Connectivity Agreements",
+      "basis": [
+       "p2.10"
+      ],
+      "start": "2025-01-10"
+     },
+     {
+      "label": "Third Amendment (Regulation 11A(6)) takes effect",
+      "basis": [
+       "p3.6"
+      ],
+      "start": "2025-09-09"
+     },
+     {
+      "label": "CTUIL publishes the Detailed Procedure",
+      "basis": [
+       "p6.5",
+       "p7.6"
+      ],
+      "start": "2026-04-10"
+     },
+     {
+      "label": "Amended Regulation 3.10 takes effect",
+      "basis": [
+       "p13.4"
+      ],
+      "start": "2026-11-19"
+     }
+    ],
+    "note": "Grant, agreement and divestment dates are as submitted by the Petitioners and recorded by CERC."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Cannice Renewables Energy (CREPL) and Foxtrot Solar Renewables Energy (FSREPL), both wholly owned by Statkraft, asked CERC to approve a change in their controlling shareholding to Serentica Renewables India before commercial operation of their Rajasthan projects (320 MW and 254 MW). Regulation 11A(6) of the GNA Regulations, 2022 requires promoters to retain control until COD unless the Nodal Agency, CTUIL, gives prior approval under a detailed procedure. The petition was filed because that procedure had not been published; CTUIL published it on 10.04.2026. CERC held that only a Connectivity Grantee, meaning an entity with a final grant of connectivity and a signed Connectivity Agreement, can seek approval. CREPL meets this and was directed to apply to CTUIL under the Detailed Procedure. FSREPL holds only an in-principle grant, so it is not eligible, and CERC did not find relaxation of Regulation 11A(6) justified. Noting that the delay in FSREPL's final grant arose from transmission planning issues beyond its control, CERC gave FSREPL one month from the order to withdraw its connectivity applications in terms of the order in Petition No. 666/MP/2025, or under amended Regulation 3.10. CERC said the decision is not to be quoted as precedent.",
+  "headline": "CERC sends Statkraft unit to CTUIL for change-in-control approval; second unit may withdraw connectivity",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "65ae539d32c02a2a926e545c86fd5379b4ddb066388de028e7b63f42c4efe84a",
+  "path": "/orders/cerc/2026/194-mp-2021-65ae53",
+  "commission": "cerc",
+  "doc_type": "order",
+  "title": "TRN Energy Private Limited",
+  "case_number": "Petition No. 194/MP/2021",
+  "date": "2026-12-02",
+  "source_url": "https://cercind.gov.in/2026/Orders/194-MP-2021.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/65ae539d32c02a2a.pdf",
+  "draft": true,
+  "topics": [
+   "generation-tariff"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "TRN Energy Private Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "Paschimanchal Vidyut Vitran Nigam Ltd",
+    "role": "respondent"
+   },
+   {
+    "name": "Purvanchal Vidyut Vitran Nigam Ltd",
+    "role": "respondent"
+   },
+   {
+    "name": "Madhyanchal Vidyut Vitran Nigam Ltd",
+    "role": "respondent"
+   },
+   {
+    "name": "Dakshinanchal Vidyut Vitran Nigam Ltd",
+    "role": "respondent"
+   },
+   {
+    "name": "Uttar Pradesh Power Corporation Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "PTC India Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Chhattisgarh State Power Trading Co. Ltd.",
+    "role": "respondent"
+   },
+   {
+    "name": "Chhattisgarh State Power Distribution Co. Ltd.",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether TRN Energy is entitled to compensation for additional coal transportation cost after SECL supplied coal from a source about 160 km from its plant instead of the roughly 15 km stated in its financial bid: as a Change in Law under Article 10 of the PPA, as Force Majeure under Article 9, or through the Commission's regulatory powers under Section 79(1)(b) of the Electricity Act, 2003.",
+  "outcome": "The Commission held that the 15 km figure was a bid parameter and not a contractual guarantee of a coal source, that the change of source was neither a Change in Law nor Force Majeure, and that there was no regulatory gap warranting use of Section 79(1)(b). Petition No. 194/MP/2021 was dismissed without examining the amount claimed.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Coal transport distance: stated in the financial bid and after reallocation",
+    "items": [
+     {
+      "label": "Stated in financial bid",
+      "basis": [
+       "p4.3",
+       "p5.3"
+      ],
+      "value": 15,
+      "tag": "bid parameter"
+     },
+     {
+      "label": "Source allocated by SECL (Korba)",
+      "basis": [
+       "p5.3",
+       "p8.1"
+      ],
+      "value": 160,
+      "tag": "actual"
+     }
+    ],
+    "unit": "km",
+    "note": "Both distances are approximate. CERC held the 15 km figure was a bid parameter, not a contractual guarantee."
+   },
+   {
+    "type": "flow",
+    "title": "How CERC tested TRN's claim for extra coal transport cost",
+    "items": [
+     {
+      "label": "Claim",
+      "basis": [
+       "p56.5",
+       "p57.5"
+      ],
+      "detail": "Rs 1,44,70,80,003 claimed for December 2016 to FY 2022-23 because coal came from about 160 km instead of about 15 km."
+     },
+     {
+      "label": "Was 15 km a contractual guarantee?",
+      "basis": [
+       "p57.3",
+       "p57.4"
+      ],
+      "detail": "No. It was a bid parameter; the FSA allowed supply from \"Any Source/Coalfield of SECL\" and put freight liability on the purchaser."
+     },
+     {
+      "label": "Change in Law under Article 10.1.1?",
+      "basis": [
+       "p57.5",
+       "p57.6"
+      ],
+      "detail": "No. No enactment, amendment or repeal of law, change in interpretation, new consent or permit requirement, or change in tax caused the increase."
+     },
+     {
+      "label": "Force Majeure under Article 9?",
+      "basis": [
+       "p57.7"
+      ],
+      "detail": "No. TRN continued to supply power; the event raised the cost of performance and did not prevent or delay it."
+     },
+     {
+      "label": "Regulatory gap under Section 79(1)(b)?",
+      "basis": [
+       "p58.1"
+      ],
+      "detail": "No. The Guidelines and contractual documents already deal with fuel sourcing, transportation, freight liability and escalation."
+     },
+     {
+      "label": "Result",
+      "basis": [
+       "p56.7",
+       "p58.5"
+      ],
+      "detail": "No entitlement established, so the amount claimed was not examined. Petition No. 194/MP/2021 dismissed."
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "title": "From bid to dismissal: key dates in the TRN Energy coal transport claim",
+    "items": [
+     {
+      "label": "Bid cut-off date",
+      "basis": [
+       "p4.3"
+      ],
+      "start": "2012-09-17"
+     },
+     {
+      "label": "PPA with UPPCL and UP discoms executed",
+      "basis": [
+       "p4.4"
+      ],
+      "start": "2013-07-25"
+     },
+     {
+      "label": "Fuel supply agreement with SECL",
+      "basis": [
+       "p5.2"
+      ],
+      "start": "2013-11-23"
+     },
+     {
+      "label": "Supply of 150 MW begins",
+      "basis": [
+       "p4.7"
+      ],
+      "start": "2016-12-02"
+     },
+     {
+      "label": "Supply of full 390 MW begins",
+      "basis": [
+       "p4.7"
+      ],
+      "start": "2017-05-17"
+     },
+     {
+      "label": "Earlier order grants liberty to file afresh",
+      "basis": [
+       "p5.4",
+       "p5.5"
+      ],
+      "start": "2019-06-12"
+     },
+     {
+      "label": "Order reserved after final hearing",
+      "basis": [
+       "p13.7"
+      ],
+      "start": "2026-08-25"
+     },
+     {
+      "label": "Petition dismissed",
+      "basis": [
+       "p1.4",
+       "p58.5"
+      ],
+      "start": "2026-12-02"
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "TRN Energy, which supplies 390 MW to the Uttar Pradesh distribution companies through PTC India under a competitively bid power purchase agreement (PPA), sought Rs 1,44,70,80,003 (about Rs 144.71 crore) for December 2016 to FY 2022-23 because SECL supplied coal from the Korba coalfield, about 160 km away, instead of the roughly 15 km distance stated in its financial bid. CERC held that the 15 km figure was a bid parameter but not a contractual guarantee: the fuel supply agreement allowed supply from \"Any Source/Coalfield of SECL\", provided for colliery-wise allocation and placed freight liability on the purchaser. The reallocation did not fall within any category of Change in Law in Article 10.1.1 of the PPA, and was not Force Majeure under Article 9 because TRN kept supplying power and only its cost rose. On the alternative plea under Section 79(1)(b), the Commission, referring to Energy Watchdog and HPPC v. Sasan Power, found that the bidding guidelines, RFP, PPA and fuel supply agreement already deal with fuel sourcing, transportation and freight, so there was no regulatory gap. It did not examine the amount claimed and dismissed the petition.",
+  "headline": "CERC rejects TRN Energy's Rs 144.71 crore claim for longer coal haul from SECL",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
  }
 ]
