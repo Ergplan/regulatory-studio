@@ -729,3 +729,22 @@ def test_a_failed_claude_call_reports_the_reason_not_the_token_counts(monkeypatc
         assert "Please run /login" in str(e) and "sign in" in str(e) and "output_tokens" not in str(e)
     else:
         raise AssertionError("no error")
+
+
+def test_a_model_limit_switches_to_the_fallback_model_for_the_rest_of_the_run(monkeypatch):
+    import subprocess
+    from regstudio import claude_runner
+    monkeypatch.setattr(claude_runner, "_use_fallback", False)
+    monkeypatch.setattr(claude_runner, "FALLBACK_MODEL", "opus")
+    seen = []
+    limit = '{"is_error":true,"result":"You\'ve hit your Fable limit · resets Dec 12 at 5:30pm (Asia/Calcutta)."}'
+
+    def run(cmd, **k):
+        model = cmd[cmd.index("--model") + 1] if "--model" in cmd else None
+        seen.append(model)
+        if model != "opus":
+            return subprocess.CompletedProcess(cmd, 1, limit, "")
+        return subprocess.CompletedProcess(cmd, 0, '{"result":"ok"}', "")
+    monkeypatch.setattr(subprocess, "run", run)
+    assert claude_runner._call("x") == "ok" and claude_runner._call("y") == "ok"
+    assert seen == [None, "opus", "opus"]                      # the limited model is not asked again

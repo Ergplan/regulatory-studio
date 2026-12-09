@@ -27,7 +27,10 @@ class UsageLimitReached(ClaudeError):
 
 
 FENCE = re.compile(r"```(?:json)?\s*(\{.*\})\s*```", re.S)
-LIMIT_HINTS = ("usage limit", "rate limit", "limit reached", "quota")
+LIMIT_HINTS = ("usage limit", "rate limit", "limit reached", "quota", "hit your", "limit · resets", "limit resets")
+# When the default model's limit is reached ("You've hit your ... limit · resets ..."), the rest of the run uses this one.
+FALLBACK_MODEL = os.environ.get("REGSTUDIO_CLAUDE_FALLBACK_MODEL", "opus")
+_use_fallback = False
 
 
 def _extract_json(text: str):
@@ -44,9 +47,20 @@ def _extract_json(text: str):
 
 
 def _call(prompt: str) -> str:
+    global _use_fallback
+    try:
+        return _call_once(prompt, FALLBACK_MODEL if _use_fallback else config.CLAUDE_MODEL)
+    except UsageLimitReached:
+        if _use_fallback or not FALLBACK_MODEL or FALLBACK_MODEL == config.CLAUDE_MODEL:
+            raise
+        _use_fallback = True                    # one model's limit: carry on with the other for the rest of this run
+        return _call_once(prompt, FALLBACK_MODEL)
+
+
+def _call_once(prompt: str, model: str) -> str:
     cmd = [config.CLAUDE_BIN, "-p", "--output-format", "json"]
-    if config.CLAUDE_MODEL:
-        cmd += ["--model", config.CLAUDE_MODEL]
+    if model:
+        cmd += ["--model", model]
     cmd += shlex.split(os.environ.get("REGSTUDIO_CLAUDE_ARGS", ""))
     try:
         proc = subprocess.run(cmd, input=prompt, capture_output=True, text=True,
