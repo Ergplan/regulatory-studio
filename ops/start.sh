@@ -57,6 +57,10 @@ for stage in intake extract registry amend consult triage read headlines check i
   run regstudio run $stage
 done
 
+say "4/7  Building this week's edition"
+regstudio run draft 2>>"$LOG" | tee -a "$LOG" | tail -1
+
+# After the edition is drafted, so this week's edition is included too.
 # Orders the owner chose to show on the public site before legal review, marked "pending legal review".
 if [ -f data/reader_outputs/publish_pending.txt ]; then
   WHO="$(sed -n 's/^# as: //p' data/reader_outputs/publish_pending.txt | head -1)"
@@ -64,8 +68,6 @@ if [ -f data/reader_outputs/publish_pending.txt ]; then
   mv data/reader_outputs/publish_pending.txt "data/reader_outputs/publish_pending-done-$(date +%Y%m%d-%H%M).txt"
 fi
 
-say "4/7  Building this week's edition"
-regstudio run draft 2>>"$LOG" | tee -a "$LOG" | tail -1
 
 say "5/7  Publishing: approved items to the public site, everything else to the preview"
 run regstudio deploy
