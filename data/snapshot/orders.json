@@ -8256,5 +8256,2195 @@
   "language": "en",
   "sample": false,
   "links": []
+ },
+ {
+  "id": "f4c3e104f3af5814b519df2fa5f826153a0b2edfabb03168a4dc8a5ec71231c3",
+  "path": "/orders/cerc/2026/57-mp-2026-f4c3e1",
+  "commission": "cerc",
+  "doc_type": "order",
+  "title": "Adhunik Power and Natural Resources Limited",
+  "case_number": "Petition No. 57/MP/2026",
+  "date": "2026-12-04",
+  "source_url": "https://cercind.gov.in/2026/Orders/57-MP-2026.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/f4c3e104f3af5814.pdf",
+  "draft": true,
+  "topics": [
+   "generation-tariff"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Adhunik Power and Natural Resources Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "Tamil Nadu Power Distribution Corporation Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "PTC India Limited",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether the Government of Jharkhand's Notification dated 19.3.2025, which changed the methodology for calculating royalty on coal dispatched to the Power/Regulated Sector, is a Change in Law under Article 10 of the PPAs; whether the petitioner complied with the PPA notice requirement; and what relief follows.",
+  "outcome": "CERC held that the petitioner complied with the notice requirement and that the change in royalty computation methodology under the Notification dated 19.3.2025 is a Change in Law event. It allowed carrying cost at the lowest of the actual interest rate, the working capital interest rate under the applicable CERC Tariff Regulations, or the PPA Late Payment Surcharge rate, and required supporting documents for the claim.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "flow",
+    "title": "How CERC tested whether the royalty notification is a Change in Law",
+    "items": [
+     {
+      "label": "Notice to the procurer",
+      "basis": [
+       "p18.4",
+       "p18.5",
+       "p18.6"
+      ],
+      "detail": "Seller must give notice as soon as reasonably practicable. APNRL's notice dated 11.4.2025 was held to comply."
+     },
+     {
+      "label": "Is the event 'Law' under the PPA?",
+      "basis": [
+       "p27.4",
+       "p28.1"
+      ],
+      "detail": "The notification was issued by the Department of Mines, Government of Jharkhand, an Indian Government Instrumentality."
+     },
+     {
+      "label": "Did it occur after the cut-off date?",
+      "basis": [
+       "p3.6",
+       "p28.1"
+      ],
+      "detail": "Cut-off date is 27.2.2013, seven days before the Bid Deadline of 6.3.2013. The notification is dated 19.3.2025."
+     },
+     {
+      "label": "Did it cause additional expenditure?",
+      "basis": [
+       "p27.5",
+       "p28.1"
+      ],
+      "detail": "The changed royalty computation raised the generator's cost. No substantive versus methodological distinction exists in the PPAs."
+     },
+     {
+      "label": "Result: Change in Law event",
+      "basis": [
+       "p28.3"
+      ],
+      "detail": "Article 10 is not confined to taxes. A change in royalty methodology causing additional expenditure qualifies."
+     },
+     {
+      "label": "Documents to support the claim",
+      "basis": [
+       "p29.3",
+       "p29.4"
+      ],
+      "detail": "APNRL must give the Procurers relevant invoices, an Auditor Certificate and royalty computation data before and after."
+     },
+     {
+      "label": "Carrying cost",
+      "basis": [
+       "p31.3",
+       "p31.4",
+       "p31.5"
+      ],
+      "detail": "Lowest of actual interest rate, working capital interest rate under CERC Tariff Regulations, or the PPA Late Payment Surcharge rate."
+     }
+    ],
+    "note": "Steps as applied by the Commission to the Jharkhand notification dated 19.3.2025."
+   },
+   {
+    "type": "timeline",
+    "title": "Key dates in the royalty Change in Law claim",
+    "items": [
+     {
+      "label": "Change in Law cut-off date",
+      "basis": [
+       "p3.6"
+      ],
+      "start": "2013-02-27"
+     },
+     {
+      "label": "Jharkhand royalty notification",
+      "basis": [
+       "p4.3"
+      ],
+      "start": "2025-03-19"
+     },
+     {
+      "label": "CCL notice to power sector consumers",
+      "basis": [
+       "p4.4"
+      ],
+      "start": "2025-03-22"
+     },
+     {
+      "label": "APNRL Change in Law notice to PTC",
+      "basis": [
+       "p5.1"
+      ],
+      "start": "2025-04-11"
+     },
+     {
+      "label": "Period of supplementary bills",
+      "basis": [
+       "p5.6",
+       "p30.1"
+      ],
+      "start": "2025-04-01",
+      "end": "2025-10-31"
+     },
+     {
+      "label": "CERC order",
+      "basis": [
+       "p1.2"
+      ],
+      "start": "2026-12-04"
+     }
+    ],
+    "note": "Claim period is the period of APNRL's supplementary bills; the amount is the petitioner's claim."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Adhunik Power and Natural Resources Limited (APNRL) supplies 100 MW from its coal-based plant in Jharkhand to TNPDCL through PTC under back-to-back PPAs. It sought compensation of Rs 6,23,89,428 for April to October 2025 after a Government of Jharkhand notification dated 19.3.2025 changed how royalty is computed on coal dispatched to the power/regulated sector. TNPDCL argued that a change in computation methodology, without a new levy or a change in rate, is not a Change in Law, and cited the Supreme Court's Mineral Area Development Authority judgment that royalty is not a tax. CERC held that APNRL's notice dated 11.4.2025 met the PPA notice requirement. It found that the PPAs draw no distinction between substantive and methodological changes: the notification is 'Law' under the PPA, came after the cut-off date of 27.2.2013 and caused additional expenditure, so it is a Change in Law event. Article 10 is not confined to taxes. APNRL must give the procurers supporting invoices and an Auditor Certificate. Carrying cost is allowed at the lowest of the actual interest rate, the working capital interest rate under the applicable CERC Tariff Regulations, or the PPA Late Payment Surcharge rate.",
+  "headline": "CERC treats Jharkhand's coal royalty computation change as Change in Law; APNRL gets carrying cost",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "7099623235967464240a9fea361378477bf45601f9927cec35ae81dec5536e5b",
+  "path": "/orders/cerc/2026/810-mp-2025-709962",
+  "commission": "cerc",
+  "doc_type": "order",
+  "title": "Inox Green Energy Services Ltd.",
+  "case_number": "Petition No. 810/MP/2025",
+  "date": "2026-12-03",
+  "source_url": "https://cercind.gov.in/2026/orders/810-MP-2025.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/7099623235967464.pdf",
+  "draft": true,
+  "topics": [
+   "connectivity-gna",
+   "open-access",
+   "ists-charges"
+  ],
+  "significance": 4,
+  "parties": [
+   {
+    "name": "Inox Green Energy Services Ltd. (IGESL)",
+    "role": "petitioner"
+   },
+   {
+    "name": "Central Transmission Utility of India Ltd. (CTUIL)",
+    "role": "respondent"
+   },
+   {
+    "name": "Power Grid Corporation of India Limited (PGCIL)",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether CTUIL should be directed to release the Construction Phase Bank Guarantee of Rs 12.5 crore for the 250 MW the Petitioner relinquished at Bhuj Pooling Station, and whether that relinquishment is to be considered under the 2009 Connectivity Regulations or the 2022 GNA Regulations.",
+  "outcome": "The Commission held that the Petitioner's letter dated 28.7.2023 is a notice of relinquishment under Regulation 29 of the 2009 Connectivity Regulations, effective 28.7.2023. CTUIL must calculate relinquishment charges within 60 days and bill them within 15 days thereafter; the guarantee is returned within 15 days of payment, failing which it is encashed and any balance returned.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "timeline",
+    "title": "Relinquishment of 250 MW: which regulations applied on which date",
+    "items": [
+     {
+      "label": "2022 GNA Regulations in operation, except Regulation 24",
+      "basis": [
+       "p20.6"
+      ],
+      "start": "2022-10-15"
+     },
+     {
+      "label": "Petitioner's relinquishment letters, immediate effect",
+      "basis": [
+       "p13.2",
+       "p27.6"
+      ],
+      "start": "2023-07-28"
+     },
+     {
+      "label": "2009 Connectivity Regulations repealed",
+      "basis": [
+       "p22.6",
+       "p22.7"
+      ],
+      "start": "2023-10-01"
+     },
+     {
+      "label": "Fresh application under the 2022 GNA Regulations",
+      "basis": [
+       "p10.3"
+      ],
+      "start": "2023-10-19"
+     },
+     {
+      "label": "Relinquishment effective as accepted by CTUIL",
+      "basis": [
+       "p24.1"
+      ],
+      "start": "2023-11-18"
+     }
+    ],
+    "note": "CERC treated the 28.07.2023 letter as the relinquishment notice; CTUIL had accepted relinquishment only from 18.11.2023."
+   },
+   {
+    "type": "flow",
+    "title": "How the Construction Phase Bank Guarantee is to be released",
+    "items": [
+     {
+      "label": "Letter of 28.07.2023 treated as notice",
+      "basis": [
+       "p27.6"
+      ],
+      "detail": "Notice of relinquishment under Regulation 29 of the 2009 Connectivity Regulations, effective 28.07.2023"
+     },
+     {
+      "label": "CTUIL calculates relinquishment charges",
+      "basis": [
+       "p27.7"
+      ],
+      "detail": "Within 60 days from the issue of the order, as provided in Regulation 29"
+     },
+     {
+      "label": "CTUIL raises the bill",
+      "basis": [
+       "p27.7"
+      ],
+      "detail": "Within 15 days thereafter"
+     },
+     {
+      "label": "Petitioner pays the charges",
+      "basis": [
+       "p27.7",
+       "p27.8"
+      ],
+      "detail": "Guarantee returned within 15 days of payment",
+      "otherwise": "Guarantee encashed to recover the charges; balance, if any, returned to the Petitioner"
+     }
+    ]
+   },
+   {
+    "type": "series",
+    "title": "Construction Phase Bank Guarantee held by CTUIL",
+    "items": [
+     {
+      "label": "Submitted 03.03.2018 (500 MW)",
+      "basis": [
+       "p12.4"
+      ],
+      "value": 25
+     },
+     {
+      "label": "After transfer to SPVs (300 MW balance)",
+      "basis": [
+       "p12.8"
+      ],
+      "value": 15
+     },
+     {
+      "label": "After 50 MW transferred to NVWEPL",
+      "basis": [
+       "p13.1"
+      ],
+      "value": 12.5
+     }
+    ],
+    "unit": "Rs crore",
+    "note": "Reduced as capacity was commissioned and transferred; Rs. 12.5 crore is the amount in dispute."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Inox Green Energy Services Ltd. asked CERC to direct CTUIL to return a Rs. 12.5 crore Construction Phase Bank Guarantee (CPBG) held against 250 MW of connectivity/LTA it relinquished out of 500 MW granted at Bhuj Pooling Station. CERC noted that the CPBG should have been returned once beneficiaries were firmed up in March 2019, but that after the PPAs were terminated the condition for return no longer applied. The Petitioner sought relinquishment with immediate effect on 28.07.2023; CTUIL declined because Regulation 24 of the 2022 GNA Regulations was not yet in effect, later accepting a fresh application from 18.11.2023. CERC found that on 28.07.2023 the 2009 Connectivity Regulations were still in force, being repealed only from 01.10.2023, and held that the letter is to be treated as a relinquishment notice under Regulation 29 of those Regulations, effective 28.07.2023. CTUIL must calculate relinquishment charges within 60 days and bill them within 15 days thereafter. The guarantee is to be returned within 15 days of payment; otherwise it will be encashed and any balance returned.",
+  "headline": "CERC: Inox must pay relinquishment charges under 2009 rules before Rs 12.5 crore guarantee returns",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "b6696774be11ed82bdd4d289a0f3fcfb9ebe63321ce2bc598ce42625d9a5d97f",
+  "path": "/orders/gerc/2026/2553-2025-b66967",
+  "commission": "gerc",
+  "doc_type": "order",
+  "title": "M/s Blue Craft Business Ventures LLP v. GUVNL & Others",
+  "case_number": "Petition No. 2553/2025",
+  "date": "2026-12-07",
+  "source_url": "https://gercin.org/viewdocument/T3JkZXJzX2ZpbGVzXzU5NTFfMDctMTItMjAyNl80OTA1NTY2",
+  "source_listing": false,
+  "pdf": "/pdf/b6696774be11ed82.pdf",
+  "draft": true,
+  "topics": [
+   "green-energy-oa",
+   "banking",
+   "open-access",
+   "wheeling"
+  ],
+  "significance": 4,
+  "parties": [
+   {
+    "name": "M/s Blue Craft Business Ventures LLP",
+    "role": "petitioner"
+   },
+   {
+    "name": "Gujarat Urja Vikas Nigam Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Uttar Gujarat Vij Company Limited",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether Regulation 17.6(vi) of the GERC Green Energy Open Access Regulations, 2024, which says the permitted quantum of banked energy shall be \"at least 30%\" of consumption from the distribution licensee, entitles a consumer to bank its entire surplus energy, or allows the licensee to limit banking to 30%. A related question was the consumption base on which the 30% is computed.",
+  "outcome": "The Commission held that \"at least 30%\" is a floor and that the word \"permitted\" authorises the distribution licensee to prescribe the quantum, which cannot be lower than 30%. It rejected the prayer for banking beyond 30%. It clarified that 30% is to be applied to the energy recorded in the consumer meter after real-time set-off in 15-minute time blocks.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "flow",
+    "title": "How the permitted quantum of banked energy is worked out (Commission's illustration)",
+    "items": [
+     {
+      "label": "Energy recorded in the consumer meter",
+      "basis": [
+       "p177.1"
+      ],
+      "detail": "Start with the energy recorded in the consumer meter during the billing period: 100 units in the illustration."
+     },
+     {
+      "label": "Deduct same-block open access energy",
+      "basis": [
+       "p177.1"
+      ],
+      "detail": "Of 70 units of open access RE energy at the consumption point, 40 units are adjusted against consumption in the same 15 minute time block."
+     },
+     {
+      "label": "Balance is the base",
+      "basis": [
+       "p176.1",
+       "p177.1"
+      ],
+      "detail": "The balance of 60 units is the base; UGVCL's method of deducting the entire RE generation net of losses was rejected."
+     },
+     {
+      "label": "Apply 30%",
+      "basis": [
+       "p177.1",
+       "p178.3"
+      ],
+      "detail": "The 30% banking rate is applied on the balance 60 units: the permissible quantum of banked energy is 18 units."
+     },
+     {
+      "label": "Unutilised surplus lapses",
+      "basis": [
+       "p170.5"
+      ],
+      "detail": "Unutilised surplus banked energy lapses at the end of the billing cycle; the generating station is entitled to RECs to that extent."
+     }
+    ],
+    "note": "Figures are the Commission's illustration in para 20.2, not the Petitioner's actual account."
+   },
+   {
+    "type": "bars",
+    "title": "April 2025: banked energy and permitted banking under the two methods (CGRF table)",
+    "items": [
+     {
+      "label": "Banked energy after 15-minute set-off",
+      "basis": [
+       "p13.10",
+       "p175.1"
+      ],
+      "value": 547795,
+      "tag": "calculated",
+      "context": true
+     },
+     {
+      "label": "Consumption after 15-minute set-off (base)",
+      "basis": [
+       "p14.11",
+       "p175.1"
+      ],
+      "value": 536370,
+      "tag": "base, Petitioner's method",
+      "context": true
+     },
+     {
+      "label": "Permitted banked energy, Petitioner's method",
+      "basis": [
+       "p14.11"
+      ],
+      "value": 160908,
+      "tag": "Petitioner's method"
+     },
+     {
+      "label": "Permitted banked energy, UGVCL's method",
+      "basis": [
+       "p14.11",
+       "p176.1"
+      ],
+      "value": 0,
+      "tag": "UGVCL's method, rejected"
+     }
+    ],
+    "unit": "units",
+    "note": "From the CGRF's table, 30% used to show methodology. The Commission rejected UGVCL's method of setting the base."
+   },
+   {
+    "type": "timeline",
+    "title": "From commissioning of the plant to the Commission's order",
+    "items": [
+     {
+      "label": "Petitioner's solar plant commissioned",
+      "basis": [
+       "p9.1",
+       "p171.2"
+      ],
+      "start": "2024-08-13"
+     },
+     {
+      "label": "GUVNL communication: banking maximum up to 30%",
+      "basis": [
+       "p10.2",
+       "p10.3"
+      ],
+      "start": "2024-08-31"
+     },
+     {
+      "label": "High Court stays the communication (interim)",
+      "basis": [
+       "p12.1"
+      ],
+      "start": "2025-06-19"
+     },
+     {
+      "label": "CGRF holds UGVCL's calculation method incorrect",
+      "basis": [
+       "p13.3"
+      ],
+      "start": "2025-07-23"
+     },
+     {
+      "label": "High Court disposes petitions; stay vacated",
+      "basis": [
+       "p14.6",
+       "p14.9"
+      ],
+      "start": "2025-08-05"
+     },
+     {
+      "label": "Sixth Amendment: Annexure-I caps cumulative banking at 30%",
+      "basis": [
+       "p172.2",
+       "p174.1"
+      ],
+      "start": "2026-08-19"
+     },
+     {
+      "label": "GERC order",
+      "basis": [
+       "p178.6"
+      ],
+      "start": "2026-12-07"
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Blue Craft Business Ventures LLP, which runs a 4 MW (AC) captive solar plant, asked GERC to direct UGVCL to bank all its surplus solar energy, arguing that \"at least 30%\" in Regulation 17.6(vi) of the Green Energy Open Access Regulations, 2024 sets only a minimum. The Commission held that \"at least 30%\" is a floor and not a ceiling, but that the word \"permitted\" authorises the distribution licensee to prescribe the banking quantum, provided it is not lower than 30% of the consumer's consumption from the licensee. The Regulation gives no right to bank the entire surplus, and the Commission said it cannot enlarge a regulation while deciding a petition. It found the licensees' 30% limit reasonable on grid-operation and power-procurement grounds. The prayer for banking beyond 30% was rejected. On computation, the Commission rejected UGVCL's method of deducting the entire solar generation net of losses from monthly consumption. The 30% is to be applied to the energy recorded in the consumer meter after real-time set-off in 15-minute time blocks, by all distribution licensees. From 19.08.2026, Annexure-I inserted by the Sixth Amendment caps cumulative banking at 30%.",
+  "headline": "GERC: Gujarat discoms may limit green open access banking to 30% of consumption",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "6f215559dbe020be34e861d270ad3ac2161d4875cba0433b1151121d334865d6",
+  "path": "/orders/gerc/2026/2728-2026-6f2155",
+  "commission": "gerc",
+  "doc_type": "order",
+  "title": "GIFT Power Company Limited",
+  "case_number": "Petition No. 2728/2026",
+  "date": "2026-12-07",
+  "source_url": "https://gercin.org/viewdocument/T3JkZXJzX2ZpbGVzXzU5NDZfMDctMTItMjAyNl82MjU2Nzc5",
+  "source_listing": false,
+  "pdf": "/pdf/6f215559dbe020be.pdf",
+  "draft": true,
+  "topics": [
+   "ppa-adoption",
+   "connectivity-gna"
+  ],
+  "significance": 4,
+  "parties": [
+   {
+    "name": "GIFT Power Company Limited",
+    "role": "petitioner"
+   }
+  ],
+  "issue": "Whether GIFT Power Company Limited, in its Request for Selection for 10 MW round-the-clock renewable energy with up to 100% greenshoe option, may deviate from the Ministry of Power's FDRE bidding guidelines of 9 June 2023 on three points: the delivery point (Clause 5.2), the 50% cap on allocation to a single bidder (Clause 6.3), and an added clause on delay in commencement of supply due to delay in the transmission system.",
+  "outcome": "The Commission approved all three deviations: the delivery point may be at the STU (GETCO) periphery, 100% of the bid capacity may be allotted to a single bidder, and the clause on delay in commencement of supply due to transmission delay may be included in the RfS. The petition was disposed of on those terms.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "flow",
+    "title": "How the approved clause extends the supply start date (SCSD) for transmission delay",
+    "items": [
+     {
+      "label": "Developer obtains connectivity",
+      "basis": [
+       "p32.3"
+      ],
+      "detail": "Obtaining connectivity under GNA up to the Delivery Point is the developer's responsibility."
+     },
+     {
+      "label": "STU-side delay after connectivity is granted",
+      "basis": [
+       "p32.4",
+       "p33.1"
+      ],
+      "detail": "GNA grant/operationalisation by the STU, or readiness of the STU sub-station and evacuation infrastructure at the Delivery Point, is delayed."
+     },
+     {
+      "label": "Developer complied with procedures",
+      "basis": [
+       "p33.1"
+      ],
+      "detail": "Completed the STU's connectivity application formalities and adhered to CEA/CERC/GERC regulations and procedures."
+     },
+     {
+      "label": "Delay attributable to STU, beyond developer's control",
+      "basis": [
+       "p33.2",
+       "p34.2"
+      ],
+      "detail": "The delay is a factor attributable to the STU/Transmission Licensee and beyond the control of the developer.",
+      "otherwise": "Delay solely attributable to the developer: damages or penalties levied on GIFT PCL are passed on to the developer."
+     },
+     {
+      "label": "SCSD revised",
+      "basis": [
+       "p33.3",
+       "p33.4"
+      ],
+      "detail": "Revised to 60 days after readiness of the Delivery Point and evacuation infrastructure and/or GNA operationalisation; GIFT PCL decides."
+     }
+    ],
+    "note": "Clause proposed by GIFT PCL and permitted by the Commission for the RfS. RPD = renewable power developer."
+   },
+   {
+    "type": "bars",
+    "title": "Share of bid capacity that may go to a single bidder",
+    "items": [
+     {
+      "label": "Clause 6.3 of the MoP guidelines",
+      "basis": [
+       "p29.9"
+      ],
+      "value": 50,
+      "tag": "guideline cap",
+      "context": true
+     },
+     {
+      "label": "GIFT PCL tender, as approved",
+      "basis": [
+       "p30.1",
+       "p32.1"
+      ],
+      "value": 100,
+      "tag": "approved deviation"
+     }
+    ],
+    "unit": "%",
+    "note": "Deviation from Clause 6.3 of the MoP guidelines, approved for this 10 MW tender only."
+   },
+   {
+    "type": "timeline",
+    "title": "Steps in the petition, from first hearing to order",
+    "items": [
+     {
+      "label": "First hearing",
+      "basis": [
+       "p17.6"
+      ],
+      "start": "2026-10-01"
+     },
+     {
+      "label": "Daily order directing public notice",
+      "basis": [
+       "p18.7"
+      ],
+      "start": "2026-10-03"
+     },
+     {
+      "label": "Public notice and comment period",
+      "basis": [
+       "p19.3",
+       "p19.4"
+      ],
+      "start": "2026-10-08",
+      "end": "2026-10-23"
+     },
+     {
+      "label": "Second hearing",
+      "basis": [
+       "p19.3"
+      ],
+      "start": "2026-11-03"
+     },
+     {
+      "label": "Order approving the deviations",
+      "basis": [
+       "p35.6"
+      ],
+      "start": "2026-12-07"
+     }
+    ],
+    "note": "No comments were received from stakeholders in response to the public notice."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "GIFT Power Company Limited, the distribution licensee for GIFT City, asked the Gujarat commission to approve deviations from the Ministry of Power's 9 June 2023 guidelines for firm and dispatchable renewable energy (FDRE) bidding, for a tender of 10 MW round-the-clock renewable power with up to 10 MW more under a greenshoe option. A public notice drew no comments. The Commission noted that Clause 17 of the guidelines permits deviations with the Appropriate Commission's approval before bidding starts. It approved a delivery point at the STU (GETCO) periphery instead of the CTU interconnection point. It allowed 100% of the bid capacity to go to a single bidder, reasoning that the 50% cap in Clause 6.3 is meant for large aggregated tenders and that rigid application to a 10 MW bid may restrict efficient tariff discovery, provided the bidding is transparent and competitive. It also permitted a clause extending the scheduled commencement of supply date where transmission or GNA delays are attributable to the STU and beyond the developer's control, noting that penalising developers for such delays could add a risk premium to tariffs. The clause passes on to the developer penalties caused by its own delay.",
+  "headline": "GERC lets GIFT Power deviate from FDRE bidding guidelines for 10 MW round-the-clock renewable tender",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "043b1ea702f254aec4b1fdc46c3402193466054825ccd51c3308190fb261c2ee",
+  "path": "/orders/uperc/2026/2263-of-2025-043b1e",
+  "commission": "uperc",
+  "doc_type": "order",
+  "title": "2263 of 2025 - Dhariwal Infrastructure Ltd. -Approval of ARR and Multi Year Generation Tariff for the perio...",
+  "case_number": "Petition No. 2263 of 2025",
+  "date": "2026-12-07",
+  "source_url": "https://www.uperc.org/App_File/Pt-no-2263of2025DIL-07-12-2026-pdf127202654803PM.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/043b1ea702f254ae.pdf",
+  "draft": true,
+  "topics": [
+   "generation-tariff",
+   "arr-true-up"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Dhariwal Infrastructure Ltd.",
+    "role": "petitioner"
+   },
+   {
+    "name": "Noida Power Company Ltd.",
+    "role": "respondent"
+   }
+  ],
+  "issue": "What Annual Revenue Requirement and generation tariff should apply for FY 2024-25 to FY 2028-29 to the supply of 187 MW gross contracted capacity from Unit 2 of Dhariwal Infrastructure Ltd.'s 2 x 300 MW coal-based station to Noida Power Company Ltd. under the UPERC Generation Tariff Regulations, 2024, including the claims for additional capitalisation and for De-NOx supplementary charges.",
+  "outcome": "The Commission approved annual fixed charges for the contracted capacity of Rs 220.94 crore (FY 2024-25) to Rs 174.27 crore (FY 2028-29) and an energy charge rate of Rs 2.949 per unit for the whole period, subject to true-up. It deferred the proposed Rs 32.08 crore additional capitalisation to the true-up, admitted Rs 1.49 crore of balance De-NOx expenditure, and denied De-NOx supplementary charges and incremental O&M.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "series",
+    "title": "Approved annual fixed charges for the 187 MW contracted capacity, FY 2024-25 to FY 2028-29",
+    "items": [
+     {
+      "label": "FY 2024-25",
+      "basis": [
+       "p49.5"
+      ],
+      "value": 220.94
+     },
+     {
+      "label": "FY 2025-26",
+      "basis": [
+       "p49.5"
+      ],
+      "value": 217.27
+     },
+     {
+      "label": "FY 2026-27",
+      "basis": [
+       "p49.5"
+      ],
+      "value": 183.41
+     },
+     {
+      "label": "FY 2027-28",
+      "basis": [
+       "p49.5"
+      ],
+      "value": 172.61
+     },
+     {
+      "label": "FY 2028-29",
+      "basis": [
+       "p49.5"
+      ],
+      "value": 174.27
+     }
+    ],
+    "unit": "Rs crore",
+    "note": "As approved by the Commission (Table 30); subject to true-up."
+   },
+   {
+    "type": "bars",
+    "title": "Energy charge rate: approved for FY 2019-24 and for FY 2024-29",
+    "items": [
+     {
+      "label": "FY 2019-24 (MYT order of 21.09.2022)",
+      "basis": [
+       "p7.4"
+      ],
+      "value": 2.471,
+      "tag": "previous period",
+      "context": true
+     },
+     {
+      "label": "FY 2024-29 (this order)",
+      "basis": [
+       "p49.1"
+      ],
+      "value": 2.949,
+      "tag": "approved"
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "Both rates are subject to true-up and exclude additional coal and change in law claims."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Dhariwal Infrastructure Ltd. (DIL) asked UPERC to approve the annual revenue requirement and generation tariff for FY 2024-25 to FY 2028-29 for supplying 187 MW from Unit 2 of its coal-based station to Noida Power Company Ltd. (NPCL). The Commission took the opening capital cost of Rs 1,933.63 crore from its true-up order for FY 2019-24 and added Rs 1.49 crore of balance expenditure on the De-NOx system. It deferred DIL's proposed additional capitalisation of Rs 32.08 crore to the true-up. It disallowed incremental O&M of Rs 0.27 crore for the De-NOx system and denied supplementary charges for it, because the system was commissioned in the FY 2019-24 control period. Water charges and security expenses were excluded from the working capital computation and will be trued up on actual payment. Annual fixed charges for the contracted capacity were approved at Rs 220.94 crore for FY 2024-25 and Rs 174.27 crore for FY 2028-29, within the levelised fixed charge rate of Rs 1.93/kWh. The energy charge rate was approved at Rs 2.949 per unit for the whole period, subject to true-up. DIL may claim additional coal costs through monthly bills and change in law compensation through annual truing-up.",
+  "headline": "UPERC fixes Dhariwal's energy charge at Rs 2.949/unit for NPCL supply through FY 2028-29",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "c503ed84e66141cadd8bf1f7ff9f5ebb57ceeb5a7e01c258b56b6ba1df68c14d",
+  "path": "/orders/uperc/2026/2271-of-2025-c503ed",
+  "commission": "uperc",
+  "doc_type": "order",
+  "title": "2271 of 2025 - Alaknanda Hydro Power Company Limited. -Determination of Tariff for the 330 MW(4 x 82.5 MW)...",
+  "case_number": "Petition No. 2271 of 2025",
+  "date": "2026-12-07",
+  "source_url": "https://www.uperc.org/App_File/Pt-no-2271of2025AHPCL-07-12-2026-pdf127202661015PM.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/c503ed84e66141ca.pdf",
+  "draft": true,
+  "topics": [
+   "generation-tariff"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Alaknanda Hydro Power Company Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "Uttar Pradesh Power Corporation Limited",
+    "role": "respondent"
+   }
+  ],
+  "issue": "What tariff (annual fixed charges and energy charges) should apply to the 330 MW Shrinagar Hydro Electric Project for the control period FY 2024-25 to FY 2028-29 under the UPERC (Terms and Conditions of Generation Tariff) Regulations, 2024, including which MAT rate applies to return on equity, how to treat interest on the refinanced loans, and how to compute NAPAF.",
+  "outcome": "The Commission determined the tariff for FY 2024-25 to FY 2028-29, approving annual fixed charges of Rs 71,322.84 lakh for FY 2024-25. It applied the amended MAT rate to return on equity from FY 2026-27, allowed interest on loan subject to verification at true-up against an Auditor's Certificate, and continued its existing NAPAF methodology. The petition was disposed of.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "series",
+    "title": "Annual fixed charges approved by the Commission, FY 2024-25 to FY 2028-29",
+    "items": [
+     {
+      "label": "FY 2024-25",
+      "basis": [
+       "p27.8",
+       "p34.3"
+      ],
+      "value": 71322.84
+     },
+     {
+      "label": "FY 2025-26",
+      "basis": [
+       "p27.8",
+       "p34.3"
+      ],
+      "value": 66944.42
+     },
+     {
+      "label": "FY 2026-27",
+      "basis": [
+       "p27.8",
+       "p34.3"
+      ],
+      "value": 65853.58
+     },
+     {
+      "label": "FY 2027-28",
+      "basis": [
+       "p27.8"
+      ],
+      "value": 64777.67
+     },
+     {
+      "label": "FY 2028-29",
+      "basis": [
+       "p34.3"
+      ],
+      "value": 63682.34
+     }
+    ],
+    "unit": "Rs lakh",
+    "note": "Commission-approved figures, read from Tables 16 and 18 of the order."
+   },
+   {
+    "type": "bars",
+    "title": "Plant availability cited by UPPCL against the 43.31% NAPAF",
+    "items": [
+     {
+      "label": "FY 2019-20",
+      "basis": [
+       "p33.2"
+      ],
+      "value": 59.53,
+      "tag": "UPPCL's submission"
+     },
+     {
+      "label": "FY 2020-21",
+      "basis": [
+       "p33.2"
+      ],
+      "value": 57.13,
+      "tag": "UPPCL's submission"
+     },
+     {
+      "label": "FY 2021-22",
+      "basis": [
+       "p33.2"
+      ],
+      "value": 56.61,
+      "tag": "UPPCL's submission"
+     },
+     {
+      "label": "FY 2022-23",
+      "basis": [
+       "p33.2"
+      ],
+      "value": 59.16,
+      "tag": "UPPCL's submission"
+     },
+     {
+      "label": "FY 2023-24",
+      "basis": [
+       "p33.2"
+      ],
+      "value": 52.95,
+      "tag": "UPPCL's submission"
+     },
+     {
+      "label": "NAPAF sought by petitioner",
+      "basis": [
+       "p30.3"
+      ],
+      "value": 43.31,
+      "tag": "NAPAF, previous MYTs",
+      "context": true
+     }
+    ],
+    "unit": "%",
+    "note": "Yearly availability figures are UPPCL's submission, not a Commission finding. The Commission kept its existing NAPAF method."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Alaknanda Hydro Power Company Limited (AHPCL) sought tariff for its 330 MW Shrinagar hydro project for FY 2024-25 to FY 2028-29 under the UPERC Generation Tariff Regulations, 2024. It supplies 88% of net energy to UPPCL. The Commission set the opening capital cost at Rs 4,04,793.41 lakh, the closing figure from the true-up for FY 2023-24, with no additional capitalisation, and kept the debt-equity ratio at 79.45:20.55. Because the petitioner's counsel conceded that the amended MAT rate applies, return on equity is grossed up at 17.923% from FY 2026-27. Interest on loan uses the weighted average rate the petitioner filed after refinancing its term loans through Rs 2,031.37 crore of non-convertible debentures, but stays subject to verification at true-up because no Auditor's Certificate was filed. Depreciation is at 3.77% and interest on working capital at 12.15%. The Commission kept its existing method for the normative annual plant availability factor, noting that UPPCL's appeals on it are pending before APTEL without a stay. On a stakeholder's objection, it observed that a change in ownership alone does not allow acquisition-related costs in tariff. Annual fixed charges approved for FY 2024-25 are Rs 71,322.84 lakh.",
+  "headline": "UPERC approves Rs 71,322.84 lakh annual fixed charges for Shrinagar hydro project for FY 2024-25",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "1e32fbd663d78997ec1723827be01d6799666db3f319aaadeb7064dc29d87f6c",
+  "path": "/orders/cerc/2026/511-gt-2024-1e32fb",
+  "commission": "cerc",
+  "doc_type": "order",
+  "title": "THDC India Limited",
+  "case_number": "Petition No. 511/GT/2024",
+  "date": "2026-12-07",
+  "source_url": "https://cercind.gov.in/2026/Orders/511-GT-2024.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/1e32fbd663d78997.pdf",
+  "draft": true,
+  "topics": [
+   "generation-tariff",
+   "arr-true-up"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "THDC India Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "Punjab State Power Corporation Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Haryana Power Utilities",
+    "role": "respondent"
+   },
+   {
+    "name": "Uttar Pradesh Power Corporation Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "BSES Rajdhani Power Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "BSES Yamuna Power Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Tata Power Delhi Distribution Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Chandigarh Administration",
+    "role": "respondent"
+   },
+   {
+    "name": "Uttarakhand Power Corporation Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Himachal Pradesh State Electricity Board Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Jaipur Vidyut Vitran Nigam Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Ajmer Vidyut Vitran Nigam Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Jodhpur Vidyut Vitran Nigam Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Power Development Department, Government of J&K",
+    "role": "respondent"
+   },
+   {
+    "name": "Madhya Pradesh Power Management Company Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Rajasthan Urja Vikas and IT Services Nigam Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Jammu & Kashmir State Power Trading Company Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Gujarat Urja Vikas Nigam Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Bihar State Power Holding Company Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "New Delhi Municipal Council",
+    "role": "respondent"
+   }
+  ],
+  "issue": "What capital cost, additional capital expenditure and annual fixed charges should be allowed to THDC India Limited for Tehri Hydroelectric Power Project Stage-I (1000 MW) on truing up of tariff for 2019-24 under the 2019 Tariff Regulations and on determination of tariff for 2024-29 under the 2024 Tariff Regulations.",
+  "outcome": "The Commission examined the additional capital expenditure claims item by item on prudence check and allowed annual fixed charges for 2024-29 of Rs 112347.62 lakh in 2024-25 rising to Rs 122903.35 lakh in 2028-29, against Rs 112921.78 lakh and Rs 129028.18 lakh claimed, subject to truing up. Claims for Uttarakhand water tax and Green Energy Cess were not considered in this order.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Annual fixed charges claimed and allowed, first and last year of 2024-29",
+    "items": [
+     {
+      "label": "2024-25 claimed",
+      "basis": [
+       "p125.9"
+      ],
+      "value": 112921.78,
+      "tag": "petitioner's claim",
+      "context": true
+     },
+     {
+      "label": "2024-25 allowed",
+      "basis": [
+       "p125.9"
+      ],
+      "value": 112347.62,
+      "tag": "allowed"
+     },
+     {
+      "label": "2028-29 claimed",
+      "basis": [
+       "p125.9"
+      ],
+      "value": 129028.18,
+      "tag": "petitioner's claim",
+      "context": true
+     },
+     {
+      "label": "2028-29 allowed",
+      "basis": [
+       "p125.9"
+      ],
+      "value": 122903.35,
+      "tag": "allowed"
+     }
+    ],
+    "unit": "Rs lakh",
+    "note": "Claimed figures are THDC's; allowed figures are the Commission's, on a projection basis and subject to truing up."
+   },
+   {
+    "type": "series",
+    "title": "Annual fixed charges allowed for Tehri Stage-I, 2024-25 to 2028-29",
+    "items": [
+     {
+      "label": "2024-25",
+      "basis": [
+       "p125.9"
+      ],
+      "value": 112347.62
+     },
+     {
+      "label": "2025-26",
+      "basis": [
+       "p125.9"
+      ],
+      "value": 115193.26
+     },
+     {
+      "label": "2026-27",
+      "basis": [
+       "p125.9"
+      ],
+      "value": 117238.88
+     },
+     {
+      "label": "2027-28",
+      "basis": [
+       "p125.9"
+      ],
+      "value": 119885.59
+     },
+     {
+      "label": "2028-29",
+      "basis": [
+       "p125.9"
+      ],
+      "value": 122903.35
+     }
+    ],
+    "unit": "Rs lakh",
+    "note": "As allowed by the Commission on a projection basis; subject to truing up."
+   },
+   {
+    "type": "bars",
+    "title": "Components of the annual fixed charges allowed for 2024-25",
+    "items": [
+     {
+      "label": "Return on Equity",
+      "basis": [
+       "p119.10"
+      ],
+      "value": 51099.11
+     },
+     {
+      "label": "O&M Expenses",
+      "basis": [
+       "p118.15",
+       "p120.1"
+      ],
+      "value": 48142.29
+     },
+     {
+      "label": "Depreciation",
+      "basis": [
+       "p119.10"
+      ],
+      "value": 9201.72
+     },
+     {
+      "label": "Interest on Working Capital",
+      "basis": [
+       "p119.10"
+      ],
+      "value": 2985.03
+     },
+     {
+      "label": "Interest on Loan",
+      "basis": [
+       "p119.10"
+      ],
+      "value": 919.47
+     }
+    ],
+    "unit": "Rs lakh",
+    "note": "As allowed by the Commission; O&M includes normative O&M, security and insurance expenses."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "THDC India Limited sought truing up of the 2019-24 tariff of Tehri Stage-I (4 x 250 MW) and determination of tariff for 2024-29. Several beneficiaries objected that the additional capitalisation claims lacked supporting documents or were O&M in nature. The Commission examined each item on prudence check. It allowed replacements of life-expired or obsolete assets with assumed deletions where the old asset value was not given, rehabilitation expenses, and plant safety works. It disallowed fresh procurements claimed as replacements, items earlier refused without liberty, and passenger vehicles, which are to be met from normative O&M expenses. For 2019-20 it allowed Rs 4132.57 lakh against Rs 4170.71 lakh claimed. For 2024-29, all admitted additional capital expenditure was treated as loan, and return on equity was computed at a 16.50% base rate grossed up at the MAT rate. Capital spares were deferred to truing up. Annual fixed charges allowed are Rs 112347.62 lakh for 2024-25, rising to Rs 122903.35 lakh for 2028-29, against Rs 112921.78 lakh and Rs 129028.18 lakh claimed. The water tax claim will abide by the decision in Petition No. 302/MP/2022, and the Green Energy Cess claim awaits the High Court's decision.",
+  "headline": "CERC allows Tehri Stage-I fixed charges of Rs 112347.62 lakh for 2024-25, below THDC's claim",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "e6f888bf7358beea1e2f7cbc5725d14c4a924c5ba57c549e604160ac79a235fb",
+  "path": "/orders/gerc/2026/1868-2020-e6f888",
+  "commission": "gerc",
+  "doc_type": "order",
+  "title": "GUVNL v. M/s Junagadh WTE Pvt. Limited",
+  "case_number": "Petition No. 1868/2020",
+  "date": "2026-12-08",
+  "source_url": "https://gercin.org/viewdocument/T3JkZXJzX2ZpbGVzXzU5NTVfMDgtMTItMjAyNl83ODcyMDQ1",
+  "source_listing": false,
+  "pdf": "/pdf/e6f888bf7358beea.pdf",
+  "draft": true,
+  "topics": [
+   "ppa-adoption",
+   "generation-tariff"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Gujarat Urja Vikas Nigam Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "M/s Junagadh WTE Pvt. Limited",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether GUVNL's petition was maintainable under Section 86 of the Electricity Act, 2003, and whether GUVNL, having terminated the PPA dated 26.10.2017 for a 4 MW waste to energy project for Construction Default, could recover Rs. 49.75 Crores with interest under Article 9.3.1, or whether the PPA was unconcluded for want of clarity on VGF and the claim limited to Article 4.3.",
+  "outcome": "The Commission held the petition maintainable, the PPA a concluded and enforceable contract, the Construction Default established and not excused, and the termination under Article 9.3.1 valid. It held the Respondent liable to pay Rs. 49.75 Crores to GUVNL with interest at SBI MCLR plus 7% per annum from 17.04.2019 till payment.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "timeline",
+    "title": "From signing of the PPA to termination and the payment due date",
+    "items": [
+     {
+      "label": "PPA executed",
+      "basis": [
+       "p43.3"
+      ],
+      "start": "2017-10-26"
+     },
+     {
+      "label": "Construction to commence by",
+      "basis": [
+       "p43.3"
+      ],
+      "start": "2018-04-26"
+     },
+     {
+      "label": "Scheduled commercial operation date",
+      "basis": [
+       "p43.3"
+      ],
+      "start": "2018-12-31"
+     },
+     {
+      "label": "Default Notice",
+      "basis": [
+       "p9.3"
+      ],
+      "start": "2019-01-05"
+     },
+     {
+      "label": "Termination Notice",
+      "basis": [
+       "p47.1"
+      ],
+      "start": "2019-03-18"
+     },
+     {
+      "label": "Compensation due; interest runs from",
+      "basis": [
+       "p54.3"
+      ],
+      "start": "2019-04-17"
+     },
+     {
+      "label": "GERC order",
+      "basis": [
+       "p1.8"
+      ],
+      "start": "2026-12-08"
+     }
+    ]
+   },
+   {
+    "type": "bars",
+    "title": "Compensation for three years' billing under Article 9.3.1, by year",
+    "items": [
+     {
+      "label": "First year (CUF 0.65)",
+      "basis": [
+       "p50.2"
+      ],
+      "value": 14.37
+     },
+     {
+      "label": "Second year (CUF 0.80)",
+      "basis": [
+       "p50.2"
+      ],
+      "value": 17.69
+     },
+     {
+      "label": "Third year (CUF 0.80)",
+      "basis": [
+       "p50.2"
+      ],
+      "value": 17.69
+     }
+    ],
+    "unit": "Rs crore",
+    "note": "GUVNL's computation for 4 MW at Rs 6.31 per kWh, verified by the Commission; aggregate Rs 49.75 crore."
+   },
+   {
+    "type": "bars",
+    "title": "PPA tariff, viability gap funding and the bid tariff accepted by JMC",
+    "items": [
+     {
+      "label": "Tariff payable by GUVNL under the PPA",
+      "basis": [
+       "p39.7"
+      ],
+      "value": 6.31,
+      "tag": "PPA tariff"
+     },
+     {
+      "label": "Viability gap funding",
+      "basis": [
+       "p39.4",
+       "p40.1"
+      ],
+      "value": 0.72,
+      "tag": "not GUVNL's obligation"
+     },
+     {
+      "label": "Bid tariff accepted by JMC",
+      "basis": [
+       "p14.1",
+       "p41.5"
+      ],
+      "value": 7.03,
+      "tag": "developer's contention",
+      "context": true
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "GERC held GUVNL liable only for the PPA tariff; the developer argued the bid tariff bound GUVNL."
+   },
+   {
+    "type": "flow",
+    "title": "How termination for Construction Default works under the PPA",
+    "items": [
+     {
+      "label": "Construction Default",
+      "basis": [
+       "p43.3"
+      ],
+      "detail": "Construction not commenced within 6 months, or commercial operation not begun within 14 months, of execution of the PPA"
+     },
+     {
+      "label": "Default Notice",
+      "basis": [
+       "p46.6",
+       "p7.10"
+      ],
+      "detail": "GUVNL calls on the Power Producer to remedy the default within thirty days",
+      "otherwise": "If the default is remedied within thirty days, no Termination Notice follows"
+     },
+     {
+      "label": "Termination Notice",
+      "basis": [
+       "p46.6",
+       "p8.1"
+      ],
+      "detail": "On delivery the Agreement stands terminated"
+     },
+     {
+      "label": "Compensation",
+      "basis": [
+       "p50.1",
+       "p50.2"
+      ],
+      "detail": "Three years' billing on tariff and normative PLF, payable within thirty days of the Termination Notice"
+     },
+     {
+      "label": "Interest on unpaid compensation",
+      "basis": [
+       "p54.3"
+      ],
+      "detail": "SBI MCLR plus 7% per annum from 17.04.2019 till the date of payment"
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "GUVNL sought Rs 49.75 crore from Junagadh WTE Pvt. Limited after terminating a power purchase agreement for a 4 MW municipal solid waste project. The developer argued the petition was not maintainable, that the PPA was unconcluded because no agency was named to pay viability gap funding of Rs 0.72 per kWh, and that any claim was limited to delay damages of Rs 3,000 per day per MW under Article 4.3. GERC held that Section 86(1)(f) covers the dispute and that Junagadh Municipal Corporation was not a necessary party. It found the PPA concluded and enforceable: GUVNL's only obligation was the Rs 6.31 per kWh tariff, and viability gap funding was never its obligation. The developer never began construction, and financing difficulty is excluded from force majeure. Article 4.3 and Article 9.3.1 were held to be independent remedies, and the termination valid. The three-year billing compensation was treated as a genuine pre-estimate of loss, not a penalty. GERC directed payment of Rs 49.75 crore with interest at SBI MCLR plus 7% per annum from 17.04.2019; the Rs 20 lakh bank guarantee encashed is not set off.",
+  "headline": "Junagadh waste-to-energy developer must pay GUVNL Rs 49.75 crore for never starting construction",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "a6a2989ca95e245a26cab3af91df4099af2fb936e3629e77f0d28345ff8fb8e4",
+  "path": "/orders/gerc/2026/2392-2024-a6a298",
+  "commission": "gerc",
+  "doc_type": "order",
+  "title": "GUVNL v. Mr. Pradeep Gupta",
+  "case_number": "Petition No. 2392/2024",
+  "date": "2026-12-08",
+  "source_url": "https://gercin.org/viewdocument/T3JkZXJzX2ZpbGVzXzU5NTZfMDgtMTItMjAyNl82NjQ2MDY3",
+  "source_listing": false,
+  "pdf": "/pdf/a6a2989ca95e245a.pdf",
+  "draft": true,
+  "topics": [
+   "ppa-adoption",
+   "generation-tariff"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Gujarat Urja Vikas Nigam Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "Mr. Pradeep Gupta",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether the Supplemental Power Purchase Agreement dated 23.08.2024 between GUVNL and the Respondent, extending the PPA dated 14.12.2004 for a 1.65 MW wind project by five years (26.08.2024 to 25.08.2029) at the existing fixed tariff of Rs. 3.10 per kWh, merits approval under the Electricity Act, 2003, including whether repowering under Clause 29 of the Gujarat Renewable Energy Policy, 2023 is required first and whether the tariff is justified.",
+  "outcome": "The Commission allowed the petition and approved the Supplemental PPA for five years, from 26.08.2024 to 25.08.2029, at the existing fixed tariff of Rs. 3.10 per kWh without escalation. It clarified that the approval grants no exemption from or relaxation of Clause 29 of the Gujarat Renewable Energy Policy, 2023 and no vested right to any extension beyond 25.08.2029.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Approved extension tariff against the tariffs the Commission compared it with",
+    "items": [
+     {
+      "label": "Extension tariff, fixed, no escalation",
+      "basis": [
+       "p52.1"
+      ],
+      "value": 3.1,
+      "tag": "approved"
+     },
+     {
+      "label": "Generic levelized tariff, Order No. 05 of 2024",
+      "basis": [
+       "p48.3"
+      ],
+      "value": 3.17,
+      "tag": "generic tariff",
+      "context": true
+     },
+     {
+      "label": "Competitive bid tariff, lower end",
+      "basis": [
+       "p48.1"
+      ],
+      "value": 3.42,
+      "tag": "adopted 10.06.2024",
+      "context": true
+     },
+     {
+      "label": "Competitive bid tariff, upper end",
+      "basis": [
+       "p48.1"
+      ],
+      "value": 3.44,
+      "tag": "adopted 10.06.2024",
+      "context": true
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "The Commission called the bid and generic tariffs comparative indicators, not directly interchangeable benchmarks for a station that has run 20 years."
+   },
+   {
+    "type": "timeline",
+    "title": "PPA term for the 1.65 MW wind project: original 20 years and the approved extension",
+    "items": [
+     {
+      "label": "Original 20-year PPA period",
+      "basis": [
+       "p4.5"
+      ],
+      "start": "2004-08-26",
+      "end": "2024-08-25"
+     },
+     {
+      "label": "Tariff fixed at Rs. 3.10 per kWh by Supplemental PPA",
+      "basis": [
+       "p47.5"
+      ],
+      "start": "2014-12-31"
+     },
+     {
+      "label": "Supplemental PPA for extension signed",
+      "basis": [
+       "p52.1"
+      ],
+      "start": "2024-08-23"
+     },
+     {
+      "label": "Approved extension, up to 25 years from commissioning",
+      "basis": [
+       "p52.1",
+       "p45.6"
+      ],
+      "start": "2024-08-26",
+      "end": "2029-08-25"
+     },
+     {
+      "label": "Commission's order",
+      "basis": [
+       "p52.4"
+      ],
+      "start": "2026-12-08"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "title": "How the Commission read the repowering requirement for this turbine",
+    "items": [
+     {
+      "label": "20-year PPA ended 25.08.2024",
+      "basis": [
+       "p41.2"
+      ],
+      "detail": "The 20-year eligible period under the 2002 wind policy is not an absolute bar on operating beyond twenty years."
+     },
+     {
+      "label": "Extension stays within 25 years of commissioning",
+      "basis": [
+       "p45.6",
+       "p46.5"
+      ],
+      "detail": "Commissioned 26.08.2004; extended term expires 25.08.2029. Immediate repowering is not a precondition for approval."
+     },
+     {
+      "label": "On or before completing 25 years: repower",
+      "basis": [
+       "p43.4"
+      ],
+      "detail": "Clause 29.1: repowering to be undertaken on or before completion of 25 years from commissioning or the extended term of the agreement.",
+      "otherwise": "Clause 29.3: decommission the project and surrender connectivity and, for leased land, the leasehold rights."
+     },
+     {
+      "label": "Beyond 25.08.2029",
+      "basis": [
+       "p44.2",
+       "p51.3"
+      ],
+      "detail": "Connectivity and land lease extensions only upon repowering (Clause 29.10); approval gives no vested right to further extension."
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "GUVNL sought approval of a Supplemental PPA dated 23.08.2024 extending its 2004 PPA with Mr. Pradeep Gupta's 1.65 MW wind project in Kutch by five years, to 25.08.2029, at the existing fixed tariff of Rs. 3.10 per kWh. The Commission asked whether the turbine had to be repowered and whether the tariff was justified. It held that the 20-year eligible period under the Gujarat Wind Power Generation Policy, 2002 does not bar operation beyond 20 years, and that Clause 29 of the Gujarat Renewable Energy Policy, 2023, read as a whole, ties repowering to completion of 25 years from commissioning. The extension ends at 25 years and is supported by the manufacturer's health assessment, GEDA's approval and GETCO's connectivity consent. The tariff carries no escalation and is lower than the Rs. 3.42 to 3.44 per kWh bid tariffs adopted on 10.06.2024 and the Rs. 3.17 per kWh generic tariff in Order No. 05 of 2024, though the Commission said these are comparative indicators, not directly interchangeable benchmarks. It approved the agreement, clarifying that this gives no relaxation of Clause 29 and no vested right to extension beyond 25.08.2029.",
+  "headline": "GERC approves five-year extension of GUVNL's 1.65 MW wind PPA at Rs 3.10/kWh",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "746ec5827b336c27c85a3483b82e2705c4e6e780bd0ef59dbbff7c45b3efc638",
+  "path": "/orders/gerc/2026/2554-2025-2555-2025-2556-2025-2557-2025-2558-2025-2579-2025-746ec5",
+  "commission": "gerc",
+  "doc_type": "order",
+  "title": "Vishal Foundry & Others v. Energy & Petrochemicals Department & Others",
+  "case_number": "Petition No. 2554/2025, 2555/2025, 2556/2025, 2557/2025, 2558/2025 & 2579/2025",
+  "date": "2026-12-07",
+  "source_url": "https://gercin.org/viewdocument/T3JkZXJzX2ZpbGVzXzU5NTBfMDctMTItMjAyNl82MDQwOTk2",
+  "source_listing": false,
+  "pdf": "/pdf/746ec5827b336c27.pdf",
+  "draft": true,
+  "topics": [
+   "green-energy-oa",
+   "banking",
+   "open-access"
+  ],
+  "significance": 4,
+  "parties": [
+   {
+    "name": "Vishal Foundry",
+    "role": "petitioner"
+   },
+   {
+    "name": "M/s OM Vinyls Pvt. Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "M/s Amtech Technocast",
+    "role": "petitioner"
+   },
+   {
+    "name": "M/s Atul Precision Cast Pvt. Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "M/s PR Technocast",
+    "role": "petitioner"
+   },
+   {
+    "name": "M/s Anand Liners (India) Pvt. Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "Energy & Petrochemicals Department",
+    "role": "respondent"
+   },
+   {
+    "name": "Gujarat Energy Development Agency",
+    "role": "respondent"
+   },
+   {
+    "name": "Gujarat Urja Vikas Nigam Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Paschim Gujarat Vij Company Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Dakshin Gujarat Vij Company Limited",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether the words 'at least 30%' in Regulation 17.6(vi) of the GERC Green Energy Open Access Regulations, 2024 entitle a green energy open access consumer to bank surplus energy up to 100%, or only set a minimum that the distribution licensee must permit, leaving the quantum above it to the licensee.",
+  "outcome": "The Commission held that Regulation 17.6(vi) sets a minimum of 30% and authorises the distribution licensee to prescribe the permitted quantum, which cannot be lower than 30%; it gives no right to bank the entire surplus or up to 100%. The prayer to fix the quantum at 100% was not accepted, and the Commission clarified how the 30% is to be worked out.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "flow",
+    "title": "How Regulation 17.6(vi) on the banked energy quantum works, as GERC reads it",
+    "items": [
+     {
+      "label": "Regulation 17.6(vi) as notified",
+      "basis": [
+       "p98.3"
+      ],
+      "detail": "Permitted quantum of banked energy is 'at least 30%' of consumption from the distribution licensee in the billing period."
+     },
+     {
+      "label": "Floor on the distribution licensee",
+      "basis": [
+       "p80.2",
+       "p81.2"
+      ],
+      "detail": "The licensee cannot permit a quantum lower than 30%; exactly 30% is not a violation.",
+      "otherwise": "Permitting, say, 20% or 25% is contrary to the Regulation and the Commission would grant relief."
+     },
+     {
+      "label": "Quantum above 30%",
+      "basis": [
+       "p98.4"
+      ],
+      "detail": "For the distribution licensee to prescribe. The consumer has no right to bank its entire surplus or up to 100% of consumption."
+     },
+     {
+      "label": "Licensees' 30% (PGVCL, DGVCL)",
+      "basis": [
+       "p90.2",
+       "p92.1"
+      ],
+      "detail": "Applied across the State on operational considerations; held not contrary to the Regulation, legally valid and justified."
+     },
+     {
+      "label": "Surplus beyond the permitted quantum",
+      "basis": [
+       "p94.4"
+      ],
+      "detail": "Treated as lapsed at the end of the billing cycle; the generating station is entitled to Renewable Energy Certificates for it."
+     },
+     {
+      "label": "From 19.08.2026 (Sixth Amendment)",
+      "basis": [
+       "p96.4",
+       "p97.2"
+      ],
+      "detail": "Express provision: total cumulative banked energy shall not exceed 30% of monthly consumption from the distribution licensee."
+     }
+    ]
+   },
+   {
+    "type": "bars",
+    "title": "Commission's illustration: working out the permitted banked quantum",
+    "items": [
+     {
+      "label": "Energy recorded in consumer meter",
+      "basis": [
+       "p97.4"
+      ],
+      "value": 100
+     },
+     {
+      "label": "Open access RE energy available",
+      "basis": [
+       "p97.4"
+      ],
+      "value": 70,
+      "context": true
+     },
+     {
+      "label": "Set off in the same 15-minute block",
+      "basis": [
+       "p98.1"
+      ],
+      "value": 40
+     },
+     {
+      "label": "Balance on which 30% is applied",
+      "basis": [
+       "p98.1"
+      ],
+      "value": 60
+     },
+     {
+      "label": "Permissible banked energy",
+      "basis": [
+       "p98.1"
+      ],
+      "value": 18,
+      "tag": "result"
+     }
+    ],
+    "unit": "units",
+    "note": "The Commission's worked example in para 18, not a party's actual figures. The 30% is applied on the balance after same-block set-off."
+   },
+   {
+    "type": "timeline",
+    "title": "Banking quantum dispute: key dates",
+    "items": [
+     {
+      "label": "GEOA Regulations, 2024 notified",
+      "basis": [
+       "p95.1"
+      ],
+      "start": "2024-02-21"
+     },
+     {
+      "label": "Vishal Foundry's solar project commissioned",
+      "basis": [
+       "p95.1"
+      ],
+      "start": "2024-08-30"
+     },
+     {
+      "label": "GUVNL communication: maximum up to 30%",
+      "basis": [
+       "p88.2"
+      ],
+      "start": "2024-08-31"
+     },
+     {
+      "label": "High Court stays the communication (interim)",
+      "basis": [
+       "p88.3"
+      ],
+      "start": "2025-06-19"
+     },
+     {
+      "label": "Communication withdrawn; High Court disposes petitions",
+      "basis": [
+       "p88.3"
+      ],
+      "start": "2025-08-05"
+     },
+     {
+      "label": "Sixth Amendment in effect: express 30% cap",
+      "basis": [
+       "p96.4"
+      ],
+      "start": "2026-08-19"
+     },
+     {
+      "label": "GERC order",
+      "basis": [
+       "p99.2"
+      ],
+      "start": "2026-12-07"
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Six green energy open access consumers with captive solar plants asked GERC to amend or clarify Regulation 17.6(vi) of its Green Energy Open Access Regulations, 2024, which says the permitted quantum of banked energy shall be 'at least 30%' of consumption from the distribution licensee in the billing period. They sought banking up to 100%; the distribution licensees had allowed 30%. The Commission held that 'at least 30%' is a minimum and not a ceiling, so a licensee cannot permit less than 30%. Read with the word 'permitted' and the scheme of the Regulations, the quantum above 30% is for the distribution licensee to prescribe, and the consumer has no right to bank its entire surplus. It held the licensees' 30% rested on operational considerations, was applied uniformly across the State, and was valid. It said it could not raise the quantum in a petition without amending the Regulation, and found no case for relaxation. From 19.08.2026 the Sixth Amendment expressly caps cumulative banking at 30%. The Commission clarified that the 30% applies to metered consumption after deducting open access energy set off in the same 15-minute block.",
+  "headline": "GERC: 'at least 30%' banking is a minimum; distribution licensees may limit banking to 30%",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "86037b6704ffc8a975cc3e0ddfc88efb151a9f66f7a8d3335c6461e90e862a1c",
+  "path": "/orders/gerc/2026/2573-2025-86037b",
+  "commission": "gerc",
+  "doc_type": "order",
+  "title": "M/s Gokul Agro Resources Limited v. GETCO",
+  "case_number": "Petition No. 2573/2025",
+  "date": "2026-12-08",
+  "source_url": "https://gercin.org/viewdocument/T3JkZXJzX2ZpbGVzXzU5NTdfMDgtMTItMjAyNl84MjIwMDgw",
+  "source_listing": false,
+  "pdf": "/pdf/86037b6704ffc8a9.pdf",
+  "draft": true,
+  "topics": [
+   "connectivity-gna"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "M/s Gokul Agro Resources Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "Gujarat Energy Transmission Corp. Limited",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether Gokul Agro Resources Limited had established sufficient grounds to restrain GETCO from encashing the Rs 50 lakh Bank Guarantee furnished towards Stage-II connectivity for its proposed 10 MW solar project at Dalpura, and to have it returned, despite its admitted failure to complete the evacuation infrastructure within the prescribed timeline.",
+  "outcome": "The Commission rejected Petition No. 2573 of 2025 and dismissed IA No. 106 of 2025. It did not accept the request for restraint against encashment and return of the Bank Guarantee, left GETCO at liberty to act under the applicable Regulations, approved Detailed Procedure and Tariff Orders, and allowed GETCO to take steps regarding the connectivity capacity.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "timeline",
+    "title": "From grant of connectivity to the Commission's order",
+    "items": [
+     {
+      "label": "Period to complete evacuation infrastructure (18 months)",
+      "basis": [
+       "p50.3"
+      ],
+      "start": "2024-04-30",
+      "end": "2025-10-31"
+     },
+     {
+      "label": "Stage-I and Stage-II connectivity granted",
+      "basis": [
+       "p50.3"
+      ],
+      "start": "2024-04-30"
+     },
+     {
+      "label": "Registered sale deed for project land (GARL's statement)",
+      "basis": [
+       "p7.8"
+      ],
+      "start": "2024-05-27"
+     },
+     {
+      "label": "Attempt to take possession, per GARL's pleadings",
+      "basis": [
+       "p52.2"
+      ],
+      "start": "2024-10-27"
+     },
+     {
+      "label": "GETCO reminder to GARL",
+      "basis": [
+       "p52.3"
+      ],
+      "start": "2025-09-10"
+     },
+     {
+      "label": "GARL applies for connectivity for 15 MW Bamanva project",
+      "basis": [
+       "p55.2"
+      ],
+      "start": "2025-09-30"
+     },
+     {
+      "label": "Petition filed",
+      "basis": [
+       "p52.3"
+      ],
+      "start": "2025-10-14"
+     },
+     {
+      "label": "Connectivity granted for Bamanva project",
+      "basis": [
+       "p55.2"
+      ],
+      "start": "2025-12-23"
+     }
+    ],
+    "note": "The sale deed and possession dates are as stated in GARL's pleadings; the Commission made no finding on the land disputes."
+   },
+   {
+    "type": "flow",
+    "title": "How the Stage-II bank guarantee came to be open to encashment",
+    "items": [
+     {
+      "label": "Stage-II connectivity granted",
+      "basis": [
+       "p50.3",
+       "p49.1",
+       "p58.1",
+       "p58.2"
+      ],
+      "detail": "Granted on 30.04.2024; Bank Guarantee of Rs. 50,00,000 furnished to secure compliance with the connectivity conditions."
+     },
+     {
+      "label": "Complete evacuation infrastructure in time",
+      "basis": [
+       "p49.6",
+       "p50.1",
+       "p50.2",
+       "p50.3"
+      ],
+      "detail": "Dedicated transmission line, bays and other infrastructure within 18 months, i.e. by 31.10.2025.",
+      "otherwise": "Clause 10.2(b): revocation of Stage-II connectivity and encashment of the Bank Guarantee."
+     },
+     {
+      "label": "GARL did not complete it",
+      "basis": [
+       "p50.3"
+      ],
+      "detail": "Not in dispute that the infrastructure was not completed within the prescribed period."
+     },
+     {
+      "label": "Can encashment be restrained?",
+      "basis": [
+       "p57.1"
+      ],
+      "detail": "Only in exceptional circumstances such as egregious fraud or special equities resulting in irretrievable injustice.",
+      "otherwise": "Invocation of an unconditional Bank Guarantee is not interfered with."
+     },
+     {
+      "label": "Commission's finding",
+      "basis": [
+       "p57.5"
+      ],
+      "detail": "No egregious fraud or irretrievable injustice established; financial hardship and pending civil disputes do not meet the threshold."
+     },
+     {
+      "label": "Result",
+      "basis": [
+       "p61.4",
+       "p61.5",
+       "p61.7"
+      ],
+      "detail": "Petition and IA No. 106 of 2025 rejected; GETCO at liberty to act under the Regulations, Detailed Procedure and connectivity terms."
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Gokul Agro Resources Limited (GARL) asked GERC to restrain GETCO from encashing a Rs 50 lakh bank guarantee furnished for Stage-II connectivity of a proposed 10 MW solar project at Dalpura, and to return it. GARL said obstruction by local residents and pending civil litigation over the land made the project impossible. Connectivity was granted on 30.04.2024 and the evacuation infrastructure was due by 31.10.2025; GARL admittedly did not complete it. The Commission noted that Clause 10.2 of the Detailed Procedure provides for revocation of Stage-II connectivity and encashment of the guarantee on such failure. It found that GARL's civil pleadings showed it knew of litigation on the land when buying it, that it had not adequately explained its early steps to take possession, and that it had not promptly informed GETCO of the difficulties. GARL had not shown egregious fraud or irretrievable injustice, the exceptional circumstances in which invocation of an unconditional guarantee can be restrained. The Commission rejected the petition and the interim application, left GETCO at liberty to act under the applicable procedure, and left the land disputes to the civil court.",
+  "headline": "GERC refuses to stop GETCO encashing Rs 50 lakh connectivity guarantee for unbuilt solar project",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "3e6faafacf3ba3cf99905374e76203124094e6d6fe451e2cd3c1841c0d06e8d7",
+  "path": "/orders/gerc/2026/2643-2026-3e6faa",
+  "commission": "gerc",
+  "doc_type": "order",
+  "title": "Dhari Solar Park Pvt. Limited v. GETCO",
+  "case_number": "Petition No. 2643/2026",
+  "date": "2026-12-08",
+  "source_url": "https://gercin.org/viewdocument/T3JkZXJzX2ZpbGVzXzU5NThfMDgtMTItMjAyNl83NjY3NDIx",
+  "source_listing": false,
+  "pdf": "/pdf/3e6faafacf3ba3cf.pdf",
+  "draft": true,
+  "topics": [
+   "connectivity-gna"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Dhari Solar Park Pvt. Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "Gujarat Energy Transmission Corp. Limited",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether Dhari Solar Park established that its failure to commission its 25 MW solar plant within two years of charging the evacuation line was due to unforeseen reasons, and whether it was nevertheless entitled to any extension of time after GETCO's notice dated 08.01.2026 to cancel the uncommissioned capacity.",
+  "outcome": "GERC held that the delay was not shown to be due to unforeseen reasons beyond the Petitioner's reasonable control and appeared substantially attributable to its own non-compliance with the Wildlife NOC conditions, and rejected the extension on the grounds pleaded. It nevertheless granted a final and non-extendable period of one month from the date of the order to complete pending formalities and commission the entire 25 MW.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "timeline",
+    "title": "Dhari Solar 25 MW: commissioning period, restraint and the order",
+    "items": [
+     {
+      "label": "Wildlife NOC issued",
+      "basis": [
+       "p36.6"
+      ],
+      "start": "2022-12-30"
+     },
+     {
+      "label": "Two-year commissioning period under Clause 10.2 (C)",
+      "basis": [
+       "p37.8",
+       "p37.9"
+      ],
+      "start": "2023-10-30",
+      "end": "2025-10-30"
+     },
+     {
+      "label": "Period petitioner wanted excluded (not accepted)",
+      "basis": [
+       "p13.6",
+       "p48.5"
+      ],
+      "start": "2024-01-31",
+      "end": "2026-02-02"
+     },
+     {
+      "label": "Collector's interim order: demarcation and demolition",
+      "basis": [
+       "p37.3",
+       "p37.4"
+      ],
+      "start": "2024-08-21"
+     },
+     {
+      "label": "GETCO notice to cancel uncommissioned capacity",
+      "basis": [
+       "p38.1"
+      ],
+      "start": "2026-01-08"
+     },
+     {
+      "label": "Petition filed before GERC",
+      "basis": [
+       "p38.1"
+      ],
+      "start": "2026-04-15"
+     },
+     {
+      "label": "Collector closes case, lifts suspension of NA use",
+      "basis": [
+       "p38.2"
+      ],
+      "start": "2026-05-04"
+     },
+     {
+      "label": "Energization approval for underground cable",
+      "basis": [
+       "p38.3",
+       "p50.1"
+      ],
+      "start": "2026-10-22"
+     }
+    ],
+    "note": "The exclusion period is the petitioner's claim, which GERC did not accept. The one-month final period runs from the order date."
+   },
+   {
+    "type": "bars",
+    "title": "Extension of commissioning time: sought and granted",
+    "items": [
+     {
+      "label": "Sought in the petition",
+      "basis": [
+       "p2.5",
+       "p49.5"
+      ],
+      "value": 18,
+      "tag": "petitioner's prayer",
+      "context": true
+     },
+     {
+      "label": "Sought in Additional Affidavit of 23.10.2026",
+      "basis": [
+       "p49.5",
+       "p50.4"
+      ],
+      "value": 6,
+      "tag": "petitioner's prayer",
+      "context": true
+     },
+     {
+      "label": "Granted by GERC from the order date",
+      "basis": [
+       "p51.2",
+       "p52.2"
+      ],
+      "value": 1,
+      "tag": "granted"
+     }
+    ],
+    "unit": "months",
+    "note": "18 months was sought as 'at least'; six months was from the order date. One month is final and non-extendable."
+   },
+   {
+    "type": "flow",
+    "title": "How Clause 10.2 (C) and Clause 3.9 worked in this case",
+    "items": [
+     {
+      "label": "Evacuation line charged",
+      "basis": [
+       "p36.10"
+      ],
+      "detail": "The 66 kV overhead evacuation line and feeder bay were charged on 30.10.2023."
+     },
+     {
+      "label": "10% within one month",
+      "basis": [
+       "p39.2"
+      ],
+      "detail": "Stage-II grantee must commission at least 10% of allotted capacity within one month of charging.",
+      "otherwise": "Pays long-term transmission charges for 10% of allotted capacity until that 10% is commissioned."
+     },
+     {
+      "label": "Balance 90% within two years",
+      "basis": [
+       "p39.2",
+       "p37.9"
+      ],
+      "detail": "Balance capacity must be commissioned within two years; here the period expired on 30.10.2025.",
+      "otherwise": "STU cancels the allotment to the extent not commissioned and lists it as spare capacity."
+     },
+     {
+      "label": "Extension for unforeseen reasons",
+      "basis": [
+       "p39.4",
+       "p44.1"
+      ],
+      "detail": "Under Clause 3.9 a developer may seek more time if the delay is due to unforeseen reasons.",
+      "otherwise": "An event resulting from the developer's own act or omission is not an unforeseen reason."
+     },
+     {
+      "label": "GERC's finding",
+      "basis": [
+       "p48.3",
+       "p49.3"
+      ],
+      "detail": "Restraint flowed from apparent non-compliance with Wildlife NOC conditions; extension on the grounds pleaded refused."
+     },
+     {
+      "label": "Final window",
+      "basis": [
+       "p52.2"
+      ],
+      "detail": "Under Section 86 (1) (e) and (f): a final, non-extendable one month from the order date to commission the entire 25 MW."
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Dhari Solar Park sought more time to commission its 25 MW solar plant in Amreli district after GETCO issued a notice dated 08.01.2026 to cancel the uncommissioned capacity under Clause 10.2 (C) of the Connectivity Procedure. The evacuation line was charged on 30.10.2023 and the two-year commissioning period expired on 30.10.2025. The developer attributed the delay to proceedings before the Gujarat State Human Rights Commission, the Collector, forest authorities and the National Green Tribunal. GERC found that the restraint on the project arose from apparent non-compliance with conditions of the Wildlife NOC dated 30.12.2022, principally the requirement of an underground line, and was withdrawn only after the overhead line was removed. It held that an event resulting from the developer's own act or omission is not an unforeseen reason, and rejected the extension on the grounds pleaded. Noting that the plant stands installed, the underground cable has been laid and the stop-work direction withdrawn, GERC used its powers under Section 86 (1) (e) and (f) to grant a final, non-extendable period of one month from the order date to commission the entire capacity.",
+  "headline": "GERC rejects Dhari Solar's delay grounds, gives one final month to commission 25 MW",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
  }
 ]

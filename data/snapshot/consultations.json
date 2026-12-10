@@ -1,5 +1,219 @@
 [
  {
+  "id": "c2389d60d13d159d22b10b76a26bc6a066f8a612e8165c3512e10623d157d94c",
+  "path": "/consultations/kerc/draft-guidelines-for-data-collection-scrutiny-and-verification-of-captive-status-of-such-g-c2389d",
+  "commission": "kerc",
+  "title": "Draft Guidelines for Data Collection, Scrutiny and Verification of captive status of such generating plant, where Captive Generating Plant and its Captive User(s) are located within State of Karnataka",
+  "kind": "draft_regulation",
+  "issued": "2026-12-08",
+  "comment_deadline": "2027-01-06",
+  "hearing_date": null,
+  "summary": "KERC has issued draft guidelines, for comments and objections, on how the captive status of generating plants is to be verified where both the plant and its captive users are in Karnataka. The draft follows the Karnataka High Court's judgment quashing KERC's order of 28-03-2025 and directing it to frame a procedure consistent with Rule 3 of the Electricity Rules, 2005 and the Supreme Court's Dakshin Gujarat judgment after consultation. It would apply only to captive status determinations pending for the period up to 31-03-2026, under Rule 3 as it stood before the 2026 amendment; completed determinations where bills have been issued would not be reopened. The guidelines are also stated to be subject to connected matters pending before the Supreme Court. Under the proposal, the distribution licensee where the plant is located would scrutinise data and report to the Commission, which would decide captive status and any cross subsidy surcharge and other charges. Group captive users other than cooperative societies, including users of plants owned by special purpose vehicles, would have to pass a proportionality test: consumption of 1.96% of generation for every 1% of shareholding, with a floor of 1.76% after the 10% variation. It affects captive generators, single and group captive users, distribution licensees and the SLDC. The date for comments is left blank in the draft.",
+  "proposes": [
+   "Applies only to captive status determinations pending for the period up to 31-03-2026, under Rule 3 before the 2026 amendment; completed determinations with bills issued are not reopened.",
+   "Distribution licensee where the CGP is located scrutinises data and reports to the Commission within 2 months of a complete application; the Commission decides captive status and levy of CSS and other charges.",
+   "Applicants must apply to the distribution licensee within 60 days of notification of the guidelines, with an affidavit, Formats I to III, CA/CS certificates and MGT-7 annual returns.",
+   "Group captive users other than cooperative societies must meet a Unitary Qualifying Ratio of 1.96% consumption per 1% shareholding, or at least 1.76% after the 10% variation.",
+   "Captive users must hold at least 26% ownership throughout the year and consume at least 51% of net generation annually; a user failing the ratio is excluded and the rest must still meet both thresholds.",
+   "Where shareholding changes during the year, weighted average shareholding by number of days is used to work out each user's proportionate consumption requirement.",
+   "A plant set up by an SPV is treated as an association of persons; the SPV itself cannot be a captive user; consumption by a captive user's subsidiary or holding company counts as captive consumption.",
+   "Technical losses in the network and in storage used as a storage system count towards the captive user's consumption; for a new plant the year starts from COD."
+  ],
+  "amends": null,
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "flow",
+    "title": "How a group captive user is tested for proportionate consumption",
+    "items": [
+     {
+      "label": "Who is tested",
+      "basis": [
+       "p10.9",
+       "p11.2"
+      ],
+      "detail": "Group captive users other than cooperative societies; a plant set up by an SPV is treated as an association of persons."
+     },
+     {
+      "label": "Shareholding for the year",
+      "basis": [
+       "p11.3",
+       "p11.4",
+       "p13.5"
+      ],
+      "detail": "If ownership changed during the year, the weighted average shareholding is used."
+     },
+     {
+      "label": "Unitary Qualifying Ratio achieved",
+      "basis": [
+       "p13.3"
+      ],
+      "detail": "Actual consumption divided by actual shareholding, for each user."
+     },
+     {
+      "label": "Ratio meets the threshold",
+      "basis": [
+       "p12.15",
+       "p13.1",
+       "p13.4"
+      ],
+      "detail": "1.96% consumption for every 1% shareholding, or a minimum of 1.76% with the 10% variation.",
+      "otherwise": "That user does not qualify as a captive user."
+     },
+     {
+      "label": "Qualifying users meet the minimums together",
+      "basis": [
+       "p13.4",
+       "p31.15"
+      ],
+      "detail": "Qualifying users together hold at least 26% of shareholding and consume at least 51% of generation.",
+      "otherwise": "No one qualifies as a captive user."
+     },
+     {
+      "label": "Commission decides",
+      "basis": [
+       "p10.5",
+       "p10.7"
+      ],
+      "detail": "On the distribution licensee's report, the Commission determines captive status and levy of CSS and other charges, if any."
+     }
+    ],
+    "note": "Applies to group captive users other than cooperative societies, for periods up to 31-03-2026 under Rule 3 before the 2026 amendment."
+   },
+   {
+    "type": "bars",
+    "title": "Annexure II, Illustration 3: ratio achieved by each shareholder against the threshold",
+    "items": [
+     {
+      "label": "A",
+      "basis": [
+       "p30.26"
+      ],
+      "value": 3.0,
+      "tag": "illustration"
+     },
+     {
+      "label": "B",
+      "basis": [
+       "p30.26"
+      ],
+      "value": 3.0,
+      "tag": "illustration"
+     },
+     {
+      "label": "C",
+      "basis": [
+       "p30.26"
+      ],
+      "value": 2.0,
+      "tag": "illustration"
+     },
+     {
+      "label": "D",
+      "basis": [
+       "p30.26"
+      ],
+      "value": 1.92,
+      "tag": "illustration"
+     },
+     {
+      "label": "E",
+      "basis": [
+       "p30.26"
+      ],
+      "value": 1.67,
+      "tag": "illustration"
+     },
+     {
+      "label": "Unitary Qualifying Ratio",
+      "basis": [
+       "p12.15"
+      ],
+      "value": 1.96,
+      "tag": "threshold",
+      "context": true
+     },
+     {
+      "label": "Minimum with 10% variation",
+      "basis": [
+       "p13.1"
+      ],
+      "value": 1.76,
+      "tag": "threshold",
+      "context": true
+     }
+    ],
+    "unit": "% per 1% share",
+    "note": "Worked example from the draft, not actual data. D is within the 10% variation and qualifies; E is below the 1.76 minimum and does not."
+   },
+   {
+    "type": "timeline",
+    "title": "Dates behind the draft guidelines",
+    "items": [
+     {
+      "label": "Supreme Court judgment in Dakshin Gujarat",
+      "basis": [
+       "p3.3"
+      ],
+      "start": "2023-10-09"
+     },
+     {
+      "label": "KERC order on verification procedure (later quashed)",
+      "basis": [
+       "p3.10",
+       "p4.3"
+      ],
+      "start": "2025-03-28"
+     },
+     {
+      "label": "Electricity (Amendment) Rules 2026 take effect",
+      "basis": [
+       "p4.5"
+      ],
+      "start": "2026-03-13"
+     },
+     {
+      "label": "Last date of period covered by these guidelines",
+      "basis": [
+       "p4.6",
+       "p5.6"
+      ],
+      "start": "2026-03-31"
+     },
+     {
+      "label": "Amended proportionate consumption provisions take effect",
+      "basis": [
+       "p4.5"
+      ],
+      "start": "2026-04-01"
+     },
+     {
+      "label": "High Court judgment quashing the KERC order",
+      "basis": [
+       "p4.2",
+       "p4.3"
+      ],
+      "start": "2026-06-12"
+     }
+    ],
+    "note": "The date for comments is left blank in the draft."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "comments": {},
+  "source_url": "https://kerc.karnataka.gov.in/uploads/media_to_upload1796722203.pdf",
+  "related": [],
+  "reviewed_by": null,
+  "approved_at": null,
+  "draft": true,
+  "sample": false
+ },
+ {
   "id": "2efc99923a7df73c32615f5c201230f17974ef1a2b73ed1b3d20b1d917f5952e",
   "path": "/consultations/cerc/sharing-of-inter-state-transmission-charges-and-losses-fifth-amendment-regulations-2026-2efc99",
   "commission": "cerc",
