@@ -8258,6 +8258,51 @@
   "links": []
  },
  {
+  "id": "f60e54b9f0dec07a99074451e8553878f797fbbd2ec1e2b349e329090deeab1e",
+  "path": "/orders/uperc/2026/2246-of-2025-f60e54",
+  "commission": "uperc",
+  "doc_type": "order",
+  "title": "2246 of 2025 - Rosa Power Supply Company Limited - Seeking approval of MYT for the Control Period FY 2024-2...",
+  "case_number": "Petition No. 2246 of 2025",
+  "date": "2026-12-04",
+  "source_url": "https://www.uperc.org/App_File/Pt-no-2246of2025RPSCL-04-12-2026-PDF124202611803PM.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/f60e54b9f0dec07a.pdf",
+  "draft": true,
+  "topics": [
+   "generation-tariff"
+  ],
+  "significance": 1,
+  "parties": [
+   {
+    "name": "Rosa Power Supply Company Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "Uttar Pradesh Power Corporation Limited",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Procedural order in Rosa Power Supply Company Limited's petition for approval of Multi Year Tariff for the control period FY 2024-25 to FY 2028-29: the rescheduling of the public hearing that the Commission had fixed by its Admittance Order dated 16.11.2026.",
+  "outcome": "The Commission postponed the public hearing and rescheduled it to 16 December 2026 at 12:00 noon at its office in Lucknow. It directed the petitioner to republish a public notice of the hearing date in one English and one Hindi daily newspaper; all other directions in the Admittance Order remain unchanged.",
+  "impact": null,
+  "rating": null,
+  "figures": [],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Rosa Power Supply Company Limited petitioned UPERC under Regulation 14 of the UPERC (Terms and Conditions for Determination Generation Tariff) Regulations, 2024, read with Sections 61, 62 and 86 of the Electricity Act, 2003, for approval of its Multi Year Tariff for the control period FY 2024-25 to FY 2028-29. Uttar Pradesh Power Corporation Limited is the respondent. By an Admittance Order dated 16.11.2026 the Commission had fixed a public hearing in December 2026. This order, dated 04.12.2026, postpones that hearing and reschedules it to 16 December 2026 at 12:00 noon at the Commission's office in Lucknow. The order gives no reason for the postponement. Stakeholders who wish to participate may file written suggestions and objections in hard copy (one original and five copies) with the Secretary, UPERC, within five days prior to the hearing date, and also send them by email in PDF and Word/Excel format. Under Regulation 55 of the UPERC (Conduct of Business) Regulations, 2019, the petitioner must republish a public notice of the hearing date in one English and one Hindi daily newspaper and submit the original newspaper clippings. All other directions in the Admittance Order remain unchanged. The order does not decide the tariff.",
+  "headline": "UPERC moves public hearing on Rosa Power's multi-year tariff petition to 16 December 2026",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
   "id": "f4c3e104f3af5814b519df2fa5f826153a0b2edfabb03168a4dc8a5ec71231c3",
   "path": "/orders/cerc/2026/57-mp-2026-f4c3e1",
   "commission": "cerc",
