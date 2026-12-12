@@ -191,3 +191,51 @@ def test_tnerc_orders_and_drafts():
     assert drafts[0].extra["comment_deadline"] == "2026-11-16" and drafts[0].doc_date == "2026-06-03"
     assert drafts[0].title == "Draft TNERC(Recovery of Expenses and Charges by Licensees and System Operator) Regulations, 2026"
     assert drafts[-1].title.startswith("Draft Tamil Nadu Electricity Regulatory Commission State Load Dispatch")
+
+
+# --- the shared table reader and CSERC (pages saved Dec 2026) ------------------------------------------------
+import pytest
+
+TABLES = [  # file, commission, base, the first row as it appears on the page
+    ("derc_final.html", "derc", "https://www.derc.gov.in/x", ("2026-11-27", "Petition No. 31/2026")),
+    ("tgerc.html", "tgerc", "https://tgerc.telangana.gov.in/commissionorders2026.php", ("2026-11-18", "O. P. No. 16 of 2026")),
+    ("hperc.html", "hperc", "https://hperc.org/x", ("2026-12-04", "Petition No. 217/2026")),
+    ("mserc.html", "mserc", "https://mserc.gov.in/otherorders.html", ("2026-11-06", "Case No. 10 of 2026")),
+    ("wberc.html", "wberc", "https://www.wberc.gov.in/x", ("2026-12-08", "OA–552/25–26")),
+    ("wberc_t.html", "wberc", "https://www.wberc.gov.in/x", ("2026-12-08", "APR(R) – 54 /26 – 27")),
+    ("pserc26.html", "pserc", "https://pserc.punjab.gov.in/pages/Petitions2026.html", ("2026-04-22", "Review Petition No. 01 of 2026")),
+    ("jserc_o.html", "jserc", "https://jserc.org/commissionorders.aspx", ("2026-11-17", "Miscellaneous Petition No. 03 of 2026")),
+]
+
+
+@pytest.mark.parametrize("name,code,base,first", TABLES)
+def test_table_sites(name, code, base, first):
+    items = sites.parse_table(read(name), base, code)
+    assert len(items) >= 3 and all(i.commission == code and i.source_url.startswith("http") and i.source_url.endswith(".pdf")
+                                   for i in items)
+    assert (items[0].doc_date, items[0].case_number) == first
+    assert all(i.title and len(i.title) > 15 for i in items)
+
+
+def test_table_reader_never_takes_a_date_from_inside_a_sentence():
+    page = ('<table><tr><td>Petition No. 5/2026</td><td>Review of the order dated 07.04.2026 in Case 3</td>'
+            '<td><a href="/a.pdf">Download</a></td></tr></table>')
+    (item,) = sites.parse_table(page, "https://x.gov.in/", "derc")
+    assert item.doc_date is None and item.case_number == "Petition No. 5/2026"
+
+
+def test_cserc_uses_the_order_date_not_the_filing_date():
+    items = sites.parse_cserc(read("cserc.html"))
+    assert items and all(i.source_url.startswith("https://cserc.gov.in/upload/order/") for i in items)
+    assert all(i.case_number and i.case_number.startswith("Petition No.") for i in items)
+    first = items[0]
+    assert first.doc_date == "2026-03-25" and first.case_number == "Petition No. 01/2026"   # filed 02-01-2026
+
+
+def test_every_commission_is_accepted_by_the_inbox():
+    import jsonschema
+    from regstudio import config
+    schema = json.loads((Path(__file__).parents[1] / "schemas" / "inbox_metadata.schema.json").read_text())
+    assert set(schema["properties"]["commission"]["enum"]) == set(config.COMMISSIONS)
+    from regstudio.download import ADAPTERS
+    assert {a.split("-")[0] for a in ADAPTERS} <= set(config.COMMISSIONS)

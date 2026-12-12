@@ -31,6 +31,9 @@ ADAPTERS = {
     "kerc-drafts": sites.kerc_drafts,
     "tnerc": sites.tnerc,
     "tnerc-drafts": sites.tnerc_drafts,
+    "cserc": sites.cserc,
+    # plain order tables, one shared reader (sites.TABLE_SITES)
+    **{code: sites.table_site(code) for code in sites.TABLE_SITES},
 }
 
 

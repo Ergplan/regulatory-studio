@@ -416,3 +416,121 @@ def parse_tnerc_drafts(page: str, base: str = TNERC_DRAFTS_URL) -> list[Item]:
 
 def tnerc_drafts(client) -> list[Item]:
     return parse_tnerc_drafts(client.get(TNERC_DRAFTS_URL).decode("utf-8", "ignore"))
+
+
+# --- Commissions whose order list is a plain table: one row per order, with a date and a PDF link ----------
+# Listing pages, as found in December 2026 (the page fetched for each is in TABLE_SITES below).
+
+MDY = re.compile(r"([A-Za-z]{3,9})\.?\s+(\d{1,2}),\s*(\d{4})")      # 'December 8, 2026'
+CASE = re.compile(r"\b((?:Review\s+)?(?:Petition|Pt\.?|O\.?\s?P\.?|Case(?:\s*\([A-Z]\))?|Misc(?:ellaneous)?\.?\s+Petition|"
+                  r"I\.?A\.?|OA|APR\(R\)|Appeal)\s*(?:No\.?)?\s*[-–]?\s*\d+\s*(?:of|/|[-–])\s*\d{2,4}(?:\s*[-–]\s*\d{2})?)", re.I)
+
+
+def _date_any(s: str) -> str | None:
+    d = _any_date(s)
+    if d:
+        return d
+    m = MDY.search(s or "")
+    if m:
+        month = next((n for name, n in MONTHS.items() if name.startswith(m.group(1).lower()[:3])), None)
+        if month and 1 <= int(m.group(2)) <= 31:
+            return f"{int(m.group(3)):04d}-{month:02d}-{int(m.group(2)):02d}"
+    return None
+
+
+def _only_date(text: str) -> str | None:
+    """The date when a cell holds nothing but a date ('27/11/2026', 'Tuesday, December 8, 2026')."""
+    t = re.sub(r"^(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s*", "", text.strip(), flags=re.I)
+    t = re.sub(r"^(?:Dated?:?\s*|Order\s+dated\s*)", "", t, flags=re.I).strip(" .")
+    if not t or len(t) > 30:
+        return None
+    return _date_any(t)
+
+
+def parse_table(page: str, base: str, commission: str, min_year: int = 2000) -> list[Item]:
+    """A row with a PDF link and a cell that is just a date is an order. The title is the longest cell; the case
+    number is the first 'Petition No. 31/2026', 'O.P. No. 16 of 2026', 'Case No. 10 of 2026'... in the row.
+    A row whose date is only inside a sentence ('order dated 07.04.2026') is left undated, never guessed."""
+    items, seen = [], set()
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", page, re.S | re.I):
+        link = re.search(r'href="([^"#]+\.pdf)"', row, re.I)
+        if not link:
+            continue
+        cells = [_text(c) for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row, re.S | re.I)]
+        anchor_texts = [_text(a) for a in re.findall(r"<a[^>]*>(.*?)</a>", row, re.S | re.I)]
+        dates = [d for d in (_only_date(c) for c in cells + anchor_texts) if d]
+        date = dates[0] if dates else None
+        if date and int(date[:4]) < min_year:
+            date = None
+        texts = [c for c in cells if c and not _only_date(c) and not re.fullmatch(r"[\d.\s]+|View|Download.*|\(\d+ ?KB\)", c, re.I)]
+        title = max(texts, key=len) if texts else ""
+        case = CASE.search(" ".join(cells))
+        bare = next((c for c in cells if re.fullmatch(r"\d{1,4}\s*/\s*\d{4}", c)), None)
+        url = urllib.parse.urljoin(base, htmllib.unescape(link.group(1)).replace(" ", "%20"))
+        if url in seen or not title:
+            continue
+        seen.add(url)
+        items.append(Item(commission, title[:400], url, date,
+                          case.group(1).strip() if case else (f"Petition No. {bare}" if bare else None)))
+    return items
+
+
+# commission: (listing pages, min date column year). Each page is listed on its own; drafts are not here.
+TABLE_SITES = {
+    "derc": ["https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/final-order",
+             "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/interim-order",
+             "https://www.derc.gov.in/commissions-proceedings-orders/general-order"],
+    "tgerc": ["https://tgerc.telangana.gov.in/commissionorders{year}.php"],
+    "hperc": ["https://hperc.org/current-year-daily/"],
+    "mserc": ["https://mserc.gov.in/otherorders.html", "https://mserc.gov.in/tarifforders.html"],
+    "wberc": ["https://www.wberc.gov.in/other-order", "https://www.wberc.gov.in/tariff-related-order"],
+    "pserc": ["https://pserc.punjab.gov.in/pages/Petitions{year}.html"],
+    "jserc": ["https://jserc.org/commissionorders.aspx"],
+}
+
+
+def table_site(code: str):
+    def adapter(client) -> list[Item]:
+        import datetime as dt
+        out, errors = [], []
+        for url in TABLE_SITES[code]:
+            for u in ([url.format(year=dt.date.today().year), url.format(year=dt.date.today().year - 1)]
+                      if "{year}" in url else [url]):
+                try:
+                    out += parse_table(client.get(u).decode("utf-8", "replace"), u, code)
+                except Exception as e:      # last year's page may not exist yet in January, and so on
+                    errors.append(f"{u}: {e}")
+                if "{year}" in url and out:
+                    break
+        if not out and errors:
+            raise RuntimeError("; ".join(errors))
+        return out
+    adapter.__name__ = code
+    return adapter
+
+
+# --- CSERC: each petition row carries its filing date; the order date sits beside the order link ---------------
+CSERC_URL = "https://cserc.gov.in/Welcome/show_order_passed_in_petition_new"
+
+
+def parse_cserc(page: str, base: str = CSERC_URL) -> list[Item]:
+    """Each petition block has div.petition-number, div.party-name, td.subject-column and then its order links
+    (a.order-link with div.order-date). The petition number and filing date are not the order's date."""
+    page = re.sub(r"<script.*?</script>|<style.*?</style>", "", page, flags=re.S | re.I)
+    items = []
+    blocks = re.split(r'(?=<div class="petition-number")', page)[1:]
+    for block in blocks:
+        number = _text((re.search(r'class="petition-number"[^>]*>(.*?)</div>', block, re.S) or [None, ""])[1])
+        party = _text((re.search(r'class="party-name"[^>]*>(.*?)</div>', block, re.S) or [None, ""])[1])
+        subject = re.search(r'<td class="subject-column"[^>]*>(.*?)</td>', block, re.S | re.I)
+        subject = re.sub(r"\s*Read More\s*$", "", _text(subject.group(1))) if subject else ""
+        title = f"{party}: {subject}" if party and subject else (subject or party)
+        for href, when in re.findall(r'href="([^"]+\.pdf)"[^>]*class="order-link".*?class="order-date"[^>]*>(.*?)</div>',
+                                     block, re.S | re.I):
+            items.append(Item("cserc", title[:400], urllib.parse.urljoin(base, href), _date(_text(when)),
+                              f"Petition No. {number}" if number else None))
+    return items
+
+
+def cserc(client) -> list[Item]:
+    return parse_cserc(client.get(CSERC_URL).decode("utf-8", "replace"))

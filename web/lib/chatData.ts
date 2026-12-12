@@ -17,7 +17,7 @@ export const CHAT = {
     { chip: "Is this legal advice?", keys: ["legal advice", "advice", "rely", "liable", "awaiting", "review", "reviewed", "pending"],
       a: "No. Summaries are for information; read the original order before acting. Items marked \"awaiting legal review\" were prepared with AI and not yet checked by the legal team. For advice on your own case, ask for a project review." },
     { chip: "Which commissions do you cover?", keys: ["commission", "cover", "state", "aptel", "cerc", "which", "gerc", "uperc", "rerc", "tnerc", "merc", "kerc"],
-      a: "CERC and APTEL, and state commissions including Gujarat, Rajasthan, Uttar Pradesh, Tamil Nadu, Karnataka and Maharashtra. Coverage depends on what each commission posts; the Archive page shows what was published week by week." },
+      a: "CERC, APTEL and the state and joint electricity regulatory commissions across India. Orders are read from each commission's website as they are posted; a few commissions whose sites cannot be read automatically yet are marked 'coming soon'. The Archive page shows what was published week by week." },
     { chip: "Can you review my project?", keys: ["my project", "my plant", "review my", "applies to me", "captive", "open access", "consult", "help us", "assess"],
       a: "Yes. A plant or project impact review tells you whether a regulatory change applies to you, which assumptions to check, what data is needed and which options to evaluate. Use \"Discuss my project\" at the top of the page, or leave your details here." },
     { chip: "What does it cost?", keys: ["cost", "price", "fee", "charge", "pricing", "subscription", "pay"],
