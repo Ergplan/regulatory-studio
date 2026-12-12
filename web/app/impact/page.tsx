@@ -34,7 +34,8 @@ export default function ImpactMap() {
       <p className="muted small">Pick a group to see only what affects it. Counts are documents, by direction.</p>
     </section>
     <div className="cover">
-      <Stage items={codes.map((code) => { const s = states.find((x) => x.code === code);
+      <Stage featured={["cerc", "aptel", ...[...states].sort((a, b) => b.n - a.n).map((s) => s.code)]}
+        items={codes.map((code) => { const s = states.find((x) => x.code === code);
         return { code, href: s ? `#c-${code}` : `/commissions/${code}`, idle: !s, note: s ? `${s.n} assessed` : "not assessed" }; })} />
       <div className="flow">
         <section className="cover-hero short">

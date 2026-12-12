@@ -72,14 +72,43 @@ export const LAUNCHED = Boolean(process.env.NEXT_PUBLIC_SITE_URL);
 const PUBLIC_HOST = "rgstudio.joulewise.tech";
 const VERCEL_HOST = process.env.VERCEL_ENV === "production" ? PUBLIC_HOST : process.env.VERCEL_URL;
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? (VERCEL_HOST ? `https://${VERCEL_HOST}` : "http://localhost:3000")).replace(/\/$/, "");
-// Coverage shown before the first publish; the published site.json replaces it.
-const DEFAULT_COMMISSIONS: Record<string, string> = {
-  cerc: "Central Electricity Regulatory Commission", aptel: "Appellate Tribunal for Electricity",
-  uperc: "Uttar Pradesh Electricity Regulatory Commission", merc: "Maharashtra Electricity Regulatory Commission",
-  gerc: "Gujarat Electricity Regulatory Commission", kerc: "Karnataka Electricity Regulatory Commission",
-  rerc: "Rajasthan Electricity Regulatory Commission", tnerc: "Tamil Nadu Electricity Regulatory Commission",
+// Every electricity regulatory commission in India (the same list as pipeline config.COMMISSIONS). The published
+// site.json can add to it; a commission with nothing published yet shows as "coming soon".
+const ALL_COMMISSIONS: Record<string, string> = {
+  cerc: "Central Electricity Regulatory Commission",
+  aptel: "Appellate Tribunal for Electricity",
+  aperc: "Andhra Pradesh Electricity Regulatory Commission",
+  apserc: "Arunachal Pradesh State Electricity Regulatory Commission",
+  aerc: "Assam Electricity Regulatory Commission",
+  berc: "Bihar Electricity Regulatory Commission",
+  cserc: "Chhattisgarh State Electricity Regulatory Commission",
+  derc: "Delhi Electricity Regulatory Commission",
+  jercuts: "Joint Electricity Regulatory Commission for the State of Goa and Union Territories",
+  gerc: "Gujarat Electricity Regulatory Commission",
+  herc: "Haryana Electricity Regulatory Commission",
+  hperc: "Himachal Pradesh Electricity Regulatory Commission",
+  jkerc: "Joint Electricity Regulatory Commission for the Union Territories of Jammu & Kashmir and Ladakh",
+  jserc: "Jharkhand State Electricity Regulatory Commission",
+  kerc: "Karnataka Electricity Regulatory Commission",
+  kserc: "Kerala State Electricity Regulatory Commission",
+  mperc: "Madhya Pradesh Electricity Regulatory Commission",
+  merc: "Maharashtra Electricity Regulatory Commission",
+  jercmm: "Joint Electricity Regulatory Commission for Manipur and Mizoram",
+  mserc: "Meghalaya State Electricity Regulatory Commission",
+  nerc: "Nagaland Electricity Regulatory Commission",
+  oerc: "Odisha Electricity Regulatory Commission",
+  pserc: "Punjab State Electricity Regulatory Commission",
+  rerc: "Rajasthan Electricity Regulatory Commission",
+  sserc: "Sikkim State Electricity Regulatory Commission",
+  tnerc: "Tamil Nadu Electricity Regulatory Commission",
+  tgerc: "Telangana Electricity Regulatory Commission",
+  terc: "Tripura Electricity Regulatory Commission",
+  uperc: "Uttar Pradesh Electricity Regulatory Commission",
+  uerc: "Uttarakhand Electricity Regulatory Commission",
+  wberc: "West Bengal Electricity Regulatory Commission",
 };
-export const site = load<Site>("site.json", { generated_at: "", commissions: DEFAULT_COMMISSIONS, topics: {}, link_types: {}, contains_sample_data: false });
+const loadedSite = load<Site>("site.json", { generated_at: "", commissions: ALL_COMMISSIONS, topics: {}, link_types: {}, contains_sample_data: false });
+export const site: Site = { ...loadedSite, commissions: { ...ALL_COMMISSIONS, ...loadedSite.commissions } };
 export const orders = load<Order[]>("orders.json", []).sort((a, b) => (b.date ?? "").localeCompare(a.date ?? ""));
 export const regulations = load<Regulation[]>("regulations.json", []);
 export const clauses = load<Clause[]>("clauses.json", []);

@@ -37,8 +37,11 @@ function blocksFor(code: string): { blocks: Block[]; all: Block[]; total: number
 
 export default function Home() {
   const codes = Object.keys(GEO).filter((k) => site.commissions[k]);
-  const chapters = codes.map((code) => ({ code, ...blocksFor(code) }));
+  // national bodies first, then the state commissions with the most published, then the rest in alphabetical order of state
+  const chapters = codes.map((code) => ({ code, ...blocksFor(code) })).sort((a, b) =>
+    Number(!!GEO[b.code].national) - Number(!!GEO[a.code].national) || b.total - a.total || GEO[a.code].place.localeCompare(GEO[b.code].place));
   const live = chapters.filter((c) => c.blocks.length);
+  const featured = ["cerc", "aptel", ...live.filter((c) => !GEO[c.code].national).map((c) => c.code)];
   // the newest items across all commissions, not only those shown in each commission's section
   const updates = chapters.flatMap((c) => c.all.map((b) => ({ ...b, code: c.code }))).filter((b) => b.date)
     .sort((a, b) => b.date.localeCompare(a.date)).slice(0, 8);
@@ -56,7 +59,7 @@ export default function Home() {
       </div>
     </section>
     <div className="cover">
-      <Stage items={chapters.map((c) => ({ code: c.code, href: c.blocks.length ? `#c-${c.code}` : `/commissions/${c.code}`, idle: !c.blocks.length,
+      <Stage featured={featured} items={chapters.map((c) => ({ code: c.code, href: c.blocks.length ? `#c-${c.code}` : `/commissions/${c.code}`, idle: !c.blocks.length,
         note: c.blocks.length ? [c.drafts ? `${c.drafts} draft${c.drafts === 1 ? "" : "s"}` : "", c.orders ? `${c.orders} order${c.orders === 1 ? "" : "s"}` : ""].filter(Boolean).join(" · ") : "coming soon" }))} />
 
       <div className="flow">
@@ -89,6 +92,16 @@ export default function Home() {
             {c.blocks.map((b) => <AnalysisBlock key={b.id} {...b} />)}
             {c.total > c.blocks.length && <p className="more rise"><Link href={`/commissions/${c.code}`}>All {c.total} items from {c.code.toUpperCase()} →</Link></p>}
           </section>))}
+
+        <section className="glass rise all-comm" id="commissions">
+          <h2 className="label">All commissions</h2>
+          <p className="muted small">Every electricity regulatory commission in India. Orders are read from each commission&rsquo;s website
+            as they are posted; those marked &ldquo;coming soon&rdquo; are being connected.</p>
+          <ul className="comm-list">{[...chapters].sort((a, b) => Number(!!GEO[b.code].national) - Number(!!GEO[a.code].national)
+            || GEO[a.code].place.localeCompare(GEO[b.code].place)).map((c) => (
+            <li key={c.code}><Link href={`/commissions/${c.code}`}><b>{c.code.toUpperCase()}</b><span>{GEO[c.code].place}</span>
+              <em className={c.total ? "" : "idle"}>{c.total ? `${c.total} item${c.total === 1 ? "" : "s"}` : "coming soon"}</em></Link></li>))}</ul>
+        </section>
 
         <section className="rise across">
           <h2 className="label">Across the commissions</h2>
