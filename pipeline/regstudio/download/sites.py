@@ -565,8 +565,9 @@ def oerc(client) -> list[Item]:
     page = client.get(OERC_URL).decode("utf-8", "replace")
     form = dict(re.findall(r'name="(__[A-Z]+)"[^>]*value="([^"]*)"', page))
     today = dt.date.today()
-    form.update({"ctl00$main_content$txt_FROM_DT": (today - dt.timedelta(days=120)).strftime("%m/%d/%Y"),
-                 "ctl00$main_content$txt_TO_DT": today.strftime("%m/%d/%Y"), "ctl00$main_content$BtnSubmit": "Submit"})
+    # the boxes say mm/dd/yyyy but the site reads dd/mm/yyyy (checked Dec 2026: 08/14/2026 returns nothing)
+    form.update({"ctl00$main_content$txt_FROM_DT": (today - dt.timedelta(days=120)).strftime("%d/%m/%Y"),
+                 "ctl00$main_content$txt_TO_DT": today.strftime("%d/%m/%Y"), "ctl00$main_content$BtnSubmit": "Submit"})
     return parse_oerc(client.post(OERC_URL, form).decode("utf-8", "replace"))
 
 
