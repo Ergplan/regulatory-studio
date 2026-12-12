@@ -32,6 +32,9 @@ ADAPTERS = {
     "tnerc": sites.tnerc,
     "tnerc-drafts": sites.tnerc_drafts,
     "cserc": sites.cserc,
+    "oerc": sites.oerc,
+    "aperc": sites.aperc,
+    "kserc": sites.kserc,
     # plain order tables, one shared reader (sites.TABLE_SITES)
     **{code: sites.table_site(code) for code in sites.TABLE_SITES},
 }
@@ -39,8 +42,8 @@ ADAPTERS = {
 
 def _recent(item, since: str) -> bool:
     """Orders by their date; a draft also counts while its comment deadline or hearing is ahead."""
-    dates = [item.doc_date] + ([item.extra.get("comment_deadline"), item.extra.get("hearing_date")]
-                               if item.doc_type == "draft" else [])
+    dates = [item.doc_date, item.extra.get("_published")] + ([item.extra.get("comment_deadline"), item.extra.get("hearing_date")]
+                                                            if item.doc_type == "draft" else [])
     return any(d and d >= since for d in dates)
 
 
@@ -59,8 +62,9 @@ def run(commissions: list[str] | None = None, since: dt.date | None = None, limi
             report[name] = out
             continue
         out["on_page"] = len(everything)
-        dated = [i.doc_date or i.extra.get("comment_deadline") or i.extra.get("hearing_date")
-                 for i in everything if i.doc_date or i.extra.get("comment_deadline") or i.extra.get("hearing_date")]
+        when = lambda i: (i.doc_date or i.extra.get("_published") or i.extra.get("comment_deadline")  # noqa: E731
+                          or i.extra.get("hearing_date"))
+        dated = [when(i) for i in everything if when(i)]
         out["newest"] = max(dated) if dated else None
         if not everything:
             out["warnings"].append("no orders recognised on the listing page; the site layout may have changed")

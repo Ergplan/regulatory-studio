@@ -266,11 +266,12 @@ def _any_date(s: str) -> str | None:
     d = _date(s)
     if d:
         return d
-    m = re.search(r"(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]{3,9})\.?,?\s+(\d{4})", s or "")
+    m = re.search(r"(\d{1,2})(?:st|nd|rd|th)?[\s-]+([A-Za-z]{3,9})\.?,?[\s-]+(\d{4}|\d{2}\b)", s or "")
     if m:
         month = next((n for name, n in MONTHS.items() if name.startswith(m.group(2).lower()[:3])), None)
+        year = int(m.group(3)) + (2000 if len(m.group(3)) == 2 else 0)
         if month:
-            return f"{int(m.group(3)):04d}-{month:02d}-{int(m.group(1)):02d}"
+            return f"{year:04d}-{month:02d}-{int(m.group(1)):02d}"
     return None
 
 
@@ -452,6 +453,7 @@ def parse_table(page: str, base: str, commission: str, min_year: int = 2000) -> 
     number is the first 'Petition No. 31/2026', 'O.P. No. 16 of 2026', 'Case No. 10 of 2026'... in the row.
     A row whose date is only inside a sentence ('order dated 07.04.2026') is left undated, never guessed."""
     items, seen = [], set()
+    page = re.sub(r"<!--.*?-->", "", page, flags=re.S)
     for row in re.findall(r"<tr[^>]*>(.*?)</tr>", page, re.S | re.I):
         link = re.search(r'href="([^"#]+\.pdf)"', row, re.I)
         if not link:
@@ -465,13 +467,14 @@ def parse_table(page: str, base: str, commission: str, min_year: int = 2000) -> 
         texts = [c for c in cells if c and not _only_date(c) and not re.fullmatch(r"[\d.\s]+|View|Download.*|\(\d+ ?KB\)", c, re.I)]
         title = max(texts, key=len) if texts else ""
         case = CASE.search(" ".join(cells))
-        bare = next((c for c in cells if re.fullmatch(r"\d{1,4}\s*/\s*\d{4}", c)), None)
+        bare = next((c for c in cells if re.fullmatch(r"(?:[A-Z]{1,4}\s*)?\d{1,4}\s*/\s*\d{4}", c)), None)   # '217/2026', 'SMP 20/2026' 
         url = urllib.parse.urljoin(base, htmllib.unescape(link.group(1)).replace(" ", "%20"))
         if url in seen or not title:
             continue
         seen.add(url)
         items.append(Item(commission, title[:400], url, date,
-                          case.group(1).strip() if case else (f"Petition No. {bare}" if bare else None)))
+                          (bare if bare[0].isalpha() else f"Petition No. {bare}") if bare
+                          else (case.group(1).strip() if case else None)))
     return items
 
 
@@ -486,6 +489,7 @@ TABLE_SITES = {
     "wberc": ["https://www.wberc.gov.in/other-order", "https://www.wberc.gov.in/tariff-related-order"],
     "pserc": ["https://pserc.punjab.gov.in/pages/Petitions{year}.html"],
     "jserc": ["https://jserc.org/commissionorders.aspx"],
+    "mperc": ["https://mperc.in/petition?status=Disposed"],        # disposed petitions, with the final order
 }
 
 
@@ -534,3 +538,86 @@ def parse_cserc(page: str, base: str = CSERC_URL) -> list[Item]:
 
 def cserc(client) -> list[Item]:
     return parse_cserc(client.get(CSERC_URL).decode("utf-8", "replace"))
+
+
+# --- OERC: the list of final orders appears only after the date-range form is submitted (ASP.NET postback) -------
+OERC_URL = "https://www.orierc.org/Final_Cases.aspx"
+
+
+def parse_oerc(page: str, base: str = OERC_URL) -> list[Item]:
+    """Rows: serial, case number (no/year), date of final order ('04-Aug-26'), proceedings, order link. Links are
+    unquoted and use backslashes (href=http://www.orierc.org/ORDERS\\2024\\C-09-2024.PDF)."""
+    items = []
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", page, re.S | re.I):
+        link = re.search(r"""href=["']?([^"'\s>]+\.pdf)""", row, re.I)
+        cells = [_text(c) for c in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S | re.I)]
+        case = next((c for c in cells if re.fullmatch(r"\d{1,4}/\d{4}", c)), None)
+        if not link or not case:
+            continue
+        date = next((d for d in (_only_date(c) for c in cells) if d), None)
+        url = urllib.parse.urljoin(base, link.group(1).replace("\\", "/")).replace("http://", "https://", 1)
+        items.append(Item("oerc", f"OERC order in Case No. {case}", url, date, f"Case No. {case}"))
+    return items
+
+
+def oerc(client) -> list[Item]:
+    import datetime as dt
+    page = client.get(OERC_URL).decode("utf-8", "replace")
+    form = dict(re.findall(r'name="(__[A-Z]+)"[^>]*value="([^"]*)"', page))
+    today = dt.date.today()
+    form.update({"ctl00$main_content$txt_FROM_DT": (today - dt.timedelta(days=120)).strftime("%m/%d/%Y"),
+                 "ctl00$main_content$txt_TO_DT": today.strftime("%m/%d/%Y"), "ctl00$main_content$BtnSubmit": "Submit"})
+    return parse_oerc(client.post(OERC_URL, form).decode("utf-8", "replace"))
+
+
+# --- APERC: the site is a script app over a JSON feed (api/documents); Commission orders and tariff orders -------
+APERC_API = "https://aperc.gov.in/api/documents"
+APERC_SECTIONS = {"68": "order", "75": "order"}      # Orders > Commission Orders; Tariff Orders > Current year
+
+
+def parse_aperc(raw: str) -> list[Item]:
+    """The order date is od_date when the commission filled it in; otherwise it is left empty (the publishing date
+    only decides whether the order is new, in extra['_published'], which is not written to the inbox)."""
+    items = []
+    for d in json.loads(raw).get("data", []):
+        files = [f for f in d.get("files") or [] if (f.get("file_name") or "").lower().endswith(".pdf")]
+        if not files:
+            continue
+        title = WS.sub(" ", d.get("title") or "").strip()
+        case = CASE.search(title)
+        url = files[0].get("external_url") or f"https://aperc.gov.in/upload/{files[0]['file_name']}"
+        it = Item("aperc", title[:400], url, d.get("od_date") or None, case.group(1) if case else None,
+                  key=f"aperc:{d['id']}")
+        it.extra["_published"] = d.get("published_date")
+        items.append(it)
+    return items
+
+
+def aperc(client) -> list[Item]:
+    out = []
+    for sub in APERC_SECTIONS:
+        out += parse_aperc(client.get(f"{APERC_API}?submenu_id={sub}&page=1").decode("utf-8", "replace"))
+    return out
+
+
+# --- KSERC: erckerala.org is a script app; its orders come from the feed it calls itself (dev.erckerala.org/api) --
+KSERC_API = "https://dev.erckerala.org/api/orders"
+
+
+def parse_kserc(raw: str) -> list[Item]:
+    items = []
+    data = json.loads(raw)
+    for d in data.get("data", []) if isinstance(data, dict) else data:
+        url = d.get("file") or ""
+        if not url.lower().endswith(".pdf"):
+            continue
+        title = WS.sub(" ", d.get("order") or "").strip()
+        number = (d.get("order_no") or "").strip()
+        items.append(Item("kserc", title[:400] or f"KSERC order {number}", url, _date(d.get("order_date") or ""),
+                          f"OP No. {number}" if re.fullmatch(r"\d{1,4}/\d{4}", number) else (number or None),
+                          key=f"kserc:{d.get('id')}"))
+    return items
+
+
+def kserc(client) -> list[Item]:
+    return parse_kserc(client.get(KSERC_API).decode("utf-8", "replace"))

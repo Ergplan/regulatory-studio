@@ -239,3 +239,36 @@ def test_every_commission_is_accepted_by_the_inbox():
     assert set(schema["properties"]["commission"]["enum"]) == set(config.COMMISSIONS)
     from regstudio.download import ADAPTERS
     assert {a.split("-")[0] for a in ADAPTERS} <= set(config.COMMISSIONS)
+
+
+def test_mperc_takes_the_petition_number_and_final_order_date():
+    items = sites.parse_table(read("mperc.html"), "https://mperc.in/petition?status=Disposed", "mperc")
+    assert [i.case_number for i in items] == ["SMP 20/2026", "Petition No. 1/2026", "Petition No. 2/2026"]
+    assert all(i.doc_date for i in items) and items[1].doc_date == "2026-06-03"
+    assert all("petition_order_document" in i.source_url for i in items)
+
+
+def test_oerc_reads_unquoted_backslash_links_and_two_digit_years():
+    items = sites.parse_oerc(read("oerc.html"))
+    assert items and all(i.source_url.startswith("https://www.orierc.org/ORDERS/") and "\\" not in i.source_url for i in items)
+    assert items[0].case_number == "Case No. 09/2024" and items[0].doc_date == "2026-08-04"
+
+
+def test_aperc_keeps_order_date_empty_when_the_feed_has_none():
+    items = sites.parse_aperc(read("aperc.json"))
+    assert items and all(i.source_url.startswith("https://aperc.gov.in/upload/") or i.source_url.startswith("http") for i in items)
+    assert any(i.doc_date is None and i.extra["_published"] for i in items)    # never filled from the publishing date
+
+
+def test_aperc_listing_date_is_not_written_to_the_inbox(env):
+    from regstudio import config
+    it = sites.parse_aperc(read("aperc.json"))[0]
+    path, _ = write_item(it, b"%PDF-1.4 test")
+    meta = json.loads(next(config.INBOX.rglob("*.json")).read_text())
+    assert "_published" not in meta
+
+
+def test_kserc_feed():
+    items = sites.parse_kserc(read("kserc.json"))
+    assert items and all(i.doc_date and i.source_url.endswith(".pdf") for i in items)
+    assert items[0].doc_date == "2026-12-04" and items[0].case_number == "OP No. 27/2024"

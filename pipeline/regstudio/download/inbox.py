@@ -62,6 +62,6 @@ def write_item(item: Item, data: bytes) -> tuple[str, str]:
         meta["doc_date"] = item.doc_date
     if item.case_number:
         meta["case_number"] = item.case_number
-    meta.update({k: v for k, v in item.extra.items() if v})
+    meta.update({k: v for k, v in item.extra.items() if v and not k.startswith("_")})   # "_..." are for listing only
     pdf.with_suffix(".json").write_text(json.dumps(meta, indent=2, ensure_ascii=False))
     return str(pdf), sha
