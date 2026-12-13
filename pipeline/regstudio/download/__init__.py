@@ -13,6 +13,7 @@ data/store/download_seen.json records what has been downloaded.
 from __future__ import annotations
 
 import datetime as dt
+import json
 
 from . import sites
 from .http import Client
@@ -35,9 +36,28 @@ ADAPTERS = {
     "oerc": sites.oerc,
     "aperc": sites.aperc,
     "kserc": sites.kserc,
+    "uerc": sites.uerc,
     # plain order tables, one shared reader (sites.TABLE_SITES)
     **{code: sites.table_site(code) for code in sites.TABLE_SITES},
+    # lists without dates: watched for new entries (UNDATED)
+    **{code: sites.undated_site(code) for code in sites.UNDATED_SITES},
 }
+UNDATED = set(sites.UNDATED_SITES)
+
+
+class Baseline:
+    """For commissions whose lists carry no dates: what was already listed when the system started watching them."""
+    def __init__(self):
+        from .. import config
+        self.path = config.STORE / "listing_baseline.json"
+        try:
+            self.data = json.loads(self.path.read_text())
+        except (OSError, ValueError):
+            self.data = {}
+
+    def save(self):
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        self.path.write_text(json.dumps(self.data, indent=1, sort_keys=True))
 
 
 def _recent(item, since: str) -> bool:
@@ -50,7 +70,7 @@ def _recent(item, since: str) -> bool:
 def run(commissions: list[str] | None = None, since: dt.date | None = None, limit: int | None = None,
         dry_run: bool = False, match: str | None = None) -> dict:
     since = since or (dt.date.today() - dt.timedelta(days=14))
-    client, seen = Client(), Seen()
+    client, seen, baseline = Client(), Seen(), Baseline()
     report: dict = {}
     for name in commissions or list(ADAPTERS):
         out = {"on_page": 0, "newest": None, "listed": 0, "new": 0, "downloaded": 0,
@@ -70,8 +90,22 @@ def run(commissions: list[str] | None = None, since: dt.date | None = None, limi
             out["warnings"].append("no orders recognised on the listing page; the site layout may have changed")
         elif len(dated) < len(everything) and not name.endswith("-drafts"):  # old drafts often carry no dates
             out["warnings"].append(f"{len(everything) - len(dated)} listed orders have no date and were left out")
-        items = [i for i in everything if _recent(i, since.isoformat())
-                 and (not match or match.lower() in i.title.lower())]
+        if name in UNDATED:
+            out["warnings"] = []           # undated by design; new entries are found by comparing with the baseline
+            known = baseline.data.get(name)
+            if known is None:              # first look: everything listed now counts as already published
+                if not dry_run:
+                    baseline.data[name] = sorted(i.key for i in everything)
+                out["warnings"].append(f"first look: {len(everything)} listed orders recorded; orders added from now on "
+                                       "will be fetched (their lists carry no dates)")
+                items = []
+            else:
+                items = [i for i in everything if i.key not in known and (not match or match.lower() in i.title.lower())]
+                if not dry_run:
+                    baseline.data[name] = sorted(set(known) | {i.key for i in everything})
+        else:
+            items = [i for i in everything if _recent(i, since.isoformat())
+                     and (not match or match.lower() in i.title.lower())]
         out["listed"] = len(items)
         fresh = [i for i in items if not seen.has(i.key)]
         out["new"] = len(fresh)
@@ -90,6 +124,8 @@ def run(commissions: list[str] | None = None, since: dt.date | None = None, limi
                 out["errors"].append(f"{item.case_number or item.title[:40]}: {e}")
         seen.save()
         report[name] = out
+    if not dry_run:
+        baseline.save()
     return report
 
 

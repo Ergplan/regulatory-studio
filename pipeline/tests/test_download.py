@@ -272,3 +272,45 @@ def test_kserc_feed():
     items = sites.parse_kserc(read("kserc.json"))
     assert items and all(i.doc_date and i.source_url.endswith(".pdf") for i in items)
     assert items[0].doc_date == "2026-12-04" and items[0].case_number == "OP No. 27/2024"
+
+
+def test_undated_lists_are_watched_from_the_first_look(env, monkeypatch):
+    """TERC, NERC and the JERCs list orders without dates: the first run records what is there and fetches nothing;
+    a later run fetches only what was added, with no date filled in."""
+    from regstudio import download
+    page = ['<a href="/a.pdf">Final Order No. 20 of 2026 (TSECL vrs. Sai)</a><a href="/d.pdf">Daily Order No. 8 of 2026</a>']
+    monkeypatch.setattr(download.sites, "UNDATED_SITES", {"terc": ["https://terc.example/"]})
+    monkeypatch.setitem(download.ADAPTERS, "terc", download.sites.undated_site("terc"))
+    monkeypatch.setattr(download, "UNDATED", {"terc"})
+
+    fetched = []
+
+    class FakeClient:
+        def get(self, url):
+            if url.endswith(".pdf"):
+                fetched.append(url)
+                return b"%PDF-1.4 x"
+            return page[0].encode()
+    monkeypatch.setattr(download, "Client", FakeClient)
+    first = download.run(["terc"])["terc"]
+    assert first["on_page"] == 1 and first["new"] == 0 and fetched == []          # daily orders are not orders
+    assert "first look" in first["warnings"][0]
+    page[0] += '<a href="/b.pdf">Final Order No. 21 of 2026 (Sai vrs. TSECL)</a>'
+    second = download.run(["terc"])["terc"]
+    assert second["downloaded"] == 1 and fetched == ["https://terc.example/b.pdf"]
+    assert download.run(["terc"])["terc"]["new"] == 0
+
+
+def test_uerc_order_headings():
+    items = sites.parse_uerc(read("uerc.html"))
+    assert len(items) == 3 and [i.doc_date for i in items][:2] == ["2026-12-08", "2026-12-07"]
+    assert items[0].title.startswith("Uttarakhand Power Corporation Ltd.: Filing of Review Petition")
+    assert all(i.source_url.startswith("https://cdnbbsr.s3waas.gov.in/") for i in items)
+
+
+def test_order_links_skip_daily_orders_and_notices():
+    items = sites.parse_links(read("terc.html"), "https://terc.tripura.gov.in/", "terc")
+    titles = [i.title for i in items]
+    assert any(t.startswith("Final Order No. 21 of 2026") for t in titles)
+    assert not any("Daily Order" in t or "Advertisement" in t for t in titles)
+    assert all(i.doc_date is None for i in items)          # these lists carry no dates; none is guessed

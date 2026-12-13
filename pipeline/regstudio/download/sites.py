@@ -622,3 +622,83 @@ def parse_kserc(raw: str) -> list[Item]:
 
 def kserc(client) -> list[Item]:
     return parse_kserc(client.get(KSERC_API).decode("utf-8", "replace"))
+
+
+# --- Commissions whose order lists carry no dates (TERC, NERC, both JERCs) -------------------------------------
+# These are "watched": the first run records what is already listed and fetches nothing; later runs fetch only orders
+# that appear after that, with no order date (never guessed). See download.run (UNDATED).
+
+def parse_links(page: str, base: str, commission: str, keep: str = r"\border\b", drop: str = r"\bdaily order\b") -> list[Item]:
+    """Every PDF link whose text names an order ('Final Order No. 21 of 2026 (...)', 'Tariff Order for FY 2026-27')."""
+    page = re.sub(r"<script.*?</script>|<style.*?</style>|<!--.*?-->", "", page, flags=re.S | re.I)
+    items, seen = [], set()
+    for href, inner in re.findall(r'<a[^>]+href="([^"]+\.pdf)"[^>]*>(.*?)</a>', page, re.S | re.I):
+        title = _text(inner)
+        if not re.search(keep, title, re.I) or re.search(drop, title, re.I) or len(title) < 8:
+            continue
+        url = urllib.parse.urljoin(base, htmllib.unescape(href).replace(" ", "%20"))
+        if url in seen:
+            continue
+        seen.add(url)
+        case = CASE.search(title) or re.search(r"(?:Final\s+)?Order\s+No\.?\s*\d+\s+of\s+\d{4}", title, re.I)
+        items.append(Item(commission, title[:400], url, _only_date(title), case.group(0).strip() if case else None))
+    return items
+
+
+UNDATED_SITES = {   # commission: listing pages; ("table", url) uses the table reader, otherwise order links
+    "terc": ["https://terc.tripura.gov.in/"],
+    "nerc": ["http://www.nerc.org.in/tariff-order/retail-tariff.html", "http://www.nerc.org.in/tariff-order/generation-tariff.html",
+             "http://www.nerc.org.in/tariff-order/true-ups.html"],          # the site does not answer on https
+    "jercuts": [("table", "https://jercuts.gov.in/interim-order/")],
+    "jercmm": ["https://jerc.mizoram.gov.in/page/orders", "https://jerc.mizoram.gov.in/page/tariff-orders"],
+}
+
+
+def undated_site(code: str):
+    def adapter(client) -> list[Item]:
+        out = []
+        for entry in UNDATED_SITES[code]:
+            mode, url = entry if isinstance(entry, tuple) else ("links", entry)
+            page = client.get(url).decode("utf-8", "replace")
+            out += parse_table(page, url, code) if mode == "table" else parse_links(page, url, code)
+        return out
+    adapter.__name__ = code
+    return adapter
+
+
+# --- UERC: a page per year; each order is a heading with its date, the matter, the parties and a PDF link ---------
+UERC_PAGES = ["https://uerc.uk.gov.in/miscellaneous-orders-{year}/"]
+
+
+def parse_uerc(page: str, base: str = "https://uerc.uk.gov.in/") -> list[Item]:
+    page = re.sub(r"<script.*?</script>|<style.*?</style>|<!--.*?-->", "", page, flags=re.S | re.I)
+    body = page[page.find('id="wpb-content-root"'):] if 'id="wpb-content-root"' in page else page
+    items = []
+    for block in re.split(r"<h2[^>]*>", body)[1:]:
+        head, _, rest = block.partition("</h2>")
+        date = _only_date(_text(head))
+        link = re.search(r'href="([^"]+\.pdf)"', rest, re.I)
+        if not link:
+            continue
+        rest = rest.split("<hr")[0]
+        paras = [_text(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", rest, re.S | re.I)]
+        matter = next((p for p in paras if len(p) > 25 and not p.lower().startswith("in the matter of")), "")
+        party = re.search(r"In the Matter of:\s*(.*?)(?:,|\s*…|\s*\.{3})", " ".join(paras[2:]) if len(paras) > 2 else "", re.I)
+        title = (f"{party.group(1).strip()}: {matter}" if party and party.group(1).strip() else matter) or "UERC order"
+        case = CASE.search(" ".join(paras))
+        items.append(Item("uerc", title[:400], urllib.parse.urljoin(base, link.group(1)), date,
+                          case.group(1).strip() if case else None))
+    return items
+
+
+def uerc(client) -> list[Item]:
+    import datetime as dt
+    out = []
+    for url in UERC_PAGES:
+        for year in (dt.date.today().year, dt.date.today().year - 1):
+            try:
+                out += parse_uerc(client.get(url.format(year=year)).decode("utf-8", "replace"))
+            except Exception:
+                if year == dt.date.today().year - 1:
+                    raise
+    return out
