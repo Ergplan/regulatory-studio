@@ -20,7 +20,12 @@ Regulatory Studio publishes legal summaries under jouleWise's name. Accuracy bea
    commission sites into `data/inbox/` with the same metadata contract the download team uses;
    every later stage reads only `data/inbox/`. Be polite to the sites (robots.txt, a pause per
    host, modest `--limit`), never turn off TLS verification, and fix a broken parser rather than
-   guessing fields.
+   guessing fields. Readers are in `download/sites.py`: plain order tables share `parse_table` (`TABLE_SITES`);
+   CSERC, OERC (form postback), UERC and the APERC/KSERC JSON feeds have their own. Lists without dates
+   (`UNDATED_SITES`: TERC, NERC, both JERCs) are watched instead: the first run records what is listed
+   (`data/store/listing_baseline.json`), later runs fetch only what was added, with no order date.
+   Not readable yet: MERC and BERC (robots.txt), HERC, AERC, SSERC, APSERC, JKERC and APTEL (unreachable or
+   not yet found); add their orders one at a time with `regstudio fetch`.
 
 ## Working on the build
 
