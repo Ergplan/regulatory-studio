@@ -16,12 +16,25 @@ take_lock() {
   if [ -n "$pid" ] && kill -0 "$pid" 2>/dev/null; then return 1; fi
   rm -rf "$LOCK"; mkdir "$LOCK" 2>/dev/null && { echo $$ > "$LOCK/pid"; return 0; }; return 1
 }
-if ! take_lock; then
+if [ -z "${RS_LOCK_HELD:-}" ] && ! take_lock; then
   mkdir -p data/store/logs
   echo "=== $(date): another run (ops/start.sh or a scan) is in progress; this scan is skipped ===" >> "data/store/logs/scan-$(date +%Y-%m-%d).log"
   exit 0
 fi
 trap 'rm -rf "$LOCK"' EXIT
+# Keep itself up to date: get the latest version first, and if anything changed, start again from the new copy of
+# this script (the lock is passed on). Background jobs that keep running (review screen, sync) are restarted.
+if [ -z "${RS_UPDATED:-}" ]; then
+  mkdir -p data/store/logs
+  BEFORE=$(git rev-parse HEAD 2>/dev/null)
+  if git pull --quiet --ff-only >> "data/store/logs/scan-$(date +%Y-%m-%d).log" 2>&1 && [ "$(git rev-parse HEAD)" != "$BEFORE" ]; then
+    echo "=== $(date): updated $BEFORE -> $(git rev-parse --short HEAD) ===" >> "data/store/logs/scan-$(date +%Y-%m-%d).log"
+    .venv/bin/pip install --quiet -e pipeline >> "data/store/logs/scan-$(date +%Y-%m-%d).log" 2>&1
+    for j in review sync; do launchctl kickstart -k "gui/$(id -u)/in.joulewise.regstudio.$j" >/dev/null 2>&1; done
+    trap - EXIT
+    RS_LOCK_HELD=1 RS_UPDATED=1 exec ops/scan.sh
+  fi
+fi
 source .venv/bin/activate
 [ -f ops/studio.env ] && { set -a; source ops/studio.env; set +a; }
 # Background jobs start with a bare PATH; find the Claude Code command where it is usually installed.
@@ -56,6 +69,12 @@ step() { echo "--- $*"; "$@" || { STATUS="problems: see $LOG"; echo "FAILED: $*"
   step regstudio run check --limit 30          # re-check any summary changed by an accepted revision
   regstudio memory                             # refresh data/memory/house_notes.md
   [ "$(date +%u)" = "5" ] && step regstudio run draft   # Friday: assemble the week's digest
+  # Standing instruction from the studio owner (switch it off by deleting the file): every unreviewed summary, draft
+  # regulation and edition goes out marked "awaiting legal review", with no reviewer name. Approved items are unaffected.
+  if [ -f data/reader_outputs/publish_pending_standing.txt ]; then
+    WHO="$(sed -n 's/^# as: //p' data/reader_outputs/publish_pending_standing.txt | head -1)"
+    step regstudio publish-pending --file data/reader_outputs/publish_pending_standing.txt --as "${WHO:-the studio owner}"
+  fi
   step regstudio deploy --refresh               # preview site shows the new proposals; public site only what is approved
   [ -n "${REGSTUDIO_MAIL_REVIEW:-}" ] && [ -f data/store/gmail_token.json ] && step regstudio mail-review   # tell reviewers what waits
   regstudio status

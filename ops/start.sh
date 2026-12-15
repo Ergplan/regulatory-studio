@@ -76,6 +76,10 @@ regstudio run draft 2>>"$LOG" | tee -a "$LOG" | tail -1
 
 # After the edition is drafted, so this week's edition is included too.
 # Orders the owner chose to show on the public site before legal review, marked "pending legal review".
+if [ -f data/reader_outputs/publish_pending_standing.txt ]; then     # standing instruction, kept (see ops/scan.sh)
+  WHO="$(sed -n 's/^# as: //p' data/reader_outputs/publish_pending_standing.txt | head -1)"
+  run regstudio publish-pending --file data/reader_outputs/publish_pending_standing.txt --as "${WHO:-the studio owner}"
+fi
 if [ -f data/reader_outputs/publish_pending.txt ]; then
   WHO="$(sed -n 's/^# as: //p' data/reader_outputs/publish_pending.txt | head -1)"
   regstudio publish-pending --file data/reader_outputs/publish_pending.txt --as "${WHO:-the studio owner}" >> "$LOG" 2>&1 || PROBLEMS+=("publish-pending")

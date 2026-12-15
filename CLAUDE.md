@@ -43,10 +43,13 @@ Regulatory Studio publishes legal summaries under jouleWise's name. Accuracy bea
 See `docs/ARCHITECTURE.md`. Four launchd jobs (`ops/launchd/`, installed by `ops/install_mac.sh`; `ops/start.sh`
 does everything in one command):
 
-- **scan** (`ops/scan.sh`, Tuesday and Friday 06:00): download, intake, extract, registry, amend, consult,
+- **scan** (`ops/scan.sh`, Tuesday and Friday 06:00): first `git pull` (if the code changed it reinstalls, restarts
+  review and sync, and starts again from the new script), then download, intake, extract, registry, amend, consult,
   triage, read, check, impact, figures, comments, revise, learn, commercial, the Friday digest draft, then
   `regstudio deploy --refresh`. Every stage has a `--limit`; a run that hits a usage limit stops cleanly and the
-  next scan resumes.
+  next scan resumes. Only one run at a time (`data/store/run.lock`): a scan skips itself while `ops/start.sh` runs.
+  If `data/reader_outputs/publish_pending_standing.txt` exists (a standing instruction with a `# as:` name), every
+  scan and start.sh also runs `publish-pending` with it; delete the file to stop.
 - **review**: `regstudio review` on 127.0.0.1:8765. It is the only place a decision is applied.
 - **sync** (`regstudio sync --loop`, `mirror.py`): the link to the review site, `review.joulewise.tech`
   (`web/app/r`, `web/app/review-api/sync`, `web/lib/review`, Postgres). It pushes copies of the review pages
