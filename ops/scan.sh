@@ -7,6 +7,21 @@
 set -u
 setopt null_glob 2>/dev/null || true   # a pattern with no match (e.g. no ~/.nvm) must not stop the scan
 cd "$(dirname "$0")/.."
+# Only one run at a time: a scan and ops/start.sh must never work on the database together.
+LOCK=data/store/run.lock
+mkdir -p data/store
+take_lock() {
+  if mkdir "$LOCK" 2>/dev/null; then echo $$ > "$LOCK/pid"; return 0; fi
+  local pid; pid=$(cat "$LOCK/pid" 2>/dev/null)
+  if [ -n "$pid" ] && kill -0 "$pid" 2>/dev/null; then return 1; fi
+  rm -rf "$LOCK"; mkdir "$LOCK" 2>/dev/null && { echo $$ > "$LOCK/pid"; return 0; }; return 1
+}
+if ! take_lock; then
+  mkdir -p data/store/logs
+  echo "=== $(date): another run (ops/start.sh or a scan) is in progress; this scan is skipped ===" >> "data/store/logs/scan-$(date +%Y-%m-%d).log"
+  exit 0
+fi
+trap 'rm -rf "$LOCK"' EXIT
 source .venv/bin/activate
 [ -f ops/studio.env ] && { set -a; source ops/studio.env; set +a; }
 # Background jobs start with a bare PATH; find the Claude Code command where it is usually installed.

@@ -22,6 +22,20 @@ case "$PWD" in
     exec ops/start.sh ;;
 esac
 mkdir -p data/store/logs data/store/backups
+# Only one run at a time: a scan and ops/start.sh must never work on the database together.
+LOCK=data/store/run.lock
+mkdir -p data/store
+take_lock() {
+  if mkdir "$LOCK" 2>/dev/null; then echo $$ > "$LOCK/pid"; return 0; fi
+  local pid; pid=$(cat "$LOCK/pid" 2>/dev/null)
+  if [ -n "$pid" ] && kill -0 "$pid" 2>/dev/null; then return 1; fi
+  rm -rf "$LOCK"; mkdir "$LOCK" 2>/dev/null && { echo $$ > "$LOCK/pid"; return 0; }; return 1
+}
+if ! take_lock; then
+  echo "A scan is running right now. Waiting for it to finish (this can take a while)..."
+  while ! take_lock; do sleep 30; done
+fi
+trap 'rm -rf "$LOCK"' EXIT
 LOG="data/store/logs/start-$(date +%Y-%m-%d-%H%M).log"
 PROBLEMS=()
 run() { "$@" >> "$LOG" 2>&1 || PROBLEMS+=("$*"); }
