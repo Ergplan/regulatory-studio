@@ -1,1 +1,565 @@
-[]
+[
+ {
+  "id": "2026-W51",
+  "from": "2026-12-14",
+  "to": "2026-12-20",
+  "edition": "2026-12-18",
+  "intro": "CERC has told implementing agencies not to use the 'greenshoe option' in future unless the Central Government's bidding guidelines expressly provide for it. It adopted NHPC's greenshoe allocation of firm and despatchable renewable power at Rs 4.48/kWh only as a legacy case, and cut Juniper Green Energy's share from 300 MW to 200 MW. In the same weeks GERC adopted greenshoe allocations in GUVNL's solar and wind tenders. Storage is also getting cheaper. UPERC adopted standalone battery tariffs of Rs 6.45 and 6.46/kWh, below UPPCL's earlier storage procurement through NVVN. TNERC approved the quantity, but not yet the tariff, of 700 MW of four-hour peak FDRE from SJVN at Rs 6.81/kWh, against peak exchange prices of Rs 8.17/kWh in 2024-25. Open access buyers in Tamil Nadu now face an additional surcharge of Rs 1.12/kWh for October 2025 to March 2026 and Rs 0.63/kWh from October 2026. GERC upheld the 30% limit on banked energy.",
+  "items": [
+   "c2c4445d7a6678cfc12f93a223055eea80dcc765a006628cdcc45d0301392ee1",
+   "2efc99923a7df73c32615f5c201230f17974ef1a2b73ed1b3d20b1d917f5952e",
+   "00bb0b39fbca29ee0cd0ef3934dc7479f6081b642f1c67b9e34ae2f5eebeb01e",
+   "fb3a6b9a53c8614f947d92594ba9d41f67aed2195a642722dc842938b5a39216",
+   "c2b279ffed032b761c25f03b4bb1209c5a407bb26874adc7605f5e455d7b3e1e",
+   "f6db0d73693a0da7dbe4ae90d90705c359e6f06532a498e163e0cfc58f404652",
+   "918c96070ea55c53b568cd9ec924edfbd8baa0b6d3228606b1f93d3a30aa4437",
+   "bf6a71f10fb279f8516b5e9a7a4c10fe29885fae6a507fa3c139272cd6a1dc2a",
+   "074c5e25436b547648d804a26f58e9f2684112bb7803e6da8d1898d56f165e73",
+   "5e7d1a2d457deaf42685c115e63a398f5b702c1b9c831fc6c495e346fd2ad550",
+   "746ec5827b336c27c85a3483b82e2705c4e6e780bd0ef59dbbff7c45b3efc638",
+   "b6696774be11ed82bdd4d289a0f3fcfb9ebe63321ce2bc598ce42625d9a5d97f",
+   "235f8a14010455416701a8beb7d1642698ff1ded3e2fc270076d055d611320a2",
+   "bf58ee6f527c4c4b712f3002fdcd4815367e9947e631387c77219922a9db3409",
+   "0c706a392522289cafb4db3ccbd82297047d39e0edc7cacb48cf75ef636c26e7",
+   "94f2c131d8b6839167af1f4051369e439ba1e85d17e65fd88cb774d77141a9c0",
+   "c2389d60d13d159d22b10b76a26bc6a066f8a612e8165c3512e10623d157d94c",
+   "1c7d039c9da7b40c9f2b884b01ff2337bf8b275f80da1f2d99c715e0b4e0466a",
+   "f4c3e104f3af5814b519df2fa5f826153a0b2edfabb03168a4dc8a5ec71231c3",
+   "65ae539d32c02a2a926e545c86fd5379b4ddb066388de028e7b63f42c4efe84a",
+   "be28873788b9e610b7a3fcdfb54da0ea9bc5fb35d4b90ec86acd0f01e4939129",
+   "6f215559dbe020be34e861d270ad3ac2161d4875cba0433b1151121d334865d6",
+   "0701d3a4c27f3edfe7cd2972aea5d94a79840b8a8aa289d681d2a580e046bb87",
+   "d58d1d4f67cb79ae65877d7818abff478c7a341b62e2eb52c03e6ee5284b1bd9",
+   "87d6f5e5bea3234997359f1fe42378a46c8ba0183983f9c8e0f06dc8cd0961d5",
+   "c20e63794488bb63bf3d69ddc5a3dbd0bb1e02c969f085bd86289516aa201994",
+   "909cc701ccdb88043e681ec799966bec73ce3149e6a2b86eadff4918281ed242",
+   "7099623235967464240a9fea361378477bf45601f9927cec35ae81dec5536e5b",
+   "b062c633e48802b12207cae89c52289891020feace2f1b04b96fa7666eb77fe5",
+   "1834b0d3b5aa0976a7b4166f8a5f1c1c8d512833051eb46210b8a50b22794c9c",
+   "33db7203f1c812e9a21f46e75d55bc1f57c2ee566fabc1d3b110243acd39e442",
+   "3e6faafacf3ba3cf99905374e76203124094e6d6fe451e2cd3c1841c0d06e8d7",
+   "4fb711386190e40f457ec423c41e163e45249b58f9ccaf46e805c92f1abc99d2",
+   "626c8ff53e9eff2827de6d3f03b07ca00fc1289da9aadc7905c901151028a8ed",
+   "86037b6704ffc8a975cc3e0ddfc88efb151a9f66f7a8d3335c6461e90e862a1c",
+   "e6f888bf7358beea1e2f7cbc5725d14c4a924c5ba57c549e604160ac79a235fb",
+   "a6a2989ca95e245a26cab3af91df4099af2fb936e3629e77f0d28345ff8fb8e4",
+   "86b5c6677041d3d6b4ee8b4d1eeb00c0ec7fd4530f0b4a4dad5ea1198d5a3b85",
+   "3d8af5db8af7b442dd206932ab90fe913905a9597808316635165b83651305c3",
+   "ff779e3e8ce7333d856b3f14c2e39738f2638ac84e078f9b18cb8080f14e40fb",
+   "1046511af636c416d31b5a46179a9df8210e276c06ec59f6e841f89b524c8936",
+   "0051a2c7c103765ac7c7888cabd426f27bec3a4266b4c3df6fb98b6630084f74",
+   "1e32fbd663d78997ec1723827be01d6799666db3f319aaadeb7064dc29d87f6c",
+   "c503ed84e66141cadd8bf1f7ff9f5ebb57ceeb5a7e01c258b56b6ba1df68c14d",
+   "043b1ea702f254aec4b1fdc46c3402193466054825ccd51c3308190fb261c2ee",
+   "22070786893903f36de45c4a70b065b62a0b5a05b14b077fd8f1d0af5704e473",
+   "1d6eee4514026ba54583418da29aa415eb8d5ef227dccbec5e983f853aa91120",
+   "ae6d29e3ab8c03638b9fddfcf74b852634a29da8c288f47044915dd10fceae85",
+   "1b291938e6b277f80ad0a91f92397cd4198179d878219212393db5231623bf18",
+   "ddca106dd1445f0fbe384017d0b1cb54c82ee55ca1fd1b632a89c5299a32f9e9",
+   "c8191ed3ce9981e2612ab6fb07461f484245c7821b6d9dd328865f36cee4623c"
+  ],
+  "key_points": [
+   {
+    "text": "Greenshoe allocations are now treated differently by the two commissions. CERC adopted NHPC's greenshoe capacity only as a legacy case and cut Juniper's share from 300 MW to 200 MW. GERC adopted GUVNL's greenshoe awards, taking NLC India Renewables to 900 MW of solar and 300 MW of wind.",
+    "basis": [
+     {
+      "doc": "235f8a14010455416701a8beb7d1642698ff1ded3e2fc270076d055d611320a2",
+      "pid": "p21.14",
+      "href": "/orders/gerc/2026/2695-2026-235f8a",
+      "src": "https://gercin.org/viewdocument/T3JkZXJzX2ZpbGVzXzU4OTRfMDctMTEtMjAyNl80MjY4MDE2",
+      "code": "gerc"
+     },
+     {
+      "doc": "bf58ee6f527c4c4b712f3002fdcd4815367e9947e631387c77219922a9db3409",
+      "pid": "p65.21",
+      "href": "/orders/gerc/2026/2757-2026-bf58ee",
+      "src": "https://gercin.org/viewdocument/T3JkZXJzX2ZpbGVzXzU5MTVfMTktMTEtMjAyNl85NjQ3NTMz",
+      "code": "gerc"
+     }
+    ]
+   },
+   {
+    "text": "Storage-backed power is pricing below peak market power. UPERC adopted standalone battery tariffs of Rs 6.45 and 6.46/kWh, below the Rs 6.64 to 6.65/kWh of UPPCL's earlier NVVN procurement. TNPDCL's four-hour peak FDRE costs Rs 6.81/kWh, against Rs 8.17/kWh paid on the exchange at peak in 2024-25.",
+    "basis": [
+     {
+      "doc": "fb3a6b9a53c8614f947d92594ba9d41f67aed2195a642722dc842938b5a39216",
+      "pid": "p16.2",
+      "href": "/orders/uperc/2026/2404-of-2026-fb3a6b",
+      "src": "https://www.uperc.org/App_File/Pt-no-2404of2026UPPCL-19-11-2026-PDF1120202653338PM.pdf",
+      "code": "uperc"
+     },
+     {
+      "doc": "c2b279ffed032b761c25f03b4bb1209c5a407bb26874adc7605f5e455d7b3e1e",
+      "pid": "p15.7",
+      "href": "/orders/uperc/2026/2403-of-2026-c2b279",
+      "src": "https://www.uperc.org/App_File/Pt-no-2403of2026UPPCL-19-11-2026-PDF1120202653045PM.pdf",
+      "code": "uperc"
+     },
+     {
+      "doc": "c2c4445d7a6678cfc12f93a223055eea80dcc765a006628cdcc45d0301392ee1",
+      "pid": "p44.1",
+      "href": "/orders/tnerc/2026/m-p-no-12-of-2026-c2c444",
+      "src": "https://tnerc.tn.gov.in/Orders/files/CO-MPNo12%20171220261738.pdf",
+      "code": "tnerc"
+     },
+     {
+      "doc": "c2c4445d7a6678cfc12f93a223055eea80dcc765a006628cdcc45d0301392ee1",
+      "pid": "p41.3",
+      "href": "/orders/tnerc/2026/m-p-no-12-of-2026-c2c444",
+      "src": "https://tnerc.tn.gov.in/Orders/files/CO-MPNo12%20171220261738.pdf",
+      "code": "tnerc"
+     }
+    ]
+   },
+   {
+    "text": "Intermediaries that do not give sellers an escrow or letter of credit get a lower margin. CERC (for NHPC) and UPERC (for SECI) both cut the Rs 0.07/kWh trading margin to Rs 0.02/kWh where the seller is not given an escrow or letter of credit.",
+    "basis": [
+     {
+      "doc": "0c706a392522289cafb4db3ccbd82297047d39e0edc7cacb48cf75ef636c26e7",
+      "pid": "p12.9",
+      "href": "/orders/uperc/2026/2400-of-2026-0c706a",
+      "src": "https://www.uperc.org/App_File/Pt-no-2400of2026-UPPCL-16-11-2026-PDF1117202654704PM.pdf",
+      "code": "uperc"
+     },
+     {
+      "doc": "0c706a392522289cafb4db3ccbd82297047d39e0edc7cacb48cf75ef636c26e7",
+      "pid": "p4.2",
+      "href": "/orders/uperc/2026/2400-of-2026-0c706a",
+      "src": "https://www.uperc.org/App_File/Pt-no-2400of2026-UPPCL-16-11-2026-PDF1117202654704PM.pdf",
+      "code": "uperc"
+     }
+    ]
+   },
+   {
+    "text": "Tamil Nadu open access buyers should provide for the additional surcharge. It is Rs 1.12/kWh for October 2025 to March 2026, a period already over, then Nil for April to September 2026, and Rs 0.63/kWh from 1 October 2026.",
+    "basis": [
+     {
+      "doc": "918c96070ea55c53b568cd9ec924edfbd8baa0b6d3228606b1f93d3a30aa4437",
+      "pid": "p66.3",
+      "href": "/orders/tnerc/2026/m-p-no-53-of-2025-918c96",
+      "src": "https://tnerc.tn.gov.in/Orders/files/CO-MPNo53%20261120261817.pdf",
+      "code": "tnerc"
+     },
+     {
+      "doc": "074c5e25436b547648d804a26f58e9f2684112bb7803e6da8d1898d56f165e73",
+      "pid": "p7.2",
+      "href": "/orders/tnerc/2026/m-p-no-16-of-2026-074c5e",
+      "src": "https://tnerc.tn.gov.in/Orders/files/CO-MPNo16%20261120261809.pdf",
+      "code": "tnerc"
+     },
+     {
+      "doc": "bf6a71f10fb279f8516b5e9a7a4c10fe29885fae6a507fa3c139272cd6a1dc2a",
+      "pid": "p34.1",
+      "href": "/orders/tnerc/2026/m-p-no-17-of-2026-bf6a71",
+      "src": "https://tnerc.tn.gov.in/Orders/files/CO-MPNo17%20261120261810.pdf",
+      "code": "tnerc"
+     }
+    ]
+   },
+   {
+    "text": "Gujarat captive solar consumers cannot claim banking of their whole surplus. GERC held that 'at least 30%' is a floor, that the licensees' 30% is valid, and that the 30% applies to metered consumption after setting off open access energy in the same 15-minute block.",
+    "basis": [
+     {
+      "doc": "746ec5827b336c27c85a3483b82e2705c4e6e780bd0ef59dbbff7c45b3efc638",
+      "pid": "p98.4",
+      "href": "/orders/gerc/2026/2554-2025-2555-2025-2556-2025-2557-2025-2558-2025-2579-2025-746ec5",
+      "src": "https://gercin.org/viewdocument/T3JkZXJzX2ZpbGVzXzU5NTBfMDctMTItMjAyNl82MDQwOTk2",
+      "code": "gerc"
+     },
+     {
+      "doc": "746ec5827b336c27c85a3483b82e2705c4e6e780bd0ef59dbbff7c45b3efc638",
+      "pid": "p98.1",
+      "href": "/orders/gerc/2026/2554-2025-2555-2025-2556-2025-2557-2025-2558-2025-2579-2025-746ec5",
+      "src": "https://gercin.org/viewdocument/T3JkZXJzX2ZpbGVzXzU5NTBfMDctMTItMjAyNl82MDQwOTk2",
+      "code": "gerc"
+     },
+     {
+      "doc": "b6696774be11ed82bdd4d289a0f3fcfb9ebe63321ce2bc598ce42625d9a5d97f",
+      "pid": "p177.1",
+      "href": "/orders/gerc/2026/2553-2025-b66967",
+      "src": "https://gercin.org/viewdocument/T3JkZXJzX2ZpbGVzXzU5NTFfMDctMTItMjAyNl80OTA1NTY2",
+      "code": "gerc"
+     }
+    ]
+   },
+   {
+    "text": "In Gujarat, a land delay will not save an evacuation deadline. GERC rejected a batch of extension petitions from Liya captive solar projects because no work on the line had been shown and the land confirmation rule was not unforeseen. Dhari Solar got only a final one-month window.",
+    "basis": [
+     {
+      "doc": "4fb711386190e40f457ec423c41e163e45249b58f9ccaf46e805c92f1abc99d2",
+      "pid": "p58.5",
+      "href": "/orders/gerc/2026/2710-2026-4fb711",
+      "src": "https://gercin.org/viewdocument/T3JkZXJzX2ZpbGVzXzU5MDVfMTgtMTEtMjAyNl82ODU3OTkz",
+      "code": "gerc"
+     },
+     {
+      "doc": "626c8ff53e9eff2827de6d3f03b07ca00fc1289da9aadc7905c901151028a8ed",
+      "pid": "p54.1",
+      "href": "/orders/gerc/2026/2708-2026-626c8f",
+      "src": "https://gercin.org/viewdocument/T3JkZXJzX2ZpbGVzXzU5MDNfMTgtMTEtMjAyNl85MTEyMTg3",
+      "code": "gerc"
+     },
+     {
+      "doc": "3e6faafacf3ba3cf99905374e76203124094e6d6fe451e2cd3c1841c0d06e8d7",
+      "pid": "p52.2",
+      "href": "/orders/gerc/2026/2643-2026-3e6faa",
+      "src": "https://gercin.org/viewdocument/T3JkZXJzX2ZpbGVzXzU5NThfMDgtMTItMjAyNl83NjY3NDIx",
+      "code": "gerc"
+     }
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "value": "Rs 6.45/kWh",
+    "label": "Standalone battery storage tariff adopted by UPERC for KCC BESS (187.5 MW/750 MWh)",
+    "doc": "fb3a6b9a53c8614f947d92594ba9d41f67aed2195a642722dc842938b5a39216",
+    "pid": "p16.2",
+    "href": "/orders/uperc/2026/2404-of-2026-fb3a6b",
+    "src": "https://www.uperc.org/App_File/Pt-no-2404of2026UPPCL-19-11-2026-PDF1120202653338PM.pdf",
+    "code": "uperc"
+   },
+   {
+    "value": "Rs 6.81/kWh",
+    "label": "SJVN four-hour peak FDRE tariff for TNPDCL, including trading margin (quantum approved, tariff not yet adopted)",
+    "doc": "c2c4445d7a6678cfc12f93a223055eea80dcc765a006628cdcc45d0301392ee1",
+    "pid": "p44.1",
+    "href": "/orders/tnerc/2026/m-p-no-12-of-2026-c2c444",
+    "src": "https://tnerc.tn.gov.in/Orders/files/CO-MPNo12%20171220261738.pdf",
+    "code": "tnerc"
+   },
+   {
+    "value": "Rs 8.17/kWh",
+    "label": "TNPDCL's exchange purchase cost in peak hours, 2024-25",
+    "doc": "c2c4445d7a6678cfc12f93a223055eea80dcc765a006628cdcc45d0301392ee1",
+    "pid": "p41.3",
+    "href": "/orders/tnerc/2026/m-p-no-12-of-2026-c2c444",
+    "src": "https://tnerc.tn.gov.in/Orders/files/CO-MPNo12%20171220261738.pdf",
+    "code": "tnerc"
+   },
+   {
+    "value": "9,753 MW",
+    "label": "Tamil Nadu's projected evening peak deficit in FY 2034-35, even after the 700 MW SJVN block",
+    "doc": "c2c4445d7a6678cfc12f93a223055eea80dcc765a006628cdcc45d0301392ee1",
+    "pid": "p34.4",
+    "href": "/orders/tnerc/2026/m-p-no-12-of-2026-c2c444",
+    "src": "https://tnerc.tn.gov.in/Orders/files/CO-MPNo12%20171220261738.pdf",
+    "code": "tnerc"
+   },
+   {
+    "value": "Rs 1.12/kWh",
+    "label": "TNERC additional surcharge on open access, October 2025 to March 2026 (TNPDCL sought Rs 1.14)",
+    "doc": "918c96070ea55c53b568cd9ec924edfbd8baa0b6d3228606b1f93d3a30aa4437",
+    "pid": "p66.3",
+    "href": "/orders/tnerc/2026/m-p-no-53-of-2025-918c96",
+    "src": "https://tnerc.tn.gov.in/Orders/files/CO-MPNo53%20261120261817.pdf",
+    "code": "tnerc"
+   },
+   {
+    "value": "Rs 0.63/kWh",
+    "label": "TNERC additional surcharge on open access from 1 October 2026",
+    "doc": "bf6a71f10fb279f8516b5e9a7a4c10fe29885fae6a507fa3c139272cd6a1dc2a",
+    "pid": "p34.1",
+    "href": "/orders/tnerc/2026/m-p-no-17-of-2026-bf6a71",
+    "src": "https://tnerc.tn.gov.in/Orders/files/CO-MPNo17%20261120261810.pdf",
+    "code": "tnerc"
+   },
+   {
+    "value": "Rs 32520.77 Crore",
+    "label": "Capital cost NHPC claims for Subansiri Lower in revised tariff forms, against Rs 6285.33 Crore sanctioned",
+    "doc": "1c7d039c9da7b40c9f2b884b01ff2337bf8b275f80da1f2d99c715e0b4e0466a",
+    "pid": "p7.6",
+    "href": "/orders/cerc/2026/258-gt-2026-1c7d03",
+    "src": "https://cercind.gov.in/2026/Orders/258-GT-2026.pdf",
+    "code": "cerc"
+   }
+  ],
+  "charts": [
+   {
+    "type": "bars",
+    "title": "Storage-backed power: adopted and proposed tariffs against peak exchange prices",
+    "items": [
+     {
+      "label": "UP BESS, KCC (adopted)",
+      "doc": "fb3a6b9a53c8614f947d92594ba9d41f67aed2195a642722dc842938b5a39216",
+      "basis": [
+       "p16.2"
+      ],
+      "value": 6.45,
+      "href": "/orders/uperc/2026/2404-of-2026-fb3a6b",
+      "src": "https://www.uperc.org/App_File/Pt-no-2404of2026UPPCL-19-11-2026-PDF1120202653338PM.pdf",
+      "code": "uperc"
+     },
+     {
+      "label": "UP BESS, Agastya (adopted)",
+      "doc": "f6db0d73693a0da7dbe4ae90d90705c359e6f06532a498e163e0cfc58f404652",
+      "basis": [
+       "p16.3"
+      ],
+      "value": 6.45,
+      "href": "/orders/uperc/2026/2405-of-2026-f6db0d",
+      "src": "https://www.uperc.org/App_File/Pt-no-2405of2026UPPCL-19-11-2026-PDF1120202653445PM.pdf",
+      "code": "uperc"
+     },
+     {
+      "label": "UP BESS, MKC (adopted)",
+      "doc": "c2b279ffed032b761c25f03b4bb1209c5a407bb26874adc7605f5e455d7b3e1e",
+      "basis": [
+       "p15.8",
+       "p16.2"
+      ],
+      "value": 6.46,
+      "href": "/orders/uperc/2026/2403-of-2026-c2b279",
+      "src": "https://www.uperc.org/App_File/Pt-no-2403of2026UPPCL-19-11-2026-PDF1120202653045PM.pdf",
+      "code": "uperc"
+     },
+     {
+      "label": "UPPCL earlier NVVN storage",
+      "doc": "c2b279ffed032b761c25f03b4bb1209c5a407bb26874adc7605f5e455d7b3e1e",
+      "basis": [
+       "p15.7"
+      ],
+      "value": 6.65,
+      "context": true,
+      "href": "/orders/uperc/2026/2403-of-2026-c2b279",
+      "src": "https://www.uperc.org/App_File/Pt-no-2403of2026UPPCL-19-11-2026-PDF1120202653045PM.pdf",
+      "code": "uperc"
+     },
+     {
+      "label": "TN FDRE peak, SJVN incl. margin",
+      "doc": "c2c4445d7a6678cfc12f93a223055eea80dcc765a006628cdcc45d0301392ee1",
+      "basis": [
+       "p44.1"
+      ],
+      "value": 6.81,
+      "href": "/orders/tnerc/2026/m-p-no-12-of-2026-c2c444",
+      "src": "https://tnerc.tn.gov.in/Orders/files/CO-MPNo12%20171220261738.pdf",
+      "code": "tnerc"
+     },
+     {
+      "label": "TN exchange, peak hours, 2024-25",
+      "doc": "c2c4445d7a6678cfc12f93a223055eea80dcc765a006628cdcc45d0301392ee1",
+      "basis": [
+       "p41.3"
+      ],
+      "value": 8.17,
+      "context": true,
+      "href": "/orders/tnerc/2026/m-p-no-12-of-2026-c2c444",
+      "src": "https://tnerc.tn.gov.in/Orders/files/CO-MPNo12%20171220261738.pdf",
+      "code": "tnerc"
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "UP battery tariffs were adopted by UPERC. For the TN FDRE only the quantity is approved; the tariff will be examined separately. The NVVN and exchange figures are shown for comparison."
+   },
+   {
+    "type": "bars",
+    "title": "Tamil Nadu additional surcharge on open access, by period",
+    "items": [
+     {
+      "label": "M.P. 19 of 2024",
+      "doc": "918c96070ea55c53b568cd9ec924edfbd8baa0b6d3228606b1f93d3a30aa4437",
+      "basis": [
+       "p13.12"
+      ],
+      "value": 0.29,
+      "context": true,
+      "href": "/orders/tnerc/2026/m-p-no-53-of-2025-918c96",
+      "src": "https://tnerc.tn.gov.in/Orders/files/CO-MPNo53%20261120261817.pdf",
+      "code": "tnerc"
+     },
+     {
+      "label": "M.P. 13 of 2025 (to 30.09.2025)",
+      "doc": "918c96070ea55c53b568cd9ec924edfbd8baa0b6d3228606b1f93d3a30aa4437",
+      "basis": [
+       "p14.1"
+      ],
+      "value": 0.1,
+      "context": true,
+      "href": "/orders/tnerc/2026/m-p-no-53-of-2025-918c96",
+      "src": "https://tnerc.tn.gov.in/Orders/files/CO-MPNo53%20261120261817.pdf",
+      "code": "tnerc"
+     },
+     {
+      "label": "Oct 2025 to Mar 2026",
+      "doc": "918c96070ea55c53b568cd9ec924edfbd8baa0b6d3228606b1f93d3a30aa4437",
+      "basis": [
+       "p66.3"
+      ],
+      "value": 1.12,
+      "href": "/orders/tnerc/2026/m-p-no-53-of-2025-918c96",
+      "src": "https://tnerc.tn.gov.in/Orders/files/CO-MPNo53%20261120261817.pdf",
+      "code": "tnerc"
+     },
+     {
+      "label": "Apr 2026 to Sep 2026 (Nil)",
+      "doc": "074c5e25436b547648d804a26f58e9f2684112bb7803e6da8d1898d56f165e73",
+      "basis": [
+       "p7.2"
+      ],
+      "value": 0,
+      "href": "/orders/tnerc/2026/m-p-no-16-of-2026-074c5e",
+      "src": "https://tnerc.tn.gov.in/Orders/files/CO-MPNo16%20261120261809.pdf",
+      "code": "tnerc"
+     },
+     {
+      "label": "From 1 Oct 2026",
+      "doc": "bf6a71f10fb279f8516b5e9a7a4c10fe29885fae6a507fa3c139272cd6a1dc2a",
+      "basis": [
+       "p34.1"
+      ],
+      "value": 0.63,
+      "href": "/orders/tnerc/2026/m-p-no-17-of-2026-bf6a71",
+      "src": "https://tnerc.tn.gov.in/Orders/files/CO-MPNo17%20261120261810.pdf",
+      "code": "tnerc"
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "The last three bars are from this edition's TNERC orders of 24.11.2026. The first two are earlier rates cited in one of them."
+   },
+   {
+    "type": "bars",
+    "title": "What ageing wind turbines get paid after their PPAs end: Rajasthan and Gujarat",
+    "items": [
+     {
+      "label": "RJ: Beyyond Rocks / Zaveri extension",
+      "doc": "86b5c6677041d3d6b4ee8b4d1eeb00c0ec7fd4530f0b4a4dad5ea1198d5a3b85",
+      "basis": [
+       "p9.7"
+      ],
+      "value": 2.44,
+      "href": "/orders/rerc/2026/2448-2026-86b5c6",
+      "src": "/pdf/86b5c6677041d3d6.pdf",
+      "code": "rerc"
+     },
+     {
+      "label": "RJ: Shri Om supplementary PPA",
+      "doc": "3d8af5db8af7b442dd206932ab90fe913905a9597808316635165b83651305c3",
+      "basis": [
+       "p28.2"
+      ],
+      "value": 2.44,
+      "href": "/orders/rerc/2026/2290-2025-3d8af5",
+      "src": "/pdf/3d8af5db8af7b442.pdf",
+      "code": "rerc"
+     },
+     {
+      "label": "GJ: Pradeep Gupta extension",
+      "doc": "a6a2989ca95e245a26cab3af91df4099af2fb936e3629e77f0d28345ff8fb8e4",
+      "basis": [
+       "p52.1"
+      ],
+      "value": 3.1,
+      "href": "/orders/gerc/2026/2392-2024-a6a298",
+      "src": "https://gercin.org/viewdocument/T3JkZXJzX2ZpbGVzXzU5NTZfMDgtMTItMjAyNl82NjQ2MDY3",
+      "code": "gerc"
+     },
+     {
+      "label": "GJ: generic tariff, Order 05 of 2024",
+      "doc": "a6a2989ca95e245a26cab3af91df4099af2fb936e3629e77f0d28345ff8fb8e4",
+      "basis": [
+       "p48.3"
+      ],
+      "value": 3.17,
+      "context": true,
+      "href": "/orders/gerc/2026/2392-2024-a6a298",
+      "src": "https://gercin.org/viewdocument/T3JkZXJzX2ZpbGVzXzU5NTZfMDgtMTItMjAyNl82NjQ2MDY3",
+      "code": "gerc"
+     },
+     {
+      "label": "GJ: competitive bid, lower end",
+      "doc": "a6a2989ca95e245a26cab3af91df4099af2fb936e3629e77f0d28345ff8fb8e4",
+      "basis": [
+       "p48.1"
+      ],
+      "value": 3.42,
+      "context": true,
+      "href": "/orders/gerc/2026/2392-2024-a6a298",
+      "src": "https://gercin.org/viewdocument/T3JkZXJzX2ZpbGVzXzU5NTZfMDgtMTItMjAyNl82NjQ2MDY3",
+      "code": "gerc"
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "Extension tariffs approved by RERC and GERC. The Gujarat generic and bid tariffs are the comparisons GERC used, which it called indicators, not benchmarks."
+   }
+  ],
+  "watch": [
+   {
+    "date": "2026-12-31",
+    "text": "CERC draft Fifth Amendment (July draft): cut-off for signing PPAs or PSAs that qualify for the proposed Table 6 ISTS charge waiver",
+    "doc": "00bb0b39fbca29ee0cd0ef3934dc7479f6081b642f1c67b9e34ae2f5eebeb01e",
+    "pid": "p5.3",
+    "href": "/consultations/cerc/sharing-of-inter-state-transmission-charges-and-losses-fifth-amendment-regulations-2026-00bb0b",
+    "src": "https://cercind.gov.in/2026/draft_reg/DN-SIST-5rd_Amend.pdf",
+    "code": "cerc"
+   },
+   {
+    "date": "2027-01-31",
+    "text": "CERC draft Fifth Amendment (July draft): copies of qualifying contracts due with CTUIL and NLDC",
+    "doc": "00bb0b39fbca29ee0cd0ef3934dc7479f6081b642f1c67b9e34ae2f5eebeb01e",
+    "pid": "p5.1",
+    "href": "/consultations/cerc/sharing-of-inter-state-transmission-charges-and-losses-fifth-amendment-regulations-2026-00bb0b",
+    "src": "https://cercind.gov.in/2026/draft_reg/DN-SIST-5rd_Amend.pdf",
+    "code": "cerc"
+   },
+   {
+    "date": "2027-03-31",
+    "text": "CERC supplementary draft: PPA or PSA of at least 7 years to be signed by this date for the proposed transmission-delay waiver",
+    "doc": "2efc99923a7df73c32615f5c201230f17974ef1a2b73ed1b3d20b1d917f5952e",
+    "pid": "p1.7",
+    "href": "/consultations/cerc/sharing-of-inter-state-transmission-charges-and-losses-fifth-amendment-regulations-2026-2efc99",
+    "src": "https://cercind.gov.in/2026/draft_reg/Supplementary-Draft-Notification2026.pdf",
+    "code": "cerc"
+   },
+   {
+    "date": "2027-04-01",
+    "text": "Draft IEGC Second Amendment: second-phase schedule revision timelines would take effect",
+    "doc": "94f2c131d8b6839167af1f4051369e439ba1e85d17e65fd88cb774d77141a9c0",
+    "pid": "p1.8",
+    "href": "/consultations/cerc/indian-electricity-grid-code-second-amendment-regulations-2026-94f2c1",
+    "src": "https://cercind.gov.in/2026/draft_reg/DR_IEGC-2ndAmnd.pdf",
+    "code": "cerc"
+   },
+   {
+    "date": "2027-04-30",
+    "text": "CERC supplementary draft: PPA and PSA copies due with CTUIL and NLDC; contracts filed late are not eligible",
+    "doc": "2efc99923a7df73c32615f5c201230f17974ef1a2b73ed1b3d20b1d917f5952e",
+    "pid": "p2.10",
+    "href": "/consultations/cerc/sharing-of-inter-state-transmission-charges-and-losses-fifth-amendment-regulations-2026-2efc99",
+    "src": "https://cercind.gov.in/2026/draft_reg/Supplementary-Draft-Notification2026.pdf",
+    "code": "cerc"
+   },
+   {
+    "date": "2027-09-17",
+    "text": "Scheduled commissioning of Stockwell's 65 MW/130 MWh GUVNL battery project; the force majeure claim is still pending",
+    "doc": "be28873788b9e610b7a3fcdfb54da0ea9bc5fb35d4b90ec86acd0f01e4939129",
+    "pid": "p18.1",
+    "href": "/orders/gerc/2026/ia-no-85-2026-in-petition-no-2749-2026-be2887",
+    "src": "https://gercin.org/viewdocument/T3JkZXJzX2ZpbGVzXzU4ODdfMDYtMTEtMjAyNl8zNzM3MTYx",
+    "code": "gerc"
+   },
+   {
+    "date": "2027-11-25",
+    "text": "Waaree's temporary use of GETCO's Ambheta bay and cable ends, with no further extension",
+    "doc": "ddca106dd1445f0fbe384017d0b1cb54c82ee55ca1fd1b632a89c5299a32f9e9",
+    "pid": "p46.6",
+    "href": "/orders/gerc/2026/2706-2026-ddca10",
+    "src": "https://gercin.org/viewdocument/T3JkZXJzX2ZpbGVzXzU4OTVfMDctMTEtMjAyNl8zODU4OTY5",
+    "code": "gerc"
+   },
+   {
+    "date": "2027-12-07",
+    "text": "Scheduled commissioning of UPPCL's VGF-backed standalone battery projects (KCC, MKC, Agastya)",
+    "doc": "fb3a6b9a53c8614f947d92594ba9d41f67aed2195a642722dc842938b5a39216",
+    "pid": "p16.4",
+    "href": "/orders/uperc/2026/2404-of-2026-fb3a6b",
+    "src": "https://www.uperc.org/App_File/Pt-no-2404of2026UPPCL-19-11-2026-PDF1120202653338PM.pdf",
+    "code": "uperc"
+   }
+  ],
+  "approved_at": null,
+  "reviewed_by": null,
+  "draft": true,
+  "path": "/digest/2026-w51"
+ }
+]
