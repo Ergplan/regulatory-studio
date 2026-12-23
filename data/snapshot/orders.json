@@ -10491,5 +10491,5044 @@
   "language": "en",
   "sample": false,
   "links": []
+ },
+ {
+  "id": "c20e63794488bb63bf3d69ddc5a3dbd0bb1e02c969f085bd86289516aa201994",
+  "path": "/orders/cerc/2026/319-mp-2026-along-with-114-ia-2026-c20e63",
+  "commission": "cerc",
+  "doc_type": "order",
+  "title": "Saimaa Solar Pvt. Ltd.",
+  "case_number": "Petition No. 319/MP/2026 along with 114/IA/2026",
+  "date": "2026-12-10",
+  "source_url": "https://cercind.gov.in/2026/orders/319-MP-2026.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/c20e63794488bb63.pdf",
+  "draft": true,
+  "topics": [
+   "connectivity-gna",
+   "open-access"
+  ],
+  "significance": 4,
+  "parties": [
+   {
+    "name": "Saimaa Solar Pvt. Ltd.",
+    "role": "petitioner"
+   },
+   {
+    "name": "Central Transmission Utility of India Limited",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether Saimaa Solar achieved financial closure for its 150 MW connectivity by the 22.02.2026 deadline under Regulation 11A(2) of the GNA Regulations, whether CTUIL's revocation notice dated 10.06.2026 should be set aside and connectivity restored, and whether the Rs 3.5 crore remitted and the Rs 3.5 crore encashed should be refunded.",
+  "outcome": "The Commission held CTUIL's action under Regulation 11B was appropriate, but relaxed Regulation 11A(2) under Regulations 41 and 42 to condone the delay on payment of compensation of 5% of the Conn-BGs (Rs 17.5 lakh). The petitioner must furnish fresh Conn-BGs within 15 working days. CTUIL must then refund both Rs 3.5 crore amounts, after adjusting the compensation, and restore connectivity within 7 days.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "timeline",
+    "title": "Saimaa Solar connectivity: financial closure, revocation and order dates",
+    "items": [
+     {
+      "label": "Financial closure documents submitted",
+      "basis": [
+       "p26.3"
+      ],
+      "start": "2026-02-19"
+     },
+     {
+      "label": "Financial closure deadline (Reg 11A(2))",
+      "basis": [
+       "p20.3"
+      ],
+      "start": "2026-02-22"
+     },
+     {
+      "label": "CTUIL scrutiny until queries raised (70 days)",
+      "basis": [
+       "p26.7",
+       "p26.3"
+      ],
+      "start": "2026-02-19",
+      "end": "2026-04-30"
+     },
+     {
+      "label": "Petitioner rectifies shortcomings",
+      "basis": [
+       "p26.3"
+      ],
+      "start": "2026-05-28"
+     },
+     {
+      "label": "CTUIL revokes connectivity",
+      "basis": [
+       "p24.4"
+      ],
+      "start": "2026-06-10"
+     },
+     {
+      "label": "Interim direction: no allocation to third parties",
+      "basis": [
+       "p12.14",
+       "p13.6"
+      ],
+      "start": "2026-07-09"
+     },
+     {
+      "label": "Firm start date of connectivity",
+      "basis": [
+       "p20.3"
+      ],
+      "start": "2026-08-22"
+     },
+     {
+      "label": "Date of order",
+      "basis": [
+       "p1.3"
+      ],
+      "start": "2026-12-10"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "title": "How financial closure was enforced and then relaxed in this case",
+    "items": [
+     {
+      "label": "Financial closure deadline",
+      "basis": [
+       "p19.4",
+       "p20.3"
+      ],
+      "detail": "Achieve financial closure 6 months before the firm start date of connectivity: here 22.02.2026"
+     },
+     {
+      "label": "CTUIL scrutiny",
+      "basis": [
+       "p26.7",
+       "p26.8"
+      ],
+      "detail": "Detailed Procedure gives a 15-day limit; CTUIL took 70 days and is directed to keep to the timelines"
+     },
+     {
+      "label": "Grantee rectifies deficiencies",
+      "basis": [
+       "p24.1",
+       "p24.4",
+       "p26.6"
+      ],
+      "detail": "Clarifications or revised documents due within 7 working days of CTUIL's communication",
+      "otherwise": "CTUIL revokes connectivity and recovers the Conn-BG amounts under Regulation 11B"
+     },
+     {
+      "label": "Commission relaxes Regulation 11A(2)",
+      "basis": [
+       "p27.2",
+       "p27.3"
+      ],
+      "detail": "Under Regulations 41 and 42, delay condoned on compensation @ 5% of Conn-BGs, i.e. Rs 17.5 lacs"
+     },
+     {
+      "label": "Petitioner furnishes fresh Conn-BGs",
+      "basis": [
+       "p27.3",
+       "p27.6",
+       "p27.7"
+      ],
+      "detail": "Within fifteen (15) working days, as per the GNA Regulations",
+      "otherwise": "CTUIL does not restore connectivity and the interim stay on allocation to third parties is vacated"
+     },
+     {
+      "label": "Refund and restoration",
+      "basis": [
+       "p27.3",
+       "p27.4"
+      ],
+      "detail": "CTUIL refunds Rs 3.5 Crore remitted and Rs 3.5 Crore encashed, after adjusting compensation, and restores connectivity within 7 days"
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Saimaa Solar is developing a 150 MW solar project in Bikaner. It challenged CTUIL's revocation, on 10.06.2026, of its connectivity at Bikaner-III PS. Under Regulation 11A(2) of the GNA Regulations, it had to achieve financial closure by 22.02.2026. It filed documents on 19.02.2026 relying on a loan from its parent company, whose financial statements showed a negative net worth of EUR 90,000. CTUIL raised queries on 30.04.2026, and the petitioner rectified the shortcomings on 28.05.2026. CTUIL later confirmed that those documents met the requirement. The Commission held that a negative net worth cannot meet the financial closure requirement and that CTUIL's action under Regulation 11B was appropriate. It noted, however, that CTUIL took 70 days to scrutinise the documents, beyond the 15-day limit, and directed it to keep to the Detailed Procedure's timelines. Noting the project's significant progress, the Commission used its powers under Regulations 41 and 42 to relax Regulation 11A(2). It condoned the delay on payment of compensation of 5% of the Conn-BGs, Rs 17.5 lakh. The petitioner must furnish fresh Conn-BGs within 15 working days. CTUIL must then refund the Rs 3.5 crore remitted and the Rs 3.5 crore encashed, after adjusting the compensation, and restore connectivity within 7 days.",
+  "headline": "CERC condones Saimaa Solar's late financial closure for Rs 17.5 lakh, conditionally restoring connectivity",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "b062c633e48802b12207cae89c52289891020feace2f1b04b96fa7666eb77fe5",
+  "path": "/orders/cerc/2026/85-mp-2026-b062c6",
+  "commission": "cerc",
+  "doc_type": "order",
+  "title": "Hindustan Power Exchange Limited",
+  "case_number": "Petition No. 85/MP/2026",
+  "date": "2026-12-11",
+  "source_url": "https://cercind.gov.in/2026/Orders/85-MP-2026.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/b062c633e48802b1.pdf",
+  "draft": true,
+  "topics": [
+   "power-market",
+   "green-energy-oa"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Hindustan Power Exchange Limited (HPX)",
+    "role": "petitioner"
+   },
+   {
+    "name": "Grid Controller of India Limited (GCIL)",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether Hindustan Power Exchange should be allowed to change its Green Energy Contracts from Solar, Non-solar and Hydro segments to the Wind, Hydro, Distributed RE and Other RE categories in the Ministry of Power's RCO notification of 27.09.2025. HPX also asked to change the trading timelines for its monthly Term Ahead Contracts.",
+  "outcome": "The Commission allowed HPX to reclassify its Green Contracts in line with the RCO notification of 27.09.2025. It also gave directions on NOCs, certificates, Discom portfolio sales, fungibility and a compliance report. It did not consider the request on trading timelines, and gave HPX liberty to file a separate petition.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "series",
+    "title": "Total RE consumption obligation by year, MoP RCO notification of 27.09.2025",
+    "items": [
+     {
+      "label": "2024-25",
+      "basis": [
+       "p18.17",
+       "p18.5"
+      ],
+      "value": 29.91
+     },
+     {
+      "label": "2025-26",
+      "basis": [
+       "p18.17",
+       "p18.6"
+      ],
+      "value": 33.01
+     },
+     {
+      "label": "2026-27",
+      "basis": [
+       "p18.17",
+       "p18.7"
+      ],
+      "value": 35.95
+     },
+     {
+      "label": "2027-28",
+      "basis": [
+       "p18.17",
+       "p18.8"
+      ],
+      "value": 38.81
+     },
+     {
+      "label": "2028-29",
+      "basis": [
+       "p18.17",
+       "p18.9"
+      ],
+      "value": 41.36
+     },
+     {
+      "label": "2029-30",
+      "basis": [
+       "p18.17",
+       "p18.10"
+      ],
+      "value": 43.33
+     }
+    ],
+    "unit": "%",
+    "note": "These are the MoP's targets as reproduced in the order, as a share of total electricity consumption, not figures set by CERC."
+   },
+   {
+    "type": "series",
+    "title": "Distributed RE obligation by year, MoP RCO notification of 27.09.2025",
+    "items": [
+     {
+      "label": "2024-25",
+      "basis": [
+       "p18.17",
+       "p18.5"
+      ],
+      "value": 1.5
+     },
+     {
+      "label": "2025-26",
+      "basis": [
+       "p18.17",
+       "p18.6"
+      ],
+      "value": 2.1
+     },
+     {
+      "label": "2026-27",
+      "basis": [
+       "p18.17",
+       "p18.7"
+      ],
+      "value": 2.7
+     },
+     {
+      "label": "2027-28",
+      "basis": [
+       "p18.17",
+       "p18.8"
+      ],
+      "value": 3.3
+     },
+     {
+      "label": "2028-29",
+      "basis": [
+       "p18.17",
+       "p18.9"
+      ],
+      "value": 3.9
+     },
+     {
+      "label": "2029-30",
+      "basis": [
+       "p18.17",
+       "p18.10"
+      ],
+      "value": 4.5
+     }
+    ],
+    "unit": "%",
+    "note": "These are the MoP's targets as reproduced in the order. Hilly and North-Eastern States/UTs have 50% of this level, and urban-only Discoms have 75%."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Hindustan Power Exchange Limited (HPX) asked CERC to approve changes to its Green Energy Contracts. They are now split into Solar, Non-solar and Hydro segments. HPX wanted them to match the four categories in the Ministry of Power's Renewable Consumption Obligation (RCO) notification of 27.09.2025: Wind, Hydro, Distributed RE and Other RE. Grid Controller of India said that for bilateral trades the change was largely a re-designation. It also said that portfolio sales by Discoms do not show the RE source. The Commission found that reclassification is needed to help obligated entities meet RPO/RCO compliance. It allowed HPX to reclassify its Green Contracts in line with the notification, with market clearing and all other functions unchanged. Sellers must give an NOC or standing clearance stating the category. HPX will issue buyers certificates showing their trades in each category. For portfolio sales by Discoms, HPX must name the RE plants and their source. Fungibility between categories follows the notification. HPX must update its software and its Business Rules, Rules and Bye-laws, and file a compliance report within two weeks. The Commission did not consider HPX's request to change monthly term-ahead trading timelines; HPX may file a separate petition.",
+  "headline": "CERC lets HPX reclassify green contracts into Wind, Hydro, Distributed RE and Other RE",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "22070786893903f36de45c4a70b065b62a0b5a05b14b077fd8f1d0af5704e473",
+  "path": "/orders/cerc/2026/180-mp-2019-220707",
+  "commission": "cerc",
+  "doc_type": "order",
+  "title": "M/s. Indian Railways",
+  "case_number": "Petition No. 180/MP/2019",
+  "date": "2026-12-15",
+  "source_url": "https://cercind.gov.in/2026/Orders/180-MP-2019.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/22070786893903f3.pdf",
+  "draft": true,
+  "topics": [
+   "dsm",
+   "open-access"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "M/s. Indian Railways",
+    "role": "petitioner"
+   },
+   {
+    "name": "Damodar Valley Corporation",
+    "role": "respondent"
+   },
+   {
+    "name": "State Load Despatch Centre, DVC",
+    "role": "respondent"
+   },
+   {
+    "name": "Uttar Pradesh Power Transmission Corporation Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Uttar Pradesh State Load Despatch Centre",
+    "role": "respondent"
+   },
+   {
+    "name": "Karnataka Power Transmission Corporation Limited",
+    "role": "respondent (deleted from the array of parties vide ROP dated 22.11.2024)"
+   },
+   {
+    "name": "Eastern Regional Power Committee",
+    "role": "respondent"
+   },
+   {
+    "name": "Northern Regional Power Committee",
+    "role": "respondent"
+   },
+   {
+    "name": "Southern Regional Power Committee",
+    "role": "respondent"
+   },
+   {
+    "name": "Eastern Regional Load Despatch Centre",
+    "role": "respondent"
+   },
+   {
+    "name": "Northern Regional Load Despatch Centre",
+    "role": "respondent"
+   },
+   {
+    "name": "Southern Regional Load Despatch Centre",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether Indian Railways is a regional entity or an embedded entity in the DVC command area. Whether DVC can levy DSM charges, additional charges for volume deviation and additional charges for sign change violation on Indian Railways since August 2017. Whether DVC should apportion the sign change charges by Indian Railways' share of power, revise its invoices from January 2019 and refund amounts collected.",
+  "outcome": "CERC held that Indian Railways is an embedded entity of the DVC command area and not a regional entity. It also held that the DSM Regulations, 2014 apply to Indian Railways purely as a matter of contract, under the agreement dated 28.07.2017. On apportionment, invoice revision and refund, CERC did not decide the question. It directed DVC to file a separate petition and to make all affected parties respondents.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "timeline",
+    "title": "Indian Railways and DVC: agreement, open access, DSM amendment and the petition",
+    "items": [
+     {
+      "label": "Transmission & Temporary Supply Agreement signed",
+      "basis": [
+       "p8.2",
+       "p39.2"
+      ],
+      "start": "2017-07-28"
+     },
+     {
+      "label": "DVC NoC for 75 MW open access",
+      "basis": [
+       "p7.6"
+      ],
+      "start": "2017-08-01",
+      "end": "2020-07-31"
+     },
+     {
+      "label": "Fourth Amendment, 2018 to DSM Regulations notified",
+      "basis": [
+       "p3.6"
+      ],
+      "start": "2018-11-20"
+     },
+     {
+      "label": "Petition No. 180/MP/2019 filed",
+      "basis": [
+       "p8.10"
+      ],
+      "start": "2019-06-20"
+     },
+     {
+      "label": "Hearing: DVC says it adopted the DSM Regulations",
+      "basis": [
+       "p41.2",
+       "p41.4"
+      ],
+      "start": "2022-11-22"
+     },
+     {
+      "label": "Interim application 32/IA/2023 filed",
+      "basis": [
+       "p5.3",
+       "p5.6"
+      ],
+      "start": "2023-04-28"
+     },
+     {
+      "label": "CERC order",
+      "basis": [
+       "p1.1"
+      ],
+      "start": "2026-12-15"
+     }
+    ],
+    "note": "Interim application 32/IA/2023 extended the disputed period to run from August 2017."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Indian Railways draws power from the BRBCL plant at Nabinagar, Bihar, at 14 traction sub-stations in the Damodar Valley Corporation (DVC) command area under open access. It challenged DVC's levy of deviation charges since August 2017. These included the additional charges for sign change violations introduced by the Fourth Amendment, 2018 to the CERC DSM Regulations, 2014. Indian Railways argued that those provisions apply only to regional entities and that any charges should be apportioned by its share of power. CERC held that Indian Railways is an embedded entity of the DVC command area, not a regional entity. Its sub-stations are connected to the DVC network, and DVC SLDC, not the RLDC, is responsible for scheduling, metering and energy accounting. CERC nonetheless held that the DSM Regulations, 2014 apply to Indian Railways as a matter of contract. Clause 5 of the Transmission and Temporary Supply Agreement dated 28.07.2017 provides that deviation settlement is guided by CERC regulation, with all 14 sub-stations treated as a single entity. On apportionment, invoice revision and refund, CERC found that a separate technical study involving all DVC constituents is needed. It directed DVC to file a separate petition and to make all affected parties respondents.",
+  "headline": "DSM Regulations bind Indian Railways in DVC area through its 2017 contract, CERC holds",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "c2c4445d7a6678cfc12f93a223055eea80dcc765a006628cdcc45d0301392ee1",
+  "path": "/orders/tnerc/2026/m-p-no-12-of-2026-c2c444",
+  "commission": "tnerc",
+  "doc_type": "order",
+  "title": "CE/PPP, Tamil Nadu Power Distribution Corporation Ltd.",
+  "case_number": "M.P.No.12 of 2026",
+  "date": "2026-12-15",
+  "source_url": "https://tnerc.tn.gov.in/Orders/files/CO-MPNo12%20171220261738.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/c2c4445d7a6678cf.pdf",
+  "draft": true,
+  "topics": [
+   "ppa-adoption",
+   "generation-tariff"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Tamil Nadu Power Distribution Corporation Ltd.",
+    "role": "petitioner"
+   }
+  ],
+  "issue": "Whether the Commission should approve the quantum of TNPDCL's proposed 25-year procurement of 700 MW / 2,800 MWh of Firm and Dispatchable Renewable Energy (FDRE) with Assured Peak Power for four hours (Solar + ESS) from SJVN Limited, at a discovered tariff of Rs 6.74/kWh plus SJVN's trading margin of Rs 0.07/kWh (Rs 6.81/kWh).",
+  "outcome": "The Commission approved the procurement of 700 MW / 2,800 MWh of Assured Peak Power with ESS from SJVN for 25 years. The approval covers only the quantum. Tariff adoption will be considered separately. TNPDCL must furnish a detailed merit-order analysis.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "series",
+    "title": "Projected 3rd-quartile evening peak deficit after adding the 700 MW SJVN block",
+    "items": [
+     {
+      "label": "FY 2028-29",
+      "basis": [
+       "p34.1",
+       "p34.4"
+      ],
+      "value": 1237
+     },
+     {
+      "label": "FY 2029-30",
+      "basis": [
+       "p34.1",
+       "p34.4"
+      ],
+      "value": 2867
+     },
+     {
+      "label": "FY 2030-31",
+      "basis": [
+       "p34.1",
+       "p34.4"
+      ],
+      "value": 3529
+     },
+     {
+      "label": "FY 2031-32",
+      "basis": [
+       "p34.1",
+       "p34.4"
+      ],
+      "value": 5536
+     },
+     {
+      "label": "FY 2032-33",
+      "basis": [
+       "p34.1",
+       "p34.4"
+      ],
+      "value": 6716
+     },
+     {
+      "label": "FY 2033-34",
+      "basis": [
+       "p34.1",
+       "p34.4"
+      ],
+      "value": 8145
+     },
+     {
+      "label": "FY 2034-35",
+      "basis": [
+       "p34.1",
+       "p34.4"
+      ],
+      "value": 9753
+     }
+    ],
+    "unit": "MW",
+    "note": "TNPDCL's projection (para 2.19). TNPDCL's later revised assessment puts the FY 2028-29 third-quartile deficit at 832 MW."
+   },
+   {
+    "type": "bars",
+    "title": "SJVN tariff and TNPDCL's peak-hour exchange purchase costs",
+    "items": [
+     {
+      "label": "Discovered tariff",
+      "basis": [
+       "p44.1"
+      ],
+      "value": 6.74,
+      "tag": "not adopted"
+     },
+     {
+      "label": "Tariff with SJVN trading margin",
+      "basis": [
+       "p44.1",
+       "p48.2"
+      ],
+      "value": 6.81,
+      "tag": "not adopted"
+     },
+     {
+      "label": "Exchange, peak hours, 2024-25",
+      "basis": [
+       "p41.3"
+      ],
+      "value": 8.17,
+      "tag": "petitioner's figure",
+      "context": true
+     },
+     {
+      "label": "Exchange, peak hours, Apr 2025–Feb 2026",
+      "basis": [
+       "p41.3"
+      ],
+      "value": 7.57,
+      "tag": "petitioner's figure",
+      "context": true
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "The Commission did not adopt the tariff; it will be examined separately. Exchange costs are TNPDCL's figures."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Tamil Nadu Power Distribution Corporation Ltd (TNPDCL) asked the Commission to approve the quantum of a 25-year procurement of 700 MW / 2,800 MWh of firm and dispatchable renewable energy with four hours of assured peak power (solar plus energy storage) from SJVN Limited. SJVN, acting as Renewable Energy Implementing Agency, discovered a composite tariff of Rs 6.74/kWh through an e-reverse auction under the Ministry of Power guidelines of 09.06.2023. With SJVN's trading margin of Rs 0.07/kWh, the total is Rs 6.81/kWh. TNPDCL cited a continuing evening peak deficit after its existing and planned tie-ups. It also relied on the 90% minimum monthly availability, its freedom to choose any four non-solar hours, and the supplier bearing the technology and cost risks. The Commission found that a substantial peak deficit is projected to remain even after adding the 700 MW. It therefore treated the procurement as a partial measure rather than a surplus one and approved the quantum only. The approval is not adoption of the Rs 6.81/kWh tariff, which will be examined separately. TNPDCL must furnish a detailed merit-order analysis and keep RPO/RCO accounting free of double counting.",
+  "headline": "TNERC approves 700 MW four-hour solar-plus-storage peak power from SJVN, but not its tariff",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "460ee606eef9e90a83dc9efbdf6ee3414f549ff2ff9ebc3e65c93b35fe655b2a",
+  "path": "/orders/gerc/2026/2682-2026-460ee6",
+  "commission": "gerc",
+  "doc_type": "order",
+  "title": "M/s. Jamnagar Renewables Two Pvt. Limited & Others v. GETCO",
+  "case_number": "Petition No. 2682/2026",
+  "date": "2026-12-21",
+  "source_url": "https://gercin.org/viewdocument/T3JkZXJzX2ZpbGVzXzU5NzlfMjEtMTItMjAyNl83NTgyMTc2",
+  "source_listing": false,
+  "pdf": "/pdf/460ee606eef9e90a.pdf",
+  "draft": true,
+  "topics": [
+   "open-access",
+   "green-energy-oa"
+  ],
+  "significance": 4,
+  "parties": [
+   {
+    "name": "M/s. Jamnagar Renewables Two Pvt. Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "Trinethra Wind and Hydro Power Pvt. Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "Renewable Trinethra Pvt. Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "Kutch Windfarm Development Pvt. Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "Continuum Trinethra Renewables Pvt. Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "CGE Hybrid Energy Pvt. Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "CGE Shree Digvijay Cement Green Energy Pvt. Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "Morjar Renewable Pvt. Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "Jamnagar Renewables One Pvt. Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "Gujarat Energy Transmission Corporation Limited",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether GETCO can insist on a revolving Letter of Credit as payment security for Medium-Term Open Access, when Regulation 17.9 of the GERC Green Energy Open Access Regulations, 2024 allows an irrevocable Revolving Letter of Credit or a Bank Guarantee. A second question was whether GETCO can refuse Bank Guarantees until the Commission approves its revised procedure.",
+  "outcome": "The Commission allowed the petition. It directed GETCO to accept a Bank Guarantee from the petitioners as valid payment security in place of a revolving Letter of Credit under Regulation 17.9, whether or not the revised procedure has been approved. GETCO may invoke the guarantee if payment is not made.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "flow",
+    "title": "Payment security for Long-Term and Medium-Term Green Energy Open Access under Reg 17.9",
+    "items": [
+     {
+      "label": "Signed transmission/wheeling agreement submitted",
+      "basis": [
+       "p3.6"
+      ],
+      "detail": "Consumer seeking Long-Term or Medium-Term Open Access must give payment security at this point"
+     },
+     {
+      "label": "Revolving LC or Bank Guarantee",
+      "basis": [
+       "p3.6",
+       "p22.1",
+       "p23.2"
+      ],
+      "detail": "Irrevocable revolving Letter of Credit or Bank Guarantee for two months of estimated charges; the consumer chooses which",
+      "otherwise": "No open access is granted"
+     },
+     {
+      "label": "No wait for GETCO procedure",
+      "basis": [
+       "p24.2",
+       "p27.9"
+      ],
+      "detail": "GETCO must accept a valid Bank Guarantee whether or not its revised procedure has been approved"
+     },
+     {
+      "label": "Security kept for the whole period",
+      "basis": [
+       "p3.6"
+      ],
+      "detail": "The LC or BG must stay available for the entire open access period",
+      "otherwise": "Open access is deemed cancelled"
+     },
+     {
+      "label": "Payment default",
+      "basis": [
+       "p27.12",
+       "p28.1"
+      ],
+      "detail": "The consumer must still pay on time; if it defaults, GETCO may invoke the Bank Guarantee"
+     }
+    ],
+    "note": "Regulation 17.9 as applied by GERC in this order"
+   },
+   {
+    "type": "timeline",
+    "title": "Bank Guarantee requests, GETCO draft procedure and GERC order",
+    "items": [
+     {
+      "label": "Petitioner No. 1 asks GETCO to accept a BG",
+      "basis": [
+       "p6.4"
+      ],
+      "start": "2025-09-12"
+     },
+     {
+      "label": "Petitioner No. 1 repeats its request",
+      "basis": [
+       "p6.5"
+      ],
+      "start": "2025-10-04"
+     },
+     {
+      "label": "GETCO submits draft procedure for approval",
+      "basis": [
+       "p12.9"
+      ],
+      "start": "2026-05-27"
+     },
+     {
+      "label": "GERC directs GETCO to invite public comments",
+      "basis": [
+       "p12.10"
+      ],
+      "start": "2026-06-29"
+     },
+     {
+      "label": "GETCO submits revised procedure",
+      "basis": [
+       "p15.9"
+      ],
+      "start": "2026-11-02"
+     },
+     {
+      "label": "Final hearing",
+      "basis": [
+       "p14.3"
+      ],
+      "start": "2026-11-03"
+     },
+     {
+      "label": "Order: GETCO must accept Bank Guarantees",
+      "basis": [
+       "p1.6",
+       "p27.11"
+      ],
+      "start": "2026-12-21"
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Nine renewable generating companies of the Continuum Green Energy Group asked GERC to direct GETCO, the State Transmission Utility, to accept a Bank Guarantee instead of a revolving Letter of Credit as payment security for Medium-Term Open Access. Regulation 17.9 of the GERC Green Energy Open Access Regulations, 2024 requires an irrevocable Revolving Letter of Credit or Bank Guarantee covering two months of estimated charges. According to the petitioners, GETCO had asked for a six-times revolving Letter of Credit. GETCO relied on Regulation 37 of the 2011 Intra-State Open Access Regulations. It also argued that the petition was infructuous because its draft procedure accepts Bank Guarantees once the Commission approves it. The Commission held that the word \"or\" in Regulation 17.9 gives the open access consumer a choice of instrument. It relied on the Supreme Court's judgment in PTC India v. CERC to hold that regulations bind regulated entities. It also held that approving a procedure is not a precondition for applying an existing regulation, and that the 2011 Regulations cannot restrict the alternative in the 2024 Regulations. It found the petition was not infructuous, allowed it and directed GETCO to accept Bank Guarantees from all the petitioners. The petitioners must still pay on time, and GETCO may invoke the guarantee if they default.",
+  "headline": "GETCO must accept bank guarantees as open access payment security, without waiting for procedure approval",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "074a84f990556246248fb25b70195ed90526d72c93206b2278e0f37c2052ed41",
+  "path": "/orders/rerc/2026/2413-2026-074a84",
+  "commission": "rerc",
+  "doc_type": "order",
+  "title": "M/s APM Industries Ltd",
+  "case_number": "Petition No. 2413/2026",
+  "date": "2026-12-18",
+  "source_url": "https://rerc.rajasthan.gov.in/rerc-user-files/office-orders",
+  "source_listing": true,
+  "pdf": "/pdf/074a84f990556246.pdf",
+  "draft": true,
+  "topics": [
+   "retail-tariff"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "M/s APM Industries Ltd.",
+    "role": "petitioner"
+   },
+   {
+    "name": "M/s Mahraja Shree Umaid Mills Ltd.",
+    "role": "petitioner"
+   },
+   {
+    "name": "M/s SBF Ispat Private Ltd.",
+    "role": "petitioner"
+   },
+   {
+    "name": "Jaipur Vidhyut Vitran Nigam Ltd (JVVNL)",
+    "role": "respondent"
+   },
+   {
+    "name": "Jodhpur Vidhyut Vitran Nigam Ltd.",
+    "role": "respondent"
+   }
+  ],
+  "issue": "How minimum energy charges for Large Industrial Power (HT-5) consumers must be computed under the Tariff Order dated 03.10.2025. In particular, whether the power factor incentive, voltage rebate and other rebates are deducted before net energy charges are compared with the minimum, and whether TOD surcharge is included in that comparison.",
+  "outcome": "The Commission upheld the Discoms' method: all applicable rebates, including the power factor rebate, are deducted before the comparison, and TOD surcharge is levied separately. It refused the requests to restore the earlier method and to order blanket refunds. Individual billing errors may be taken to the Consumer Grievance Redressal Forum.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "flow",
+    "title": "How the minimum energy charge is applied under the Commission's reading",
+    "items": [
+     {
+      "label": "Net energy charges after applicable rebates",
+      "basis": [
+       "p14.6",
+       "p15.1",
+       "p15.3"
+      ],
+      "detail": "All applicable rebates are given effect, including the power factor incentive, which is no longer applied after the minimum"
+     },
+     {
+      "label": "TOD surcharge kept out",
+      "basis": [
+       "p15.2"
+      ],
+      "detail": "The TOD rebate is counted. The TOD surcharge is not part of the computation and is levied separately on peak-hour consumption"
+     },
+     {
+      "label": "Compare with the prescribed minimum",
+      "basis": [
+       "p14.6",
+       "p11.5"
+      ],
+      "detail": "Effective energy charges are compared with the minimum energy charge of Rs 6.00/kWh under the Tariff Order dated 03.10.2025"
+     },
+     {
+      "label": "Shortfall recovered as capping charges",
+      "basis": [
+       "p14.6"
+      ],
+      "detail": "Where the charges fall below the minimum, the difference is recoverable as capping charges under the approved tariff"
+     },
+     {
+      "label": "Disputes over an individual bill",
+      "basis": [
+       "p15.4",
+       "p16.1"
+      ],
+      "detail": "A wrong rebate, an arithmetical error or wrong capping charges in a bill can be raised before the Consumer Grievance Redressal Forum"
+     }
+    ],
+    "note": "The Commission's view. It rejected the petitioners' method and their blanket refund claims."
+   },
+   {
+    "type": "bars",
+    "title": "Effective energy cost: Discom billing vs petitioners' method, against the minimum",
+    "items": [
+     {
+      "label": "APM Industries, Feb 2026: Discom billing",
+      "basis": [
+       "p3.3"
+      ],
+      "value": 5.85,
+      "tag": "Discom bill, as petitioner"
+     },
+     {
+      "label": "APM Industries, Feb 2026: petitioner's method",
+      "basis": [
+       "p4.2"
+      ],
+      "value": 6.24,
+      "tag": "petitioner's claim"
+     },
+     {
+      "label": "Umaid Mills, Oct 2025: Discom billing",
+      "basis": [
+       "p5.5"
+      ],
+      "value": 5.88,
+      "tag": "Discom bill, as petitioner"
+     },
+     {
+      "label": "Umaid Mills, Oct 2025: pre-Oct 2025 method",
+      "basis": [
+       "p5.8",
+       "p6.1"
+      ],
+      "value": 6.12,
+      "tag": "petitioner's claim"
+     },
+     {
+      "label": "Minimum energy charge",
+      "basis": [
+       "p3.3",
+       "p11.5"
+      ],
+      "value": 6.0,
+      "tag": "prescribed minimum",
+      "context": true
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "Per-unit figures as stated by the petitioners. The Commission upheld the Discoms' method."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Three industrial consumers supplied at 132 kV, APM Industries, Mahraja Shree Umaid Mills and SBF Ispat, challenged how the Jaipur and Jodhpur Discoms compute minimum energy charges under the Tariff Order dated 03.10.2025. That order raised the minimum energy charge from Rs 5.76/kWh to Rs 6.00/kWh. Up to September 2025, the power factor incentive was allowed after the minimum energy charge was levied. From 01.10.2025, the Discoms deducted it before comparing net energy charges with the minimum, and they left TOD surcharge out of the calculation. The petitioners said this led to capping charges they would not otherwise pay, and they asked for the earlier method and refunds. The Commission held that the minimum energy charge ensures that net energy charge recovery, after applicable rebates, does not fall below the prescribed level. Any shortfall is recoverable as capping charges. Earlier billing practice gives no vested right and cannot override the later tariff order, so including the power factor rebate is justified. TOD surcharge is leviable separately on peak-hour consumption and is not part of the calculation. The Commission refused the general reliefs and blanket refunds. Individual billing errors may be raised before the Consumer Grievance Redressal Forum.",
+  "headline": "Rajasthan Discoms may count power factor rebate in minimum energy charge; TOD surcharge stays separate",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "e8b8364b352bb21d9bca146762177d9f5ec5a1a267567f10aa381d23f811a059",
+  "path": "/orders/rerc/2026/2419-2026-e8b836",
+  "commission": "rerc",
+  "doc_type": "order",
+  "title": "M/s Mahraja Shree Umaid Mills Ltd.",
+  "case_number": "Petition No. 2419/2026",
+  "date": "2026-12-18",
+  "source_url": "https://rerc.rajasthan.gov.in/rerc-user-files/office-orders",
+  "source_listing": true,
+  "pdf": "/pdf/e8b8364b352bb21d.pdf",
+  "draft": true,
+  "topics": [
+   "retail-tariff"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "M/s APM Industries Ltd.",
+    "role": "petitioner"
+   },
+   {
+    "name": "M/s Mahraja Shree Umaid Mills Ltd.",
+    "role": "petitioner"
+   },
+   {
+    "name": "M/s SBF Ispat Private Ltd.",
+    "role": "petitioner"
+   },
+   {
+    "name": "Jaipur Vidhyut Vitran Nigam Ltd (JVVNL)",
+    "role": "respondent"
+   },
+   {
+    "name": "Jodhpur Vidhyut Vitran Nigam Ltd.",
+    "role": "respondent"
+   }
+  ],
+  "issue": "How minimum energy charges for Large Industrial Power (HT-5) consumers should be computed from 01.10.2025. The disputed points were how to treat the Voltage Rebate, Load Factor Rebate, TOD Rebate, TOD Surcharge and Power Factor rebate. The petitioners also asked for the earlier billing method to be restored and for the differential amounts to be refunded or adjusted.",
+  "outcome": "The Commission held that the net energy charges, after all applicable rebates including the Power Factor Incentive, are compared with the minimum energy charge, and that the TOD Surcharge is levied separately and not included. It rejected restoring the earlier method and blanket refunds. Individual billing grievances may be raised before the Consumer Grievance Redressal Forum, and the petitions were disposed of.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Effective energy cost by billing method, against the minimum energy charge",
+    "items": [
+     {
+      "label": "Minimum energy charge before Tariff Order of 03.10.2025",
+      "basis": [
+       "p2.11",
+       "p11.5"
+      ],
+      "value": 5.76,
+      "tag": "earlier minimum",
+      "context": true
+     },
+     {
+      "label": "Minimum energy charge under Tariff Order of 03.10.2025",
+      "basis": [
+       "p2.11",
+       "p11.5"
+      ],
+      "value": 6.0,
+      "tag": "prescribed minimum"
+     },
+     {
+      "label": "APM Industries, Feb 2026: Discom's method",
+      "basis": [
+       "p3.3"
+      ],
+      "value": 5.85,
+      "tag": "as stated by petitioner"
+     },
+     {
+      "label": "APM Industries, Feb 2026: petitioner's method",
+      "basis": [
+       "p4.2"
+      ],
+      "value": 6.24,
+      "tag": "petitioner's claim"
+     },
+     {
+      "label": "Umaid Mills, Oct 2025: Discom's method",
+      "basis": [
+       "p5.5"
+      ],
+      "value": 5.88,
+      "tag": "as stated by petitioner"
+     },
+     {
+      "label": "Umaid Mills, Oct 2025: pre-October 2025 method",
+      "basis": [
+       "p5.8",
+       "p6.1"
+      ],
+      "value": 6.12,
+      "tag": "petitioner's claim"
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "Bill figures are as the petitioners stated them. The Commission upheld the Discoms' method and did not check individual bills."
+   },
+   {
+    "type": "flow",
+    "title": "How minimum energy charges are applied under the Commission's reading",
+    "items": [
+     {
+      "label": "Net energy charges",
+      "basis": [
+       "p14.6",
+       "p15.1",
+       "p15.2"
+      ],
+      "detail": "Energy charges after all applicable rebates, including the admissible Power Factor rebate and the TOD rebate"
+     },
+     {
+      "label": "TOD surcharge kept out",
+      "basis": [
+       "p15.2"
+      ],
+      "detail": "TOD surcharge is not part of the computation; it is levied separately on consumption during peak hours"
+     },
+     {
+      "label": "Compare with the prescribed minimum",
+      "basis": [
+       "p14.6",
+       "p11.5"
+      ],
+      "detail": "Net energy charges are compared with the minimum energy charge (Rs 6.00/kWh under the Tariff Order of 03.10.2025)",
+      "otherwise": "At or above the minimum: no capping charges"
+     },
+     {
+      "label": "Shortfall recovered",
+      "basis": [
+       "p14.6"
+      ],
+      "detail": "If net charges fall below the minimum, the difference is recoverable as capping charges under the approved tariff"
+     },
+     {
+      "label": "Disputes over individual bills",
+      "basis": [
+       "p15.4",
+       "p16.1"
+      ],
+      "detail": "Rebate eligibility, arithmetical errors or wrong capping charges in a bill can go to the Consumer Grievance Redressal Forum"
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Three large industrial (HT-5) consumers supplied at 132 kV challenged how the Jaipur and Jodhpur Discoms computed minimum energy charges after the Tariff Order of 03.10.2025 raised the minimum energy charge from Rs 5.76/kWh to Rs 6.00/kWh. From 01.10.2025 the Discoms deducted the power factor incentive before comparing net energy charges with the minimum, and did not add the TOD surcharge. One petitioner also objected to deducting the voltage rebate. Two petitioners sought refunds of Rs 29,33,540 and Rs 84,37,523 for October 2025 to March 2026. The Commission held that minimum energy charges ensure that net energy charge recovery, after applicable rebates, does not fall below the prescribed level, and any shortfall is recoverable as capping charges. Earlier billing practice creates no vested right: once the approved tariff requires all applicable rebates to be considered, the power factor rebate cannot be excluded. The TOD surcharge is separately leviable on peak-hour consumption and is not part of the computation. The Commission rejected restoring the earlier method and blanket refunds. Individual billing errors can go to the Consumer Grievance Redressal Forum, and the order does not verify individual bills.",
+  "headline": "Discoms may count power factor incentive, not TOD surcharge, in minimum energy charges",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "1dcdf4bdde88d8441f96357bd061d4a6433aa0a0406c6b102d9366bba9e59202",
+  "path": "/orders/rerc/2026/2421-2026-1dcdf4",
+  "commission": "rerc",
+  "doc_type": "order",
+  "title": "M/s SBF Ispat Private Ltd.",
+  "case_number": "Petition No. 2421/2026",
+  "date": "2026-12-18",
+  "source_url": "https://rerc.rajasthan.gov.in/rerc-user-files/office-orders",
+  "source_listing": true,
+  "pdf": "/pdf/1dcdf4bdde88d844.pdf",
+  "draft": true,
+  "topics": [
+   "retail-tariff"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "M/s APM Industries Ltd.",
+    "role": "petitioner"
+   },
+   {
+    "name": "M/s Mahraja Shree Umaid Mills Ltd.",
+    "role": "petitioner"
+   },
+   {
+    "name": "M/s SBF Ispat Private Ltd.",
+    "role": "petitioner"
+   },
+   {
+    "name": "Jaipur Vidhyut Vitran Nigam Ltd (JVVNL)",
+    "role": "respondent"
+   },
+   {
+    "name": "Jodhpur Vidhyut Vitran Nigam Ltd.",
+    "role": "respondent"
+   }
+  ],
+  "issue": "How minimum energy charges for Large Industrial Power (HT-5) consumers are to be computed under the Tariff Order dated 03.10.2025: whether Power Factor Incentive, Voltage Rebate and other rebates are deducted before comparison with the prescribed minimum, and whether TOD Surcharge is included; and whether refunds are due for the method applied from 01.10.2025.",
+  "outcome": "The Commission held that net energy charges are compared with the minimum after all applicable rebates, including Power Factor Incentive, and that TOD Surcharge is separately leviable and not part of the computation. Restoration of the earlier method and blanket refunds were refused; individual billing grievances may go to the Consumer Grievance Redressal Forum. The petitions were disposed of.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Effective energy cost against the minimum energy charge, billed vs petitioners' method",
+    "items": [
+     {
+      "label": "Minimum energy charge (Tariff Order 03.10.2025)",
+      "basis": [
+       "p3.3",
+       "p11.5"
+      ],
+      "value": 6.0,
+      "tag": "prescribed minimum",
+      "context": true
+     },
+     {
+      "label": "APM Industries, Feb 2026, as billed",
+      "basis": [
+       "p3.3"
+      ],
+      "value": 5.85,
+      "tag": "billed (per petitioner)"
+     },
+     {
+      "label": "APM Industries, Feb 2026, petitioner's method",
+      "basis": [
+       "p4.2"
+      ],
+      "value": 6.24,
+      "tag": "petitioner's claim"
+     },
+     {
+      "label": "Umaid Mills, Oct 2025, as billed",
+      "basis": [
+       "p5.5"
+      ],
+      "value": 5.88,
+      "tag": "billed (per petitioner)"
+     },
+     {
+      "label": "Umaid Mills, Oct 2025, pre-Oct 2025 method",
+      "basis": [
+       "p5.8",
+       "p6.1"
+      ],
+      "value": 6.12,
+      "tag": "petitioner's claim"
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "Petitioners' figures. The Commission upheld the billed method: all rebates, including PF Incentive, deducted and TOD Surcharge left out."
+   },
+   {
+    "type": "flow",
+    "title": "How the minimum energy charge is applied, as held by the Commission",
+    "items": [
+     {
+      "label": "Work out effective energy charges",
+      "basis": [
+       "p14.6"
+      ],
+      "detail": "Energy charges are taken after giving effect to the applicable rebates."
+     },
+     {
+      "label": "Deduct all applicable rebates",
+      "basis": [
+       "p15.1",
+       "p15.2"
+      ],
+      "detail": "Power Factor Incentive is included, subject to its admissibility and correct calculation. The applicable TOD Rebate is considered."
+     },
+     {
+      "label": "Compare with the prescribed minimum",
+      "basis": [
+       "p14.6"
+      ],
+      "detail": "The net energy charges are compared with the minimum energy charge prescribed by the Commission."
+     },
+     {
+      "label": "Below the minimum: capping charges",
+      "basis": [
+       "p14.6"
+      ],
+      "detail": "The shortfall is recoverable as capping charges under the approved tariff. It is not a separate tariff set by the Discom."
+     },
+     {
+      "label": "TOD Surcharge levied separately",
+      "basis": [
+       "p15.2"
+      ],
+      "detail": "Not part of the computation. It is levied separately on consumption during designated peak hours."
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Three HT industrial consumers supplied at 132 kV, APM Industries, Mahraja Shree Umaid Mills and SBF Ispat, petitioned RERC over how the Jaipur and Jodhpur Discoms compute minimum energy charges under the Tariff Order dated 03.10.2025. From 01.10.2025 the Discoms deducted Power Factor Incentive, along with voltage, load factor, incremental and TOD rebates, before comparing net energy charges with the prescribed minimum, and did not add TOD Surcharge. Earlier the incentive was allowed after the minimum charge was levied. The petitioners sought a return to the earlier method and inclusion of TOD Surcharge in the calculation; Mahraja Shree Umaid Mills and SBF Ispat also sought refunds of Rs 29,33,540 and Rs 84,37,523 for October 2025 to March 2026. The Commission held that the minimum energy charge is compared with energy charges after all applicable rebates, so Power Factor Incentive is properly included, and earlier billing practice creates no vested right. TOD Surcharge is separately leviable on peak-hour consumption and is not part of the computation. The Discoms had not made an unauthorised change in tariff methodology. General restoration and blanket refunds were refused; individual billing errors may be raised before the Consumer Grievance Redressal Forum. The petitions were disposed of.",
+  "headline": "Rajasthan Discoms may deduct power factor incentive before applying minimum energy charges, RERC holds",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "025eb6d1bc7f6fe3751cacf0ccd9eafb66516c905b939b8401e076b01396fc57",
+  "path": "/orders/uperc/2026/2384-of-2026-025eb6",
+  "commission": "uperc",
+  "doc_type": "order",
+  "title": "2384 of 2026 - Prayagraj Power Generation Company Limited Vs UPPCL, MVVNL, PVVNL, PuVVNL, DVVNL & KESCO. -...",
+  "case_number": "Petition No. 2384 of 2026",
+  "date": "2026-12-18",
+  "source_url": "https://www.uperc.org/App_File/Pt-no-2384of2026PPGCL-18-12-2026-PDF12212026112259AM.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/025eb6d1bc7f6fe3.pdf",
+  "draft": true,
+  "topics": [
+   "generation-tariff"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Prayagraj Power Generation Company Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "Uttar Pradesh Power Corporation Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Madhyanchal Vidyut Vitran Nigam Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Paschimanchal Vidyut Vitran Nigam Ltd.",
+    "role": "respondent"
+   },
+   {
+    "name": "Poorvanchal Vidyut Vitran Nigam Ltd.",
+    "role": "respondent"
+   },
+   {
+    "name": "Dakshinachal Vidyut Vitran Nigam Ltd.",
+    "role": "respondent"
+   },
+   {
+    "name": "Kanpur Electricity Supply Company Limited",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether UPPCL could refuse consent to interconnecting PPGCL's FGD system after the 11.07.2025 MoEF&CC notification exempted Category C plants from SO2 standards, and whether the Commission should direct interconnection or treat the FGD as deemed commissioned for capitalisation under its order of 18.08.2021.",
+  "outcome": "The Commission permitted PPGCL to interconnect the FGD with Unit-1 only, solely to commission it and demonstrate performance, after which it must be disconnected. It declined deemed commissioning and approved no capital cost or demonstration cost.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "flow",
+    "title": "How the Commission dealt with the FGD interconnection dispute",
+    "items": [
+     {
+      "label": "FGD treated as a Change in Law",
+      "basis": [
+       "p3.8",
+       "p14.9"
+      ],
+      "detail": "Order of 18.08.2021 treated the MoEF&CC notifications as a Change in Law; UPPCL's appeal was dismissed by APTEL on 29.07.2024"
+     },
+     {
+      "label": "Capital cost needs demonstrated compliance",
+      "basis": [
+       "p14.9",
+       "p19.2",
+       "p19.3",
+       "p19.5"
+      ],
+      "detail": "Capital cost is approved only after installation, a prudence check and demonstrated compliance",
+      "otherwise": "Deemed commissioning without a demonstration is declined"
+     },
+     {
+      "label": "Beneficiaries consulted, no veto",
+      "basis": [
+       "p15.1",
+       "p15.5",
+       "p16.6"
+      ],
+      "detail": "Consultation means a meaningful exchange; it does not let UPPCL veto the process. The 2025 Notification does not undo the order"
+     },
+     {
+      "label": "Unit-1 interconnected in its annual overhaul",
+      "basis": [
+       "p19.5",
+       "p19.6"
+      ],
+      "detail": "Unit-1 only, during the December 2026 overhaul ending 24.12.2026, solely to commission it and demonstrate performance"
+     },
+     {
+      "label": "Demonstration before UPPCL and UPSLDC",
+      "basis": [
+       "p19.7",
+       "p20.1"
+      ],
+      "detail": "At least 3 days' notice; a joint signed report is filed within 30 days of completion"
+     },
+     {
+      "label": "Disconnected and blanked",
+      "basis": [
+       "p19.6",
+       "p20.2",
+       "p20.3"
+      ],
+      "detail": "Disconnection needs UPSLDC approval with three days' notice; no continuous operation without the Commission's leave"
+     },
+     {
+      "label": "Cost and Units 2-3 left for later",
+      "basis": [
+       "p20.4",
+       "p16.6",
+       "p18.3"
+      ],
+      "detail": "No capital or demonstration cost approved, including Rs 85.58 crore; prudence is for the tariff stage; Units 2 and 3 left open"
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "title": "Emission notifications, orders and the Unit-1 overhaul window",
+    "items": [
+     {
+      "label": "MoEF&CC emission norms notification",
+      "basis": [
+       "p3.6"
+      ],
+      "start": "2015-12-07"
+     },
+     {
+      "label": "UPERC order in Petition 1484 of 2019",
+      "basis": [
+       "p3.7"
+      ],
+      "start": "2021-08-18"
+     },
+     {
+      "label": "APTEL dismisses UPPCL's Appeal 370 of 2022",
+      "basis": [
+       "p3.8"
+      ],
+      "start": "2024-07-29"
+     },
+     {
+      "label": "Notification exempting Category C plants from SO2 norms",
+      "basis": [
+       "p8.4",
+       "p15.3"
+      ],
+      "start": "2025-07-11"
+     },
+     {
+      "label": "MoP letter leaving future course to stakeholders",
+      "basis": [
+       "p6.7",
+       "p8.4"
+      ],
+      "start": "2026-03-13"
+     },
+     {
+      "label": "Unit-1 annual overhaul (FGD connection window)",
+      "basis": [
+       "p9.2",
+       "p19.6"
+      ],
+      "start": "2026-11-22",
+      "end": "2026-12-24"
+     },
+     {
+      "label": "This order",
+      "basis": [
+       "p20.9"
+      ],
+      "start": "2026-12-18"
+     },
+     {
+      "label": "Stack-height compliance deadline for the exemption",
+      "basis": [
+       "p15.3",
+       "p8.4"
+      ],
+      "start": "2029-12-31"
+     }
+    ]
+   },
+   {
+    "type": "bars",
+    "title": "FGD cost figures put forward by PPGCL",
+    "items": [
+     {
+      "label": "Estimated FGD capital cost",
+      "basis": [
+       "p7.1",
+       "p3.10"
+      ],
+      "value": 1482,
+      "tag": "PPGCL estimate"
+     },
+     {
+      "label": "Spent incl. IDC up to 31.05.2026",
+      "basis": [
+       "p6.10",
+       "p13.4"
+      ],
+      "value": 1337,
+      "tag": "PPGCL figure"
+     },
+     {
+      "label": "Annual cost of operating the FGD",
+      "basis": [
+       "p7.2",
+       "p9.2",
+       "p16.9"
+      ],
+      "value": 358,
+      "tag": "PPGCL figure, per year"
+     },
+     {
+      "label": "Three-unit demonstration programme",
+      "basis": [
+       "p17.1",
+       "p20.4"
+      ],
+      "value": 85.58,
+      "tag": "PPGCL estimate, not approved"
+     }
+    ],
+    "unit": "Rs crore",
+    "note": "All are PPGCL's figures. The annual figure is a yearly cost; the others are one-off. The Commission approved no capital or demonstration cost."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Prayagraj Power Generation Company Ltd (PPGCL) sought directions to enforce UPERC's order of 18.08.2021. That order treated the MoEF&CC emission notifications as a Change in Law, but said FGD capital cost would be approved only after installation, a prudence check and demonstrated compliance, with interconnection synchronised with the annual overhaul after consulting beneficiaries. UPPCL refused consent, citing the 11.07.2025 notification exempting Category C plants from SO2 standards, an MoP letter leaving the future course to stakeholders, and an annual cost of about Rs 358 crore for keeping the FGD operational. The Commission held that consultation does not carry a veto and that the 2025 notification does not undo its order; its effect on prudence and allowability of cost is for the tariff stage. It permitted PPGCL to interconnect the FGD with Unit-1 only, during the December 2026 annual overhaul, solely to commission it and demonstrate performance before UPPCL and UPSLDC representatives, then disconnect it. It declined deemed commissioning, approved no capital or demonstration cost, including PPGCL's Rs 85.58 crore estimate, and left open whether the Unit-1 result applies to Units 2 and 3.",
+  "headline": "UPERC lets Prayagraj Power connect FGD on Unit-1 only to demonstrate performance; no cost approved",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "7eb079211585abe4a20584655f9153e4e79465f22751526e66547a9bd04f8df1",
+  "path": "/orders/aperc/2026/determination-of-power-purchase-rate-for-kuppam-resco-from-f-7eb079",
+  "commission": "aperc",
+  "doc_type": "order",
+  "title": "Determination of Power Purchase Rate for KUPPAM RESCO from FY 2020-21 to FY 2026-27",
+  "case_number": null,
+  "date": null,
+  "source_url": "https://aperc.gov.in/upload/1797421357_7455d52366c2221efac0.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/7eb079211585abe4.pdf",
+  "draft": true,
+  "topics": [
+   "arr-true-up",
+   "retail-tariff"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "The Kuppam Rural Electric Co-operative Society Ltd. (KRECS / Kuppam RESCO), Kuppam, Chittoor District",
+    "role": "applicant"
+   }
+  ],
+  "issue": "What Bulk Supply Tariff (power purchase rate) Kuppam RESCO must pay APSPDCL for FY2020-21 to FY2026-27, no rate having been determined after FY2019-20 while the RESCO's licence exemption for those years was pending.",
+  "outcome": "The Commission determined the Bulk Supply Tariff at Rs. 0.69, 0.62, 0.88, 0.84, 0.86, 1.10 and 1.10 per kWh for FY2020-21 to FY2026-27. These rates replace APSPDCL's provisional billing rates and the Rs. 0.40/kWh the RESCO had been paying; APSPDCL must revise its bills from April 2020, and the parties must reconcile the arrears within 30 days.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "series",
+    "title": "Bulk supply tariff determined for Kuppam RESCO, FY2020-21 to FY2026-27",
+    "items": [
+     {
+      "label": "FY2020-21",
+      "basis": [
+       "p11.17",
+       "p12.15"
+      ],
+      "value": 0.69
+     },
+     {
+      "label": "FY2021-22",
+      "basis": [
+       "p11.17",
+       "p12.15"
+      ],
+      "value": 0.62
+     },
+     {
+      "label": "FY2022-23",
+      "basis": [
+       "p11.17",
+       "p12.15"
+      ],
+      "value": 0.88
+     },
+     {
+      "label": "FY2023-24",
+      "basis": [
+       "p11.17",
+       "p12.15"
+      ],
+      "value": 0.84
+     },
+     {
+      "label": "FY2024-25",
+      "basis": [
+       "p11.17",
+       "p12.15"
+      ],
+      "value": 0.86
+     },
+     {
+      "label": "FY2025-26",
+      "basis": [
+       "p11.17",
+       "p12.15"
+      ],
+      "value": 1.1
+     },
+     {
+      "label": "FY2026-27",
+      "basis": [
+       "p11.17",
+       "p12.15"
+      ],
+      "value": 1.1
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "Determined by the Commission; the RESCO had been paying Rs 0.40/kWh, the FY2019-20 rate."
+   },
+   {
+    "type": "bars",
+    "title": "Rates for FY2022-23: paid, proposed, determined and provisionally billed",
+    "items": [
+     {
+      "label": "Paid by RESCO (FY2019-20 rate)",
+      "basis": [
+       "p3.12",
+       "p2.9"
+      ],
+      "value": 0.4,
+      "tag": "last approved rate",
+      "context": true
+     },
+     {
+      "label": "Proposed by RESCO",
+      "basis": [
+       "p12.15",
+       "p5.9"
+      ],
+      "value": 0.8,
+      "tag": "RESCO's claim",
+      "context": true
+     },
+     {
+      "label": "Determined by Commission",
+      "basis": [
+       "p12.15",
+       "p11.17"
+      ],
+      "value": 0.88,
+      "tag": "determined"
+     },
+     {
+      "label": "Billed provisionally by APSPDCL",
+      "basis": [
+       "p3.12",
+       "p12.14"
+      ],
+      "value": 6.87,
+      "tag": "provisional, superseded",
+      "context": true
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "Only the determined rate is the Commission's finding; the provisional rate is superseded."
+   },
+   {
+    "type": "series",
+    "title": "Bulk supply tariff proposed by Kuppam RESCO in its filings",
+    "items": [
+     {
+      "label": "FY2020-21",
+      "basis": [
+       "p12.15",
+       "p5.9"
+      ],
+      "value": 0.66
+     },
+     {
+      "label": "FY2021-22",
+      "basis": [
+       "p12.15",
+       "p5.9"
+      ],
+      "value": 0.59
+     },
+     {
+      "label": "FY2022-23",
+      "basis": [
+       "p12.15",
+       "p5.9"
+      ],
+      "value": 0.8
+     },
+     {
+      "label": "FY2023-24",
+      "basis": [
+       "p12.15",
+       "p5.9"
+      ],
+      "value": 0.55
+     },
+     {
+      "label": "FY2024-25",
+      "basis": [
+       "p12.15",
+       "p5.9"
+      ],
+      "value": 0.42
+     },
+     {
+      "label": "FY2025-26",
+      "basis": [
+       "p12.15",
+       "p5.9"
+      ],
+      "value": 0.39
+     },
+     {
+      "label": "FY2026-27",
+      "basis": [
+       "p12.15",
+       "p5.9"
+      ],
+      "value": 0.13
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "The RESCO's projection, not the Commission's finding; the Commission determined Rs 0.62 to 1.10/kWh."
+   },
+   {
+    "type": "flow",
+    "title": "How the bulk supply tariff is worked out for each year",
+    "items": [
+     {
+      "label": "Net ARR excluding power purchase",
+      "basis": [
+       "p7.3",
+       "p8.2"
+      ],
+      "detail": "Return on capital (taken as nil) plus approved expenditure, less non-tariff income and efficiency gains."
+     },
+     {
+      "label": "Revenue from sales",
+      "basis": [
+       "p7.3",
+       "p11.2"
+      ],
+      "detail": "Revenue from RESCO-area sales at the retail supply tariffs applicable to the DISCOMs, excluding electricity duty."
+     },
+     {
+      "label": "Power purchase quantity",
+      "basis": [
+       "p7.3",
+       "p10.7"
+      ],
+      "detail": "Approved sales grossed up at a 10.00% loss level, against the RESCO's 14.04%."
+     },
+     {
+      "label": "Surplus for power purchase",
+      "basis": [
+       "p7.3"
+      ],
+      "detail": "Revenue less the net ARR."
+     },
+     {
+      "label": "Bulk supply tariff",
+      "basis": [
+       "p7.3",
+       "p12.5"
+      ],
+      "detail": "Surplus divided by the approved power purchase quantity; applies to all energy drawn, including above the approved quantity."
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Kuppam RESCO, a rural electric co-operative exempted from holding a licence, buys all its power from APSPDCL. No purchase rate had been determined after FY2019-20 (Rs 0.40/kWh) because its exemption for later years was pending. The RESCO kept paying Rs 0.40/kWh, while APSPDCL billed provisional rates of up to Rs 6.87/kWh and reported arrears of Rs 957.55 crore. Following the method of its earlier RESCO orders, the Commission took the RESCO's tariff revenue, deducted its approved net revenue requirement excluding power purchase, and divided the surplus by the approved purchase quantity. It excluded electricity duty, FPPCA and true-up amounts, income tax and capital items from expenditure, took return on capital as nil, and grossed up sales at a 10.00% loss level against the RESCO's 14.04%. The resulting bulk supply tariff is Rs 0.69, 0.62, 0.88, 0.84, 0.86, 1.10 and 1.10 per kWh for FY2020-21 to FY2026-27. APSPDCL must revise bills from April 2020, not levy FPPCA on the RESCO's sales, and reverse subsidy credits of Rs 46.30 crore and Rs 294.37 crore. The parties must reconcile accounts within 30 days; arrears are payable in monthly instalments.",
+  "headline": "APERC sets Kuppam RESCO's power purchase rate at Rs 0.62–1.10/kWh for FY2020-21 to FY2026-27",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "eb545fca34165ae89fcef8176838f23ca18be0de295fc2a53aa213a2ed1b1ec1",
+  "path": "/orders/aperc/2026/36-of-2026-eb545f",
+  "commission": "aperc",
+  "doc_type": "order",
+  "title": "Order in OP No 36 of 2026 in the matter of seeking approval of payment of Fuel Cost Adjustment (FCA) of the...",
+  "case_number": "OP No 36 of 2026",
+  "date": null,
+  "source_url": "https://aperc.gov.in/upload/1797518718_eb76409db9bbe8fb5aed.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/eb545fca34165ae8.pdf",
+  "draft": true,
+  "topics": [
+   "generation-tariff",
+   "arr-true-up"
+  ],
+  "significance": 4,
+  "parties": [
+   {
+    "name": "Andhra Pradesh Power Generation Corporation Limited (APGENCO)",
+    "role": "petitioner"
+   },
+   {
+    "name": "Southern Power Distribution Company of Andhra Pradesh Ltd. (APSPDCL)",
+    "role": "respondent"
+   },
+   {
+    "name": "Eastern Power Distribution Company of Andhra Pradesh Ltd. (APEPDCL)",
+    "role": "respondent"
+   },
+   {
+    "name": "Andhra Pradesh Central Power Distribution Corporation Ltd. (APCPDCL)",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether APGENCO may recover Rs. 193.94 crores of Fuel Cost Adjustment above the ceiling prices fixed in the MYT Orders for its thermal stations for FY 2024-25, and whether the Rs. 48.82 crores deducted by the APDISCOMs from the variable charges of Dr. NTTPS Stage-V on account of low plant availability must be paid.",
+  "outcome": "The Commission approved a total net amount of Rs. 193.94 crores: Rs. 189.64 crores of FCA above the ceiling price for six stations and Rs. 4.30 crores as the balance of actual normative variable charges of Dr. NTTPS Stage-V. It held the availability-linked deduction unsustainable but disallowed Rs. 44.52 crores claimed up to the Stage-V ceiling price. The APDISCOMs must pay the balance within 30 days, and the Commission issued directions for future FCA claims.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Amount approved by station for FY 2024-25",
+    "items": [
+     {
+      "label": "Dr. NTTPS Stages I–III",
+      "basis": [
+       "p13.7"
+      ],
+      "value": 8.95,
+      "tag": "FCA excess approved"
+     },
+     {
+      "label": "Dr. NTTPS Stage-IV",
+      "basis": [
+       "p13.7"
+      ],
+      "value": 2.43,
+      "tag": "FCA excess approved"
+     },
+     {
+      "label": "Dr. MVR RTPP Stage-I",
+      "basis": [
+       "p13.7"
+      ],
+      "value": 44.73,
+      "tag": "FCA excess approved"
+     },
+     {
+      "label": "Dr. MVR RTPP Stage-II",
+      "basis": [
+       "p13.7"
+      ],
+      "value": 50.3,
+      "tag": "FCA excess approved"
+     },
+     {
+      "label": "Dr. MVR RTPP Stage-III",
+      "basis": [
+       "p13.7"
+      ],
+      "value": 24.14,
+      "tag": "FCA excess approved"
+     },
+     {
+      "label": "Dr. MVR RTPP Stage-IV",
+      "basis": [
+       "p13.7"
+      ],
+      "value": 59.09,
+      "tag": "FCA excess approved"
+     },
+     {
+      "label": "Dr. NTTPS Stage-V",
+      "basis": [
+       "p14.6",
+       "p15.1"
+      ],
+      "value": 4.3,
+      "tag": "balance variable charges"
+     }
+    ],
+    "unit": "Rs. crores",
+    "note": "Six stations: FCA excess over the ceiling price. Stage-V: balance of actual normative variable charges, not an excess over its ceiling."
+   },
+   {
+    "type": "bars",
+    "title": "Dr. NTTPS Stage-V: deduction claimed back, amount payable and amount disallowed",
+    "items": [
+     {
+      "label": "Availability-linked deduction APGENCO sought",
+      "basis": [
+       "p6.6",
+       "p14.6"
+      ],
+      "value": 48.82,
+      "tag": "petitioner's claim",
+      "context": true
+     },
+     {
+      "label": "Net balance payable",
+      "basis": [
+       "p14.6"
+      ],
+      "value": 4.3,
+      "tag": "allowed"
+     },
+     {
+      "label": "Unused ceiling margin",
+      "basis": [
+       "p14.4",
+       "p14.6"
+      ],
+      "value": 44.52,
+      "tag": "disallowed"
+     }
+    ],
+    "unit": "Rs. crores",
+    "note": "The deduction was computed against the ceiling rate; the Commission allowed only actual normative variable charges."
+   },
+   {
+    "type": "timeline",
+    "title": "Key dates: APTEL judgment, order and Stage-V balance works",
+    "items": [
+     {
+      "label": "APTEL judgment on availability-linked deductions",
+      "basis": [
+       "p13.6"
+      ],
+      "start": "2026-07-03"
+     },
+     {
+      "label": "Public hearing",
+      "basis": [
+       "p9.4"
+      ],
+      "start": "2026-12-03"
+     },
+     {
+      "label": "Order issued",
+      "basis": [
+       "p1.2"
+      ],
+      "start": "2026-12-17"
+     },
+     {
+      "label": "Cut-off for Stage-V balance capital works",
+      "basis": [
+       "p16.8"
+      ],
+      "start": "2026-12-20"
+     },
+     {
+      "label": "Status report on Stage-V balance works due",
+      "basis": [
+       "p16.8",
+       "p17.1"
+      ],
+      "start": "2027-01-15"
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "APGENCO sought approval to recover Rs. 193.94 crores of fuel cost adjustment (FCA) above the ceiling prices set in the multi-year tariff orders for its thermal stations for FY 2024-25, and payment of Rs. 48.82 crores that the distribution companies had deducted from the variable charges of Dr. NTTPS Stage-V because availability was 49.98% against the 85% norm. The distribution companies asked that recovery be limited to the ceiling price. The Commission held that the ceiling is a threshold for scrutiny, not a bar on recovery. It noted that APGENCO limited the claim to approved operating norms and absorbed Rs. 373.06 crores of operational deviations, and it accepted washed coal use, Rail-Sea-Rail freight, coal grade slippage and oil price increases as justified or beyond APGENCO's control. It approved Rs. 189.64 crores for six stations. For Stage-V, following an APTEL judgment dated 03.07.2026, it held that no availability-linked deduction from variable charges is sustainable, but allowed only actual normative variable charges, leaving Rs. 4.30 crores payable and disallowing Rs. 44.52 crores. The distribution companies must pay the balance within 30 days. It also issued directions on documentation, credit-note recovery and the Unit-8 rotor failure.",
+  "headline": "APERC allows APGENCO Rs 193.94 crore fuel cost above ceiling prices for FY 2024-25",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "7ac76aa0d0014e925f8e835f094d4cc11c2a67866cc63d9471a7ee9082bc3ac9",
+  "path": "/orders/derc/2026/54-2026-7ac76a",
+  "commission": "derc",
+  "doc_type": "order",
+  "title": "Petition under Section 86(1)(b) and 86(1)(e) of the Electricity Act, 2003 seeking in-principle approval of...",
+  "case_number": "Petition No. 54/2026",
+  "date": "2026-12-19",
+  "source_url": "https://www.derc.gov.in/sites/default/files/Final%20Order%20%20in%20Petition%20No.%2054_2026.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/7ac76aa0d0014e92.pdf",
+  "draft": true,
+  "topics": [
+   "ppa-adoption",
+   "generation-tariff"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "BSES Rajdhani Power Ltd.",
+    "role": "petitioner"
+   }
+  ],
+  "issue": "Whether to grant BSES Rajdhani Power Ltd. in-principle approval to procure complementary (seasonal) renewable power, for April to September each year, from a solar park to be developed by Rewa Ultra Mega Solar Limited in Madhya Pradesh, for up to 350 MW of solar power with 1400 MWh of battery storage at a tariff to be discovered through competitive bidding.",
+  "outcome": "The Commission accorded in-principle approval for procurement of up to 350 MW/1400 MWh of real-time solar power with four hours of peak supply through storage, for April to September each year, at a tariff to be discovered through competitive bidding under Ministry of Power guidelines. It directed that the tariff charged to BRPL vis-à-vis MPPMCL be on an equitable basis and that separate petitions be filed for approval of the Power Purchase Agreement.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Peak demand in Delhi and Madhya Pradesh, high season against low season",
+    "items": [
+     {
+      "label": "Delhi summer peak (June)",
+      "basis": [
+       "p4.2",
+       "p4.6"
+      ],
+      "value": 8635,
+      "tag": "FY 2024-25"
+     },
+     {
+      "label": "Delhi winter low (November)",
+      "basis": [
+       "p4.3",
+       "p4.7"
+      ],
+      "value": 4201,
+      "tag": "FY 2024-25"
+     },
+     {
+      "label": "Madhya Pradesh winter peak (December)",
+      "basis": [
+       "p4.5",
+       "p4.8"
+      ],
+      "value": 18906,
+      "tag": "FY 2024-25"
+     },
+     {
+      "label": "Madhya Pradesh summer low (August)",
+      "basis": [
+       "p4.6",
+       "p4.9"
+      ],
+      "value": 11619,
+      "tag": "FY 2024-25"
+     },
+     {
+      "label": "Delhi summer peak (June)",
+      "basis": [
+       "p4.2",
+       "p4.9"
+      ],
+      "value": 8401,
+      "tag": "FY 2025-26"
+     },
+     {
+      "label": "Delhi winter low (November)",
+      "basis": [
+       "p4.3",
+       "p4.10"
+      ],
+      "value": 4393,
+      "tag": "FY 2025-26"
+     },
+     {
+      "label": "Madhya Pradesh winter peak (January)",
+      "basis": [
+       "p4.5",
+       "p4.11"
+      ],
+      "value": 19826,
+      "tag": "FY 2025-26"
+     },
+     {
+      "label": "Madhya Pradesh summer low (June)",
+      "basis": [
+       "p4.6",
+       "p4.12"
+      ],
+      "value": 12771,
+      "tag": "FY 2025-26"
+     }
+    ],
+    "unit": "MW",
+    "note": "Generation Adequacy Plan month-wise peak demand (solar hours), as submitted by the Petitioner. FY 2025-26 is till 31.01.2026."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "BSES Rajdhani Power Ltd. (BRPL) asked the Delhi commission for in-principle approval to buy seasonal renewable power from a solar park to be developed by Rewa Ultra Mega Solar Limited in Madhya Pradesh. Under the Madhya Pradesh government's proposal of 16.04.2026, the project would supply Delhi from April to September and Madhya Pradesh from October to March. The Commission observed that, based on the CEA's National Generation Adequacy Plan, demand in the two states was negatively correlated in FY 2024-25 and FY 2025-26, with Delhi peaking in summer and Madhya Pradesh in winter. It noted that the CEA's Resource Adequacy Study requires BRPL to tie up 350 MW of solar plus storage capacity, and that the purchase would help BRPL meet its obligations under the DERC RPO Regulations, 2025. By order dated 19.12.2026 it granted in-principle approval for up to 350 MW/1400 MWh of real-time solar power with four hours of peak supply through storage, at a tariff to be discovered through competitive bidding under Ministry of Power guidelines. No trading margin is to be charged, the tariff for BRPL vis-à-vis MPPMCL must be on an equitable basis, and separate petitions for approval of the power purchase agreement must be filed.",
+  "headline": "Delhi regulator gives in-principle nod for BRPL's seasonal 350 MW solar-plus-storage power from Madhya Pradesh",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "57f4943ace170366e3f38f17cec3e56fa5872ba6192243df5acd1dfaa193081f",
+  "path": "/orders/derc/2026/55-2026-57f494",
+  "commission": "derc",
+  "doc_type": "order",
+  "title": "Petition under Section 63 and 86(1)(b) of the Electricity Act, 2003 for approval of procurement of Power on...",
+  "case_number": "Petition No. 55/2026",
+  "date": "2026-12-17",
+  "source_url": "https://www.derc.gov.in/sites/default/files/Final%20Order%20%20in%20Petition%20No.%2055_2026.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/57f4943ace170366.pdf",
+  "draft": true,
+  "topics": [
+   "ppa-adoption",
+   "power-market"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Tata Power Delhi Distribution Ltd.",
+    "role": "petitioner"
+   }
+  ],
+  "issue": "Whether to approve Tata Power Delhi Distribution Ltd.'s (TPDDL) short-term procurement of round-the-clock power for the summer of 2027 through tariff based competitive bidding under the Ministry of Power's Short Term Guidelines, adopt the tariff discovered in the e-reverse auction, and approve the draft Power Purchase Agreement.",
+  "outcome": "The Commission approved procurement of a total of 808 MU of short-term RTC power at a weighted average rate of Rs. 9.31/kWh from the successful bidders for the quantum in Table No. 3, from 16 May 2027 to 30 September 2027, and approved the draft PPA. If the arrangement fails, any additional liability for this quantum will not be passed through in the True-up of FY 2027-28, and surplus power must first be offered to other Delhi DISCOMs under the Inter DISCOM Transfer mechanism.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Weighted average RTC rates: TPDDL tender and other utilities' recent short-term tenders",
+    "items": [
+     {
+      "label": "TPDDL Tender-2 (27.11.2026)",
+      "basis": [
+       "p10.30"
+      ],
+      "value": 9.11,
+      "tag": "TPDDL discovered"
+     },
+     {
+      "label": "BSES RA/70 (15.10.2026)",
+      "basis": [
+       "p10.30"
+      ],
+      "value": 8.78,
+      "tag": "other utility",
+      "context": true
+     },
+     {
+      "label": "Gujarat RA/86 (28.10.2026)",
+      "basis": [
+       "p10.30"
+      ],
+      "value": 10.16,
+      "tag": "other utility",
+      "context": true
+     },
+     {
+      "label": "NPCL RA/98 (16.11.2026)",
+      "basis": [
+       "p10.30"
+      ],
+      "value": 10.23,
+      "tag": "other utility",
+      "context": true
+     },
+     {
+      "label": "Tamil Nadu RA/95 (13.11.2026)",
+      "basis": [
+       "p10.30"
+      ],
+      "value": 13.47,
+      "tag": "other utility",
+      "context": true
+     },
+     {
+      "label": "UPPCL RA/96 (25.11.2026)",
+      "basis": [
+       "p10.30"
+      ],
+      "value": 11.04,
+      "tag": "other utility",
+      "context": true
+     },
+     {
+      "label": "NPCL RA/120 (07.12.2026)",
+      "basis": [
+       "p10.30"
+      ],
+      "value": 9.68,
+      "tag": "other utility",
+      "context": true
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "Comparison supplied by TPDDL (Table 5). TPDDL's 9.11 is the rate before two bidders dropped out; the Commission approved 9.31."
+   },
+   {
+    "type": "bars",
+    "title": "RTC quantum by month: originally sought and remaining after TPTCL and PTC dropped out",
+    "items": [
+     {
+      "label": "June 2027: original",
+      "basis": [
+       "p9.10",
+       "p6.8"
+      ],
+      "value": 715,
+      "tag": "originally sought",
+      "context": true
+     },
+     {
+      "label": "June 2027: remaining",
+      "basis": [
+       "p9.12",
+       "p11.4"
+      ],
+      "value": 532,
+      "tag": "approved"
+     },
+     {
+      "label": "July 2027: original",
+      "basis": [
+       "p9.10",
+       "p6.8"
+      ],
+      "value": 550,
+      "tag": "originally sought",
+      "context": true
+     },
+     {
+      "label": "July 2027: remaining",
+      "basis": [
+       "p9.12",
+       "p11.4"
+      ],
+      "value": 367,
+      "tag": "approved"
+     },
+     {
+      "label": "August 2027: original",
+      "basis": [
+       "p9.10",
+       "p6.8"
+      ],
+      "value": 258,
+      "tag": "originally sought",
+      "context": true
+     },
+     {
+      "label": "August 2027: remaining",
+      "basis": [
+       "p9.12",
+       "p11.4"
+      ],
+      "value": 75,
+      "tag": "approved"
+     },
+     {
+      "label": "September 2027: original",
+      "basis": [
+       "p9.10",
+       "p6.8"
+      ],
+      "value": 301,
+      "tag": "originally sought",
+      "context": true
+     },
+     {
+      "label": "September 2027: remaining",
+      "basis": [
+       "p9.12",
+       "p11.4"
+      ],
+      "value": 118,
+      "tag": "approved"
+     }
+    ],
+    "unit": "MW",
+    "note": "Remaining quantum is what the Commission approved (Table 3). The gap is 183 MW in each month. Second fortnight of May is 30 MW in both."
+   },
+   {
+    "type": "bars",
+    "title": "Approved rate against the alternatives TPDDL cited",
+    "items": [
+     {
+      "label": "Average before two bidders dropped out",
+      "basis": [
+       "p9.1"
+      ],
+      "value": 9.11,
+      "tag": "before",
+      "context": true
+     },
+     {
+      "label": "Approved weighted average rate",
+      "basis": [
+       "p11.4"
+      ],
+      "value": 9.31,
+      "tag": "approved"
+     },
+     {
+      "label": "Power exchange price ceiling (CERC)",
+      "basis": [
+       "p10.26",
+       "p11.1"
+      ],
+      "value": 10,
+      "tag": "ceiling",
+      "context": true
+     },
+     {
+      "label": "Bawana CCPP incremental rate",
+      "basis": [
+       "p10.27"
+      ],
+      "value": 19.928,
+      "tag": "petitioner's statement",
+      "context": true
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "The Bawana rate and the limits of buying on the exchange at the ceiling are TPDDL's statements, noted by the Commission."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "TPDDL sought approval to buy short-term round-the-clock (RTC) power for summer 2027 through competitive bidding under the Ministry of Power's Short Term Guidelines, adoption of the discovered tariff and approval of its draft PPA. It had proposed about 1,344 MU at a weighted average of Rs. 9.11 per unit. Of eight bidders issued Letters of Award, six accepted in full. Tata Power Trading Company and PTC India accepted only for August and September 2027; TPDDL refused the partial acceptance, leaving a gap of 183 MW RTC in each month from June to September 2027 and raising the average cost to Rs. 9.31/kWh. The Commission compared the rates with recent short-term tenders of other utilities and observed that the discovered RTC tariff is market aligned and competitive. It noted TPDDL's statements that power exchanges may not clear the full quantum even at the Rs. 10 per unit ceiling and that Bawana CCPP power costs around Rs. 19.928 per unit. It approved 808 MU at Rs. 9.31/kWh from 16 May to 30 September 2027 and the draft PPA. TPDDL must align scheduling with actual demand, bear any additional liability if the arrangement fails, and first offer surplus power to other Delhi DISCOMs.",
+  "headline": "DERC approves Tata Power Delhi's 808 MU summer 2027 power purchase at Rs 9.31/kWh",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "1c76002277ffbe8a0cbd062f1b81a62910a37467aca968a7264c3499ced2b454",
+  "path": "/orders/derc/2026/56-2026-1c7600",
+  "commission": "derc",
+  "doc_type": "order",
+  "title": "Petition under Section 86(1)(b) and 86(1)(e) of the Electricity Act, 2003 seeking in-principle approval of...",
+  "case_number": "Petition No. 56/2026",
+  "date": "2026-12-19",
+  "source_url": "https://www.derc.gov.in/sites/default/files/Final%20Order%20%20in%20Petition%20No.%2056_2026.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/1c76002277ffbe8a.pdf",
+  "draft": true,
+  "topics": [
+   "ppa-adoption"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "BSES Yamuna Power Ltd.",
+    "role": "petitioner"
+   }
+  ],
+  "issue": "Whether to grant BSES Yamuna Power Ltd. in-principle approval to procure complementary (seasonal) renewable power for April to September each year, up to 150 MW of solar with 600 MWh of battery storage, from a solar park to be developed by Rewa Ultra Mega Solar Limited in Madhya Pradesh, at a tariff to be discovered through competitive bidding.",
+  "outcome": "The Commission accorded in-principle approval for procurement of up to 150 MW/600 MWh of real-time solar power with four hours' peak supply through storage for April to September each year, at a tariff to be discovered through competitive bidding under Ministry of Power guidelines. It directed that the tariff charged to BYPL vis-à-vis MPPMCL be on an equitable basis and that separate petitions be filed for approval of the PPA.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Peak demand in solar hours, Delhi and Madhya Pradesh, FY 2024-25",
+    "items": [
+     {
+      "label": "Delhi – summer peak (June)",
+      "basis": [
+       "p4.2",
+       "p4.6"
+      ],
+      "value": 8635
+     },
+     {
+      "label": "Delhi – winter low (November)",
+      "basis": [
+       "p4.3",
+       "p4.7"
+      ],
+      "value": 4201
+     },
+     {
+      "label": "Madhya Pradesh – winter peak (December)",
+      "basis": [
+       "p4.5",
+       "p4.8"
+      ],
+      "value": 18906
+     },
+     {
+      "label": "Madhya Pradesh – summer low (August)",
+      "basis": [
+       "p4.6",
+       "p4.9"
+      ],
+      "value": 11619
+     }
+    ],
+    "unit": "MW",
+    "note": "Month-wise peak demand from the CEA Generation Adequacy Plan, as submitted by the Petitioner."
+   },
+   {
+    "type": "bars",
+    "title": "BYPL solar capacity: already approved, further need claimed, and now approved",
+    "items": [
+     {
+      "label": "Solar+BESS approved in Petition No. 26/2025",
+      "basis": [
+       "p4.17",
+       "p5.1"
+      ],
+      "value": 500,
+      "tag": "already approved",
+      "context": true
+     },
+     {
+      "label": "Additional solar identified in BYPL's study",
+      "basis": [
+       "p5.1"
+      ],
+      "value": 747,
+      "tag": "petitioner's claim"
+     },
+     {
+      "label": "In-principle approval in this order (up to)",
+      "basis": [
+       "p5.3"
+      ],
+      "value": 150,
+      "tag": "approved in principle"
+     }
+    ],
+    "unit": "MW",
+    "note": "747 MW is from BYPL's Resource Adequacy Study, for FY 2029-30 to FY 2035-36; the approval is for up to 150 MW with 600 MWh storage."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "BSES Yamuna Power Ltd. (BYPL) sought in-principle approval to buy seasonal renewable power from a solar park to be developed by Rewa Ultra Mega Solar Limited in Madhya Pradesh. Under the Madhya Pradesh government's proposal, the project would supply Delhi from April to September and Madhya Pradesh from October to March. The Commission observed, from the CEA's National Generation Adequacy Plan, that the two States' demand is complementary: Delhi peaks in summer, Madhya Pradesh in winter. It noted that BYPL's 500 MW Solar+BESS requirement up to FY 2028-29 was already approved in Petition No. 26/2025 and sought justification. BYPL said its Resource Adequacy Study identifies a further 747 MW of solar and 321 MW / 1,287 MWh of storage in later years, and that procurement involves lead time. The Commission granted in-principle approval for up to 150 MW/600 MWh of real-time solar power with four hours' peak supply through storage, at a tariff to be discovered through competitive bidding under Ministry of Power guidelines. No trading margin will be charged, the tariff for BYPL and MPPMCL must be on an equitable basis, and separate petitions for PPA approval must be filed.",
+  "headline": "Delhi regulator gives BYPL in-principle nod for 150 MW/600 MWh seasonal solar-plus-storage from Madhya Pradesh",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "75bfc63cb81ab6ffa671e5f85522230de66a8252762435c1150d48b437973323",
+  "path": "/orders/derc/2026/76-2025-75bfc6",
+  "commission": "derc",
+  "doc_type": "order",
+  "title": "Petition u/S 62 read with Section 86(1)(b) of the Electricity Act, 2003, seeking determination of project s...",
+  "case_number": "Petition No. 76/2025",
+  "date": "2026-12-19",
+  "source_url": "https://www.derc.gov.in/sites/default/files/Final%20Order%20in%20Order%2076_2025_16.12.2026%20EDT.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/75bfc63cb81ab6ff.pdf",
+  "draft": true,
+  "topics": [
+   "generation-tariff",
+   "ppa-adoption"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Tehkhand Waste to Electricity Project Ltd.",
+    "role": "petitioner"
+   },
+   {
+    "name": "BSES Rajdhani Power Ltd. & Ors.",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether, and at what level, the Commission should determine a project-specific tariff under Section 62 of the Electricity Act, 2003 for the 18 MW expansion of the petitioner's 25 MW waste-to-energy plant at Tehkhand, Okhla, and how the power from it should be allocated among Delhi's distribution licensees.",
+  "outcome": "The Commission provisionally allowed a levelized tariff of Rs. 7.39/kWh for the 18 MW expansion, as an interim tariff to be trued up on audited actual cost in a final tariff petition after commissioning. It held MES's request for non-allocation not tenable, set out a proposed allocation of the 18 MW based on five-year average energy drawal, and directed the parties to submit a negotiated PPA within three months.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Tariff sought, tariff provisionally allowed and reference tariffs",
+    "items": [
+     {
+      "label": "Petitioner's original claim",
+      "basis": [
+       "p47.4",
+       "p2.2"
+      ],
+      "value": 10.31,
+      "tag": "petitioner's claim"
+     },
+     {
+      "label": "Petitioner's revised proposal",
+      "basis": [
+       "p47.11",
+       "p42.2"
+      ],
+      "value": 9.24,
+      "tag": "petitioner's claim"
+     },
+     {
+      "label": "Provisional tariff allowed, 18 MW expansion",
+      "basis": [
+       "p48.4",
+       "p48.6"
+      ],
+      "value": 7.39,
+      "tag": "allowed (provisional)"
+     },
+     {
+      "label": "Ghazipur plant, adopted after bidding",
+      "basis": [
+       "p48.2",
+       "p48.3"
+      ],
+      "value": 7.39,
+      "tag": "adopted, other plant",
+      "context": true
+     },
+     {
+      "label": "Tariff adopted under Section 63, order of 28.12.2017",
+      "basis": [
+       "p47.8"
+      ],
+      "value": 5.129,
+      "tag": "adopted earlier",
+      "context": true
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "The Rs 7.39 tariff is provisional and interim; the final tariff will be set after commissioning and trued up on audited cost."
+   },
+   {
+    "type": "bars",
+    "title": "Proposed allocation of the 18 MW among Delhi's distribution licensees",
+    "items": [
+     {
+      "label": "BRPL",
+      "basis": [
+       "p49.13"
+      ],
+      "value": 7.68
+     },
+     {
+      "label": "TPDDL",
+      "basis": [
+       "p49.13"
+      ],
+      "value": 5.57
+     },
+     {
+      "label": "BYPL",
+      "basis": [
+       "p49.13"
+      ],
+      "value": 3.92
+     },
+     {
+      "label": "NDMC",
+      "basis": [
+       "p49.13"
+      ],
+      "value": 0.7
+     },
+     {
+      "label": "MES",
+      "basis": [
+       "p49.13",
+       "p49.2"
+      ],
+      "value": 0.13
+     }
+    ],
+    "unit": "MW",
+    "note": "Proposed by the Commission on average energy drawal for FY 2021-22 to FY 2025-26; the parties are to negotiate the PPA."
+   },
+   {
+    "type": "flow",
+    "title": "From provisional tariff to final tariff for the 18 MW expansion",
+    "items": [
+     {
+      "label": "Provisional tariff allowed",
+      "basis": [
+       "p48.4"
+      ],
+      "detail": "Levelized Rs 7.39/kWh, aligned with the Ghazipur tariff, as audited expenditure and detailed figures are not yet available."
+     },
+     {
+      "label": "Interim purpose",
+      "basis": [
+       "p48.5"
+      ],
+      "detail": "The provisional tariff is purely interim, to enable financial closure and timely execution of the project."
+     },
+     {
+      "label": "Negotiated PPA",
+      "basis": [
+       "p49.10"
+      ],
+      "detail": "Parties negotiate the PPA terms and submit the negotiated PPA within three months from the date of issuance of the order."
+     },
+     {
+      "label": "Viability gap funding",
+      "basis": [
+       "p48.5"
+      ],
+      "detail": "The petitioner and MCD must actively pursue VGF or any grant or financial assistance to reduce the tariff."
+     },
+     {
+      "label": "Final tariff petition",
+      "basis": [
+       "p48.5"
+      ],
+      "detail": "After commissioning, the petitioner files a comprehensive petition for determination of the final tariff."
+     },
+     {
+      "label": "True-up",
+      "basis": [
+       "p48.5"
+      ],
+      "detail": "The final tariff is trued up on the audited actual cost incurred on the project and the applicable regulations."
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 1,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Tehkhand Waste to Electricity Project Ltd asked the Commission to set a project-specific tariff under Section 62 for an 18 MW expansion of its 25 MW waste-to-energy plant at Tehkhand, Okhla, and to allocate the power among Delhi's distribution licensees. It sought a levelized tariff of Rs 10.31/kWh, revised to Rs 9.24/kWh after stakeholder meetings convened by MCD. BRPL, BYPL and TPDDL objected to the tariff level, the capital cost and the absence of competitive bidding. The Commission found very limited cost data for waste-to-energy projects and noted that audited expenditure and detailed figures were not yet available for a prudence check. It allowed a provisional levelized tariff of Rs 7.39/kWh, aligned with the tariff it adopted on 13 October 2026 for the Ghazipur plant after bidding. The tariff is interim, to enable financial closure; the final tariff will be determined after commissioning and trued up on audited actual cost. The petitioner and MCD must pursue viability gap funding. Citing the National Tariff Policy, 2016, the Commission held MES's request not to be allocated power untenable, set out a proposed allocation of the 18 MW by five-year average energy drawal, and directed the parties to submit a negotiated PPA within three months.",
+  "headline": "Delhi allows provisional Rs 7.39/kWh tariff for Tehkhand's 18 MW waste-to-energy expansion",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "80e80204e1f6a3712365d4aec63c687fb75f965cffbefcb82024bc5d00e19948",
+  "path": "/orders/gerc/2026/2143-2022-80e802",
+  "commission": "gerc",
+  "doc_type": "order",
+  "title": "Kundan Solar (Astronfield) Pvt. Limited (Formerly Known as Astronfield (Gujarat) Pvt. Limited) v. GUVNL & O...",
+  "case_number": "Petition No. 2143/2022",
+  "date": "2026-12-22",
+  "source_url": "https://gercin.org/viewdocument/T3JkZXJzX2ZpbGVzXzU5OTFfMjItMTItMjAyNl8xNzI3ODEy",
+  "source_listing": false,
+  "pdf": "/pdf/80e80204e1f6a371.pdf",
+  "draft": true,
+  "topics": [
+   "generation-tariff"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Kundan Solar (Astronfield) Pvt. Limited (Formerly Known as Astronfield (Gujarat) Pvt. Limited)",
+    "role": "petitioner"
+   },
+   {
+    "name": "Gujarat Urja Vikas Nigam Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Mr. Gopal Lakhana",
+    "role": "objector"
+   }
+  ],
+  "issue": "Whether GUVNL's restriction, by its letter dated 31.03.2022 based on its internal guidelines, on replacement of the solar modules of the 11.5 MW plant is legal and on what terms the replacement made under the interim order is to be regularised; and whether the Petitioner is entitled to extension of the first twelve-year tariff block under Article 5.2 of the PPA, or exclusion of the period from 31.07.2015 (alternatively 28.03.2019) till September 2023.",
+  "outcome": "The Commission held that replacement of modules is permissible without GUVNL's prior approval and confirmed the replacement completed in September 2023, subject to installed capacity not exceeding 11.5 MW, payment only up to the Tariff Order CUF (18% with 1% annual degradation), and verification and certification by GEDA with GUVNL. It rejected prayer (d) for extension of the first tariff block or exclusion of any period.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "timeline",
+    "title": "Tariff blocks under the PPA and the main dates in the dispute",
+    "items": [
+     {
+      "label": "First tariff block (Rs. 9.98 per unit)",
+      "basis": [
+       "p80.8"
+      ],
+      "start": "2012-12-11",
+      "end": "2024-12-11"
+     },
+     {
+      "label": "Second tariff block (Rs. 7 per unit)",
+      "basis": [
+       "p80.8"
+      ],
+      "start": "2024-12-11",
+      "end": "2037-12-11"
+     },
+     {
+      "label": "Start of period claimed for extension (refused)",
+      "basis": [
+       "p80.8",
+       "p95.7"
+      ],
+      "start": "2015-07-31"
+     },
+     {
+      "label": "Petitioner under CIRP",
+      "basis": [
+       "p82.3"
+      ],
+      "start": "2018-11-20",
+      "end": "2022-01-03"
+     },
+     {
+      "label": "GUVNL letter prohibiting change of panels",
+      "basis": [
+       "p82.2",
+       "p82.3"
+      ],
+      "start": "2019-03-28"
+     },
+     {
+      "label": "GUVNL letter rejecting the request",
+      "basis": [
+       "p82.3"
+      ],
+      "start": "2022-03-31"
+     },
+     {
+      "label": "Petition filed",
+      "basis": [
+       "p90.4"
+      ],
+      "start": "2022-09-06"
+     },
+     {
+      "label": "Interim order permitting replacement",
+      "basis": [
+       "p90.4"
+      ],
+      "start": "2023-01-19"
+     }
+    ],
+    "note": "The period claimed runs from 31.07.2015 to September 2023 (no day given); the Commission refused to extend or exclude it."
+   },
+   {
+    "type": "bars",
+    "title": "PPA tariff by block against the present tariff of fresh solar power",
+    "items": [
+     {
+      "label": "First twelve years",
+      "basis": [
+       "p13.5",
+       "p91.3"
+      ],
+      "value": 9.98,
+      "tag": "Tariff Order 2012"
+     },
+     {
+      "label": "Next thirteen years",
+      "basis": [
+       "p13.5",
+       "p91.3"
+      ],
+      "value": 7,
+      "tag": "Tariff Order 2012"
+     },
+     {
+      "label": "Fresh solar power, lower end",
+      "basis": [
+       "p87.3"
+      ],
+      "value": 1.99,
+      "tag": "present tariff",
+      "context": true
+     },
+     {
+      "label": "Fresh solar power, upper end",
+      "basis": [
+       "p87.3"
+      ],
+      "value": 2.5,
+      "tag": "present tariff",
+      "context": true
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "The present solar tariff is the range of about Rs. 1.99 to Rs. 2.50 per unit noted by the Commission."
+   },
+   {
+    "type": "bars",
+    "title": "Actual CUF of the plant against the Tariff Order CUF",
+    "items": [
+     {
+      "label": "Tariff Order CUF (before degradation)",
+      "basis": [
+       "p13.5",
+       "p96.6"
+      ],
+      "value": 18,
+      "tag": "normative",
+      "context": true
+     },
+     {
+      "label": "Actual, FY 2013-14",
+      "basis": [
+       "p85.6"
+      ],
+      "value": 16.54,
+      "tag": "GUVNL's submission"
+     },
+     {
+      "label": "Actual, CY 2020",
+      "basis": [
+       "p9.7"
+      ],
+      "value": 3.46,
+      "tag": "noted in interim order"
+     },
+     {
+      "label": "Actual, CY 2021",
+      "basis": [
+       "p9.7"
+      ],
+      "value": 3.76,
+      "tag": "noted in interim order"
+     },
+     {
+      "label": "Actual, FY 2022-23",
+      "basis": [
+       "p85.6"
+      ],
+      "value": 2.77,
+      "tag": "GUVNL's submission"
+     }
+    ],
+    "unit": "%",
+    "note": "FY figures are from GUVNL's submission; CY figures are as noted in the interim order. Tariff Order CUF degrades 1% a year."
+   },
+   {
+    "type": "flow",
+    "title": "How the confirmed module replacement is treated",
+    "items": [
+     {
+      "label": "Module replacement",
+      "basis": [
+       "p79.4",
+       "p80.2"
+      ],
+      "detail": "Permissible without GUVNL's prior approval, as part of operation and maintenance under Prudent Utility Practice."
+     },
+     {
+      "label": "Replacement of September 2023 confirmed",
+      "basis": [
+       "p80.2",
+       "p96.2"
+      ],
+      "detail": "The replacement carried out in terms of the interim order dated 19.01.2023 is confirmed, subject to conditions."
+     },
+     {
+      "label": "Capacity cap",
+      "basis": [
+       "p96.2",
+       "p96.3"
+      ],
+      "detail": "Capacity of modules and inverters connected to the grid shall not exceed the contracted 11.5 MW at any time."
+     },
+     {
+      "label": "Payment up to Tariff Order CUF",
+      "basis": [
+       "p96.4",
+       "p96.6"
+      ],
+      "detail": "Energy is payable at the PPA tariff only up to the CUF for the relevant year (18% with degradation of 1% per annum).",
+      "otherwise": "No payment for energy beyond it; GUVNL may adjust any excess payment in subsequent bills."
+     },
+     {
+      "label": "Details and verification",
+      "basis": [
+       "p96.8"
+      ],
+      "detail": "Petitioner furnishes module and inverter details and an undertaking; GUVNL with GEDA may verify at the plant and certify."
+     },
+     {
+      "label": "No extension",
+      "basis": [
+       "p80.3",
+       "p96.1"
+      ],
+      "detail": "No extension of the PPA or of the first twelve-year tariff block on account of the replacement; prayer (d) rejected."
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Kundan Solar owns an 11.5 MW solar plant in Patan district supplying GUVNL under a 2010 PPA. It challenged GUVNL's letter of 31.03.2022, which restricted replacement of its solar modules on the basis of GUVNL's internal guidelines, and sought extension of the first twelve-year tariff block (Rs. 9.98 per unit) for the period from 31.07.2015 to September 2023, citing floods and GUVNL's restraint. The Commission held that the guidelines are not part of the PPA and cannot bind the generator in view of Article 12.8, and that module replacement is part of operation and maintenance under Prudent Utility Practice, as held in its earlier orders in Adani, Jai Hind, Integrated Coal Mining and Konark. It confirmed the replacement completed in September 2023 on conditions: installed capacity must not exceed 11.5 MW, payment is limited to the Tariff Order CUF (18% less 1% a year), and GEDA with GUVNL is to verify and certify the installation. The extension was refused. Neither the PPA nor the Tariff Order provides for extending the term or the tariff block, and no force majeure event was proved: the notices were not given within a reasonable time and no authentic evidence of the floods was produced.",
+  "headline": "GERC confirms Kundan Solar's module replacement but refuses to extend Rs 9.98/unit tariff block",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "23520d03ecae3858eec2cc4f837d124a9a9907361c07aabfc4cf1f46931443e2",
+  "path": "/orders/gerc/2026/2642-2026-23520d",
+  "commission": "gerc",
+  "doc_type": "order",
+  "title": "M/s. OP Wind Energy Pvt. Ltd. v. GETCO",
+  "case_number": "Petition No. 2642/2026",
+  "date": "2026-12-22",
+  "source_url": "https://gercin.org/viewdocument/T3JkZXJzX2ZpbGVzXzU5ODZfMjItMTItMjAyNl8yMjM2Njk2",
+  "source_listing": false,
+  "pdf": "/pdf/23520d03ecae3858.pdf",
+  "draft": true,
+  "topics": [
+   "open-access",
+   "connectivity-gna",
+   "green-energy-oa"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "M/s. OP Wind Energy Pvt. Ltd.",
+    "role": "petitioner"
+   },
+   {
+    "name": "Gujarat Energy Transmission Corp. Ltd.",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether OP Wind Energy's 25 MW wind-solar hybrid capacity at the 220 kV Kalawad sub-station gets the benefit of the Commission's Order dated 21.01.2026 in Petition No. 2490 of 2025 despite the earlier Order dated 17.10.2025, and, if so, from which date the one-year period for commissioning the generation facility is to be reckoned.",
+  "outcome": "The petition was partly allowed. The 25 MW capacity is governed by the clarification in the Order dated 21.01.2026, but the one-year period runs from 11.11.2024, the date the evacuation line was charged, and expired on 10.11.2025. Even with the 366-day extension the outer limit was 12.03.2026, and no further time was granted.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "timeline",
+    "title": "Dates the Commission used to fix the commissioning deadline for the 25 MW capacity",
+    "items": [
+     {
+      "label": "Stage-II connectivity granted for the 25 MW",
+      "basis": [
+       "p96.2"
+      ],
+      "start": "2024-03-12"
+     },
+     {
+      "label": "Evacuation line charged through temporary bay",
+      "basis": [
+       "p96.2",
+       "p104.3"
+      ],
+      "start": "2024-11-11"
+     },
+     {
+      "label": "One year to commission the generation facility",
+      "basis": [
+       "p104.4",
+       "p107.2"
+      ],
+      "start": "2024-11-11",
+      "end": "2025-11-10"
+     },
+     {
+      "label": "Order granting 366 days for the permanent bays",
+      "basis": [
+       "p92.6",
+       "p93.1"
+      ],
+      "start": "2025-10-17"
+     },
+     {
+      "label": "Order amending Order No. 01 of 2024",
+      "basis": [
+       "p90.3"
+      ],
+      "start": "2026-01-21"
+     },
+     {
+      "label": "Outer limit after the 366-day extension",
+      "basis": [
+       "p104.4",
+       "p107.2"
+      ],
+      "start": "2026-03-12"
+     },
+     {
+      "label": "Present petition filed",
+      "basis": [
+       "p105.2"
+      ],
+      "start": "2026-04-15"
+     },
+     {
+      "label": "Permanent bay charged (petitioner's reckoning date)",
+      "basis": [
+       "p96.1",
+       "p96.2"
+      ],
+      "start": "2026-11-25"
+     }
+    ],
+    "note": "The Commission counted one year from 11.11.2024 (temporary bay), not from 25.11.2026 as the petitioner claimed."
+   },
+   {
+    "type": "flow",
+    "title": "How the commissioning rule in Order No. 01 of 2024, as amended on 21.01.2026, works",
+    "items": [
+     {
+      "label": "Evacuation line is charged",
+      "basis": [
+       "p104.3"
+      ],
+      "detail": "The reference point is the charging of the evacuation line; here it was charged on 11.11.2024 using temporary bays."
+     },
+     {
+      "label": "10% of allotted capacity within one month",
+      "basis": [
+       "p102.5"
+      ],
+      "detail": "The developer commissions at least 10% of the allotted capacity within one month of charging the evacuation line.",
+      "otherwise": "Pays long-term transmission charges for 10% of the allotted capacity until that 10% is commissioned."
+     },
+     {
+      "label": "Balance 90% within one year",
+      "basis": [
+       "p102.5",
+       "p102.6"
+      ],
+      "detail": "The balance 90% capacity is to be commissioned within one year of charging of the evacuation line.",
+      "otherwise": "STU cancels connectivity and open access for capacity not commissioned; developer pays relinquishment charges."
+     },
+     {
+      "label": "Cancelled capacity is listed as spare",
+      "basis": [
+       "p100.5"
+      ],
+      "detail": "STU includes the cancelled capacity in the list of spare available capacity for RE integration published on its website."
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "OP Wind Energy asked GERC to declare that it may commission 25 MW of wind-solar hybrid capacity at GETCO's 220 kV Kalawad sub-station within one year of charging its entire evacuation line, including the permanent GIS bay. GETCO argued that the order of 17.10.2025 had already decided the timeline, so the order of 21.01.2026 could not be applied. The Commission held that the 21.01.2026 amendment to Order No. 01 of 2024 is clarificatory and covers projects yet to be commissioned, and that the 17.10.2025 order made no finding on the generation commissioning timeline. It also held that the one-year period runs from 11.11.2024, when the evacuation line was charged through the temporary bay, not from 25.11.2026, when the permanent bay was charged. That period expired on 10.11.2025; with the 366-day extension the outer limit was 12.03.2026. The Commission rejected the plea based on project readiness and did not examine force majeure grounds raised for the first time in the rejoinder. The petition was partly allowed, with no further time beyond 12.03.2026.",
+  "headline": "GERC: OP Wind's 25 MW hybrid gets no commissioning time beyond 12.03.2026",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "4dd7ba29ce2e0e8c81c52512399f9388b4a0e894710c56a1c23eb5a494915c28",
+  "path": "/orders/mperc/2026/25-2026-4dd7ba",
+  "commission": "mperc",
+  "doc_type": "order",
+  "title": "Petition under Guidelines 17 of the Guidelines for Tariff Based Competitive Bidding Process for Procurement...",
+  "case_number": "Petition No. 25/2026",
+  "date": "2026-12-09",
+  "source_url": "https://mperc.in/uploads/petition_order_document/MPERC_PNo_25_2026_Final_Order_09_12_2026.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/4dd7ba29ce2e0e8c.pdf",
+  "draft": true,
+  "topics": [
+   "ppa-adoption",
+   "generation-tariff",
+   "connectivity-gna"
+  ],
+  "significance": 4,
+  "parties": [
+   {
+    "name": "Rewa Ultra Mega Solar Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "Madhya Pradesh Power Management Company Limited",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether to approve, under Guideline 17 of the Ministry of Power's FDRE bidding guidelines, the deviations proposed by RUMSL in the RFP and draft PPA for bidding out a 300 MW solar-plus-storage project (4h Energy Storage Project) supplying 1,200 MWh of assured peak power to MPPMCL.",
+  "outcome": "The Commission allowed the deviations on unit-wise allocation, a Rs. 0.71/kWh bid-evaluation loading for ISTS-connected Units, lock-in, performance guarantees and evacuation delays, among others, some with modifications. It refused multiple delivery points beyond those permitted under the applicable Regulations, held that technical criteria need no approval, and disposed of the petition.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "flow",
+    "title": "What follows if RUMSL's evacuation infrastructure is late (Configurations I and IV)",
+    "items": [
+     {
+      "label": "Unit ready, RUMSL evacuation not ready",
+      "basis": [
+       "p51.9"
+      ],
+      "detail": "Under Configurations I and IV, COD depends on RUMSL's evacuation infrastructure; the delay is not to the SPD's account. SPD keeps 100% of the PBG."
+     },
+     {
+      "label": "RUMSL gives at least 12 months' notice before SCSD",
+      "basis": [
+       "p52.2",
+       "p52.3"
+      ],
+      "detail": "SCSD may be extended in aggregate by up to 18 months; SPD gets a day-for-day extension and no compensation.",
+      "otherwise": "Late or no notice: RUMSL pays the SPD Rs. 4,150 per day for a Unit of 50 MW, with no liability on the Procurer."
+     },
+     {
+      "label": "Evacuation infrastructure completed",
+      "basis": [
+       "p52.2"
+      ],
+      "detail": "SPD has an additional period of one month after completion to achieve Unit COD.",
+      "otherwise": "Delay in synchronisation or COD beyond this period attracts applicable delay liquidated damages."
+     },
+     {
+      "label": "No deemed generation payable by Procurer",
+      "basis": [
+       "p52.4",
+       "p52.5"
+      ],
+      "detail": "The Procurer is not liable to pay deemed generation compensation due to non-readiness of the evacuation infrastructure."
+     },
+     {
+      "label": "COD still not achieved by SCSD or Extended SCSD",
+      "basis": [
+       "p53.8"
+      ],
+      "detail": "SPD has the right to terminate the PPA and other project agreements without any liability."
+     },
+     {
+      "label": "On such termination",
+      "basis": [
+       "p53.9",
+       "p54.2"
+      ],
+      "detail": "No termination compensation is payable by RUMSL or the Procurer; the Procurer returns the PBGs to the SPD."
+     }
+    ],
+    "note": "Applies where the Unit is ready but cannot achieve COD because RUMSL's evacuation infrastructure is not ready."
+   },
+   {
+    "type": "timeline",
+    "title": "Petition No. 25 of 2026: from filing to order",
+    "items": [
+     {
+      "label": "Petition filed by RUMSL",
+      "basis": [
+       "p1.4"
+      ],
+      "start": "2026-04-30"
+     },
+     {
+      "label": "Admitted; issue of draft bid documents for 50 MW allowed",
+      "basis": [
+       "p2.4",
+       "p2.5"
+      ],
+      "start": "2026-05-12"
+     },
+     {
+      "label": "Pre-bid meeting",
+      "basis": [
+       "p3.3"
+      ],
+      "start": "2026-05-30"
+     },
+     {
+      "label": "In-principle approval of procurement (Petition 21 of 2026)",
+      "basis": [
+       "p3.1"
+      ],
+      "start": "2026-07-31"
+     },
+     {
+      "label": "Agreed consolidated deviations filed",
+      "basis": [
+       "p3.6"
+      ],
+      "start": "2026-11-02"
+     },
+     {
+      "label": "Matter reserved for order",
+      "basis": [
+       "p4.5"
+      ],
+      "start": "2026-11-26"
+     },
+     {
+      "label": "Order",
+      "basis": [
+       "p1.3"
+      ],
+      "start": "2026-12-09"
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Rewa Ultra Mega Solar Limited (RUMSL), as bid process coordinator, sought approval under Guideline 17 of the Ministry of Power's FDRE bidding guidelines for deviations in the bid documents for a 300 MW solar-plus-storage project supplying 1,200 MWh of assured peak power to MPPMCL. The Commission allowed unit-wise allocation to the lowest bidder for each Unit instead of bucket filling, allocation of up to 100% of bid capacity to one bidder, and RUMSL arranging land and evacuation for components inside its Solar Park. It accepted a loading value of Rs. 0.71/kWh, added only for bid evaluation to tariffs quoted for ISTS-connected Units, finding one year of actual transmission charges, scheduled energy and notified losses a reasonable basis. It also allowed the shareholding lock-in to run for one year from actual commissioning, a performance guarantee split of 4% to the Procurer and 1% to RUMSL for Solar Park configurations, and relief for the developer where RUMSL's evacuation infrastructure is delayed. It refused multiple delivery points beyond the interconnection arrangements permitted under the applicable Regulations, and held that specifying technical criteria is not a deviation requiring approval. The petition was disposed of.",
+  "headline": "MPERC allows unit-wise bidding and Rs 0.71/kWh ISTS loading for 300 MW solar-storage tender",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "3b0a664ba6f5324e4e4946362f4b640b8a5bd0bd335cd021c2cbf0a4b5f5bc7b",
+  "path": "/orders/mperc/2026/26-2026-3b0a66",
+  "commission": "mperc",
+  "doc_type": "order",
+  "title": "Petition under Guidelines 17 of the Guidelines for Tariff Based Competitive Bidding Process for Procurement...",
+  "case_number": "Petition No. 26/2026",
+  "date": "2026-12-09",
+  "source_url": "https://mperc.in/uploads/petition_order_document/MPERC_PNo_26_2026_Final_Order_09_12_2026.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/3b0a664ba6f5324e.pdf",
+  "draft": true,
+  "topics": [
+   "ppa-adoption",
+   "generation-tariff",
+   "connectivity-gna"
+  ],
+  "significance": 4,
+  "parties": [
+   {
+    "name": "Rewa Ultra Mega Solar Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "Madhya Pradesh Power Management Company Limited",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether to approve, under Guideline 17 of the Ministry of Power's FDRE bidding guidelines, the deviations RUMSL proposed in the RFP and draft PPA for bidding out a 300 MW solar project with energy storage supplying 1,800 MWh of peak power to MPPMCL.",
+  "outcome": "The Commission allowed the proposed deviations it examined, some with modifications agreed between the parties, including unit-wise allocation and a Rs. 0.73/kWh loading value for ISTS-connected bids used only for bid evaluation. It did not allow multiple delivery points beyond the interconnection arrangements permitted under the applicable Regulations, and held that specifying technical criteria is not a deviation requiring approval. The petition was disposed of.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "flow",
+    "title": "What happens if RUMSL's evacuation infrastructure is not ready in time",
+    "items": [
+     {
+      "label": "Evacuation infrastructure not ready (Configurations I, IV)",
+      "basis": [
+       "p51.8"
+      ],
+      "detail": "Commissioning of the Unit depends on evacuation infrastructure developed by RUMSL; a delay for that reason is not to the SPD's account."
+     },
+     {
+      "label": "RUMSL gives notice at least 12 months before Unit SCSD",
+      "basis": [
+       "p52.1",
+       "p52.2"
+      ],
+      "detail": "RUMSL, in consultation with the Procurer, may extend the SCSD by up to 18 months in aggregate; the SPD gets no compensation.",
+      "otherwise": "Late or no notice: RUMSL pays the SPD Rs. 8,333 per day for a Unit of 100 MW, with no liability on the Procurer."
+     },
+     {
+      "label": "SPD gets time to commission",
+      "basis": [
+       "p52.1"
+      ],
+      "detail": "Day-for-day extension of the Unit SCSD, plus one month after the evacuation infrastructure is complete to achieve Unit COD.",
+      "otherwise": "Synchronisation or COD later than that one month: applicable delay liquidated damages."
+     },
+     {
+      "label": "Unit ready but no COD by SCSD or Extended SCSD",
+      "basis": [
+       "p53.7",
+       "p53.8"
+      ],
+      "detail": "SPD may terminate the PPA and other project agreements without liability; the Procurer returns the PBGs; no termination compensation is payable."
+     }
+    ],
+    "note": "As approved by the Commission. The Procurer pays no deemed generation compensation for non-readiness of the evacuation infrastructure."
+   },
+   {
+    "type": "bars",
+    "title": "Maximum share of bid capacity that one bidder may be allocated",
+    "items": [
+     {
+      "label": "FDRE Guidelines limit",
+      "basis": [
+       "p11.7"
+      ],
+      "value": 50,
+      "tag": "guideline",
+      "context": true
+     },
+     {
+      "label": "Limit sought by RUMSL",
+      "basis": [
+       "p11.9"
+      ],
+      "value": 100,
+      "tag": "petitioner's request"
+     }
+    ],
+    "unit": "%",
+    "note": "50% is the limit in Guideline 6.3 of the FDRE Guidelines; 100% is the limit RUMSL sought for unit-wise allocation."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Rewa Ultra Mega Solar Limited (RUMSL), bid process coordinator for a 300 MW solar-plus-storage project supplying 1,800 MWh of peak power to MPPMCL, sought approval of deviations from the Ministry of Power's FDRE bidding guidelines. The Commission allowed unit-wise award of 100 MW Units to the lowest bidder for each Unit instead of bucket filling, and allocation of up to 100% of bid capacity to one bidder. It allowed RUMSL to provide land and evacuation for components inside its Solar Park, a lock-in running one year from actual commissioning, and a performance guarantee split of 4% to the Procurer and 1% to RUMSL for in-park configurations. For bids connected to the inter-state network, Rs 0.73/kWh will be added to the quoted tariff for evaluation only, since the Procurer bears those transmission charges and losses. Excess generation above 55% CUF may be sold to third parties or offered to the Procurer at Rs 0.01/kWh. The Commission refused multiple delivery points beyond what the applicable Regulations permit, and held that technical criteria need no approval because the guidelines already allow them. The petition was disposed of.",
+  "headline": "MPERC allows unit-wise award and Rs 0.73/kWh ISTS bid loading for 300 MW solar-storage tender",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "759efba458b20df80ef2b01892f8c4a90636791366273d013bb1c355bfa30c37",
+  "path": "/orders/mperc/2026/27-2026-759efb",
+  "commission": "mperc",
+  "doc_type": "order",
+  "title": "Petition under Guidelines 17 of the Guidelines for Tariff Based Competitive Bidding Process for Procurement...",
+  "case_number": "Petition No. 27/2026",
+  "date": "2026-12-16",
+  "source_url": "https://mperc.in/uploads/petition_order_document/MPERC_PNo_27_2026_Final_Order_16_12_2026.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/759efba458b20df8.pdf",
+  "draft": true,
+  "topics": [
+   "ppa-adoption",
+   "generation-tariff",
+   "connectivity-gna"
+  ],
+  "significance": 4,
+  "parties": [
+   {
+    "name": "Rewa Ultra Mega Solar Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "Madhya Pradesh Power Management Company Limited",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether the Commission should approve, under Guideline 17 of the Ministry of Power's FDRE bidding guidelines, the deviations from those guidelines that Rewa Ultra Mega Solar Limited proposed for the RFP and draft PPA of its 24-hour renewable energy plus storage project supplying MPPMCL.",
+  "outcome": "The Commission ruled on each deviation separately and disposed of the petition. It allowed, among others, unit-wise allocation, allocation of up to 100% of bid capacity to one bidder, a lock-in counted from actual COD and a Rs. 0.78/kWh loading for bid evaluation. It did not allow multiple delivery points beyond the applicable Regulations, and held that technical criteria need no approval.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "flow",
+    "title": "If RUMSL's evacuation infrastructure is late (Configurations I and IV)",
+    "items": [
+     {
+      "label": "Unit ready, evacuation infrastructure not ready",
+      "basis": [
+       "p52.6"
+      ],
+      "detail": "RUMSL, in consultation with the Procurer, issues a completion certificate; the RPD keeps 100% of the PBG in place"
+     },
+     {
+      "label": "RUMSL gives at least 12 months' notice before Unit SCSD",
+      "basis": [
+       "p52.7",
+       "p53.2"
+      ],
+      "detail": "SCSD may be extended by up to 18 months in aggregate; the RPD gets a day-for-day extension and no compensation",
+      "otherwise": "Notice later than 12 months before SCSD, or none: RUMSL pays the RPD Rs. 4,150 per day for a 50 MW Unit"
+     },
+     {
+      "label": "Evacuation infrastructure completed",
+      "basis": [
+       "p52.7"
+      ],
+      "detail": "The RPD has an additional period of one month to achieve Unit COD",
+      "otherwise": "Delay in synchronisation or COD beyond this period attracts delay liquidated damages"
+     },
+     {
+      "label": "COD still not achieved by SCSD or Extended SCSD",
+      "basis": [
+       "p54.6"
+      ],
+      "detail": "The RPD may terminate the PPA and other project agreements without liability"
+     },
+     {
+      "label": "On such termination",
+      "basis": [
+       "p54.7"
+      ],
+      "detail": "The Procurer returns the PBGs; no termination compensation is payable by RUMSL or the Procurer"
+     }
+    ],
+    "note": "As allowed by the Commission. The Procurer pays no deemed generation compensation at any step."
+   },
+   {
+    "type": "bars",
+    "title": "How the 200 MW 24-hour project is split between the two petitions",
+    "items": [
+     {
+      "label": "This petition (No. 27 of 2026)",
+      "basis": [
+       "p4.1"
+      ],
+      "value": 50,
+      "tag": "this order"
+     },
+     {
+      "label": "Petition No. 41 of 2026",
+      "basis": [
+       "p4.1"
+      ],
+      "value": 150,
+      "tag": "separate petition"
+     },
+     {
+      "label": "Whole project (in-principle approval)",
+      "basis": [
+       "p3.3"
+      ],
+      "value": 200,
+      "tag": "total",
+      "context": true
+     }
+    ],
+    "unit": "MW",
+    "note": "Split as revised by the petitioner in its affidavit of 1 October 2026; this order covers only the 50 MW."
+   },
+   {
+    "type": "timeline",
+    "title": "From petition to order",
+    "items": [
+     {
+      "label": "Petition filed",
+      "basis": [
+       "p1.11"
+      ],
+      "start": "2026-05-22"
+     },
+     {
+      "label": "Admitted; draft bid documents allowed to issue",
+      "basis": [
+       "p2.5"
+      ],
+      "start": "2026-05-26"
+     },
+     {
+      "label": "In-principle approval for 200 MW procurement",
+      "basis": [
+       "p3.3"
+      ],
+      "start": "2026-07-31"
+     },
+     {
+      "label": "Petitioner asks to limit petition to 50 MW",
+      "basis": [
+       "p3.8",
+       "p4.1"
+      ],
+      "start": "2026-10-01"
+     },
+     {
+      "label": "Consolidated agreed deviations filed",
+      "basis": [
+       "p4.3"
+      ],
+      "start": "2026-11-02"
+     },
+     {
+      "label": "Reserved for order",
+      "basis": [
+       "p4.7"
+      ],
+      "start": "2026-11-26"
+     },
+     {
+      "label": "Order",
+      "basis": [
+       "p1.5"
+      ],
+      "start": "2026-12-16"
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Rewa Ultra Mega Solar Limited (RUMSL), bid process coordinator for a 24-hour renewable-plus-storage project supplying Madhya Pradesh Power Management Company Limited, sought approval under Guideline 17 of the Ministry of Power's FDRE bidding guidelines for deviations in the bid documents. RUMSL asked that the petition cover 50 MW, with the remaining 150 MW bid under Petition No. 41 of 2026. The Commission examined each deviation separately. It allowed unit-wise award to the lowest bidder instead of bucket filling, allocation of up to 100% of bid capacity to one bidder, and a one-year shareholding lock-in counted from actual commissioning. It allowed a Rs. 0.78/kWh loading on bids delivering at the inter-state network, used only for bid evaluation and not paid to the developer. It allowed developers to buy up to 10% of annual energy as green power from the exchange, with any cost above the PPA tariff borne by the developer. It did not allow multiple delivery points beyond what its 2024 renewable energy tariff regulations permit, noting a maximum of two injection points for projects meeting the relevant definition. It held that technical criteria are not a deviation and need no approval. The petition was disposed of.",
+  "headline": "MPERC clears bid deviations for 50 MW 24-hour renewable tender, refuses multiple delivery points",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "c8b5a947257a7f29345937118f6391680f1c34e9f00814159c3ce03709d6cf40",
+  "path": "/orders/mperc/2026/41-2026-c8b5a9",
+  "commission": "mperc",
+  "doc_type": "order",
+  "title": "Petition under Guideline 17 of the Guidelines for Tariff Based Competitive Bidding Process for Procurement...",
+  "case_number": "Petition No. 41/2026",
+  "date": "2026-12-18",
+  "source_url": "https://mperc.in/uploads/petition_order_document/MPERC_PNo_41_2026_Final_Order_18_12_2026.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/c8b5a947257a7f29.pdf",
+  "draft": true,
+  "topics": [
+   "ppa-adoption",
+   "generation-tariff",
+   "power-market",
+   "connectivity-gna"
+  ],
+  "significance": 4,
+  "parties": [
+   {
+    "name": "Rewa Ultra Mega Solar Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "Madhya Pradesh Power Management Company Limited",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether to approve, under Guideline 17 of the Ministry of Power's FDRE Guidelines, the deviations from those Guidelines that RUMSL proposed to include in the RFP and draft PPA for a 150 MW round-the-clock renewable energy plus storage project supplying MPPMCL.",
+  "outcome": "The Commission allowed the proposed deviations, some with conditions or modifications, except one. It did not allow multiple delivery points beyond the interconnection arrangements permitted under the applicable Regulations. It also held that specifying technical criteria is not a deviation and needs no approval. The petition was disposed of.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Minimum quantum a bidder may quote: FDRE Guidelines and as allowed",
+    "items": [
+     {
+      "label": "FDRE Guideline 6.2",
+      "basis": [
+       "p8.5"
+      ],
+      "value": 50,
+      "tag": "guideline",
+      "context": true
+     },
+     {
+      "label": "Allowed for this bid",
+      "basis": [
+       "p9.4"
+      ],
+      "value": 25,
+      "tag": "allowed"
+     }
+    ],
+    "unit": "MW",
+    "note": "Allowed for both InSTS and ISTS configurations; ISTS bidders must still comply with the GNA Regulations."
+   },
+   {
+    "type": "bars",
+    "title": "Tariff for early commencement of supply, as a share of the PPA tariff",
+    "items": [
+     {
+      "label": "FDRE Guideline 14.5, any period",
+      "basis": [
+       "p38.2"
+      ],
+      "value": 50,
+      "tag": "guideline",
+      "context": true
+     },
+     {
+      "label": "Peak hours",
+      "basis": [
+       "p38.2",
+       "p38.5"
+      ],
+      "value": 75,
+      "tag": "allowed"
+     },
+     {
+      "label": "Non-peak hours (upper limit)",
+      "basis": [
+       "p38.2",
+       "p38.5"
+      ],
+      "value": 50,
+      "tag": "allowed, ceiling"
+     }
+    ],
+    "unit": "% of PPA tariff",
+    "note": "Non-peak is the lower of 50% of the PPA tariff or the lowest solar tariff contracted by the Procurer."
+   },
+   {
+    "type": "flow",
+    "title": "Offtake when the entire project is commissioned before the scheduled supply date",
+    "items": [
+     {
+      "label": "Prior notice",
+      "basis": [
+       "p40.8",
+       "p41.3"
+      ],
+      "detail": "The RPD gives 30 days' prior notice of early commissioning to the Procurer and RUMSL."
+     },
+     {
+      "label": "Entire project achieves COD before SCSD",
+      "basis": [
+       "p41.1",
+       "p41.2"
+      ],
+      "detail": "Early commissioning of the entire 24h Project enables supply before the scheduled commencement of supply date."
+     },
+     {
+      "label": "Is the project InSTS-connected?",
+      "basis": [
+       "p41.1",
+       "p41.3"
+      ],
+      "detail": "If InSTS-connected, the Procurer must offtake the energy generated.",
+      "otherwise": "ISTS-connected: the Procurer's obligation to purchase is subject to obtaining GNA by the time of early COD."
+     },
+     {
+      "label": "Purchase at the PPA tariff",
+      "basis": [
+       "p41.2",
+       "p41.4"
+      ],
+      "detail": "The Commission considers purchase of such power at the PPA tariff appropriate and allows the deviation."
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Rewa Ultra Mega Solar Limited (RUMSL), bid process coordinator for a 150 MW round-the-clock renewable-plus-storage project supplying MPPMCL, sought approval under Guideline 17 of the Ministry of Power's FDRE Guidelines for deviations in the RFP and draft PPA. The Commission allowed most of them, generally reasoning that they widen bidder participation, support competitive tariff discovery or protect the Procurer. Allowed deviations include: a 25 MW minimum bid (ISTS bidders must still comply with the GNA Regulations); a Rs. 0.78/kWh loading on ISTS-connected bids for evaluation only; green power purchases from the exchange up to 10% of annual energy, with any cost above the PPA tariff borne by the developer; shareholding lock-in of one year from actual COD; removal of the 175-hour thresholds for generation compensation; a payment security fund set up by RUMSL at no charge; default linked to 80% peak-hour availability; and assets-under-management-based eligibility for investment funds. The Commission did not allow multiple delivery points beyond the interconnection arrangements permitted under the applicable Regulations, and held that specifying technical criteria is not a deviation requiring approval. MPPMCL responded on two points and filed no response on the rest.",
+  "headline": "MPERC clears most bid deviations for 150 MW round-the-clock renewable tender, rejects multiple delivery points",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "c92bd48f45159869504f52ec0429e4ced949cd2506b5faf3681847dc1d507a0a",
+  "path": "/orders/mserc/2026/12-of-2026-c92bd4",
+  "commission": "mserc",
+  "doc_type": "order",
+  "title": "Order on the Petition under Regulation 12 of MSERC (Conduct of Business) Regulations, 2007 read with direct...",
+  "case_number": "Case No. 12 of 2026",
+  "date": "2026-12-14",
+  "source_url": "https://mserc.gov.in/orders/2026/Case_No12_of_2026.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/c92bd48f45159869.pdf",
+  "draft": true,
+  "topics": [
+   "additional-surcharge",
+   "open-access"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Meghalaya Power Distribution Corporation Limited",
+    "role": "petitioner"
+   }
+  ],
+  "issue": "Whether the Additional Surcharge payable by Open Access consumers for April 2026 to September 2026, provisionally approved at Rs. 2.11/unit, should be revised on the basis of actual SLDC-certified data, and whether MePDCL may recover the differential amount in subsequent bills.",
+  "outcome": "The Commission approved an Additional Surcharge of Rs. 2.12/unit for April 2026 to September 2026 in place of the provisional Rs. 2.11/kWh. MePDCL may recover only the differential Rs. 0.01/kWh on actual Open Access scheduled drawal through subsequent bills, with no duplicate recovery. The Petition was disposed of.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Stranded cost for April to September 2026: MePDCL's claim and the Commission's figures",
+    "items": [
+     {
+      "label": "Total stranded cost, MePDCL",
+      "basis": [
+       "p14.9"
+      ],
+      "value": 23.87,
+      "tag": "petitioner's claim",
+      "context": true
+     },
+     {
+      "label": "Total stranded cost, Commission",
+      "basis": [
+       "p23.12"
+      ],
+      "value": 21.3,
+      "tag": "approved"
+     },
+     {
+      "label": "Demand charges recovered, MePDCL",
+      "basis": [
+       "p14.9",
+       "p13.6"
+      ],
+      "value": 5.82,
+      "tag": "petitioner's claim",
+      "context": true
+     },
+     {
+      "label": "Demand charges recovered, Commission",
+      "basis": [
+       "p23.12"
+      ],
+      "value": 5.2,
+      "tag": "approved"
+     },
+     {
+      "label": "Net stranded cost, MePDCL",
+      "basis": [
+       "p14.9"
+      ],
+      "value": 18.04,
+      "tag": "petitioner's claim",
+      "context": true
+     },
+     {
+      "label": "Net stranded cost, Commission",
+      "basis": [
+       "p23.12"
+      ],
+      "value": 16.1,
+      "tag": "approved"
+     }
+    ],
+    "unit": "Rs Cr",
+    "note": "MePDCL's figures are from its petition; the Commission's are from the approved computation."
+   },
+   {
+    "type": "bars",
+    "title": "Energy treated as stranded due to open access, April to September 2026",
+    "items": [
+     {
+      "label": "Unscheduled thermal energy",
+      "basis": [
+       "p21.24"
+      ],
+      "value": 179752.8,
+      "tag": "SLDC-certified data",
+      "context": true
+     },
+     {
+      "label": "Open access energy scheduled (MePDCL's basis)",
+      "basis": [
+       "p11.6",
+       "p21.24"
+      ],
+      "value": 85264.91,
+      "tag": "petitioner's claim"
+     },
+     {
+      "label": "Stranded energy taken by the Commission",
+      "basis": [
+       "p21.24",
+       "p22.17"
+      ],
+      "value": 76095.4,
+      "tag": "approved"
+     }
+    ],
+    "unit": "MWh",
+    "note": "The Commission took, month by month, the lower of unscheduled thermal energy and open access energy."
+   },
+   {
+    "type": "flow",
+    "title": "How the Commission reconciled the additional surcharge",
+    "items": [
+     {
+      "label": "Provisional rate",
+      "basis": [
+       "p4.4"
+      ],
+      "detail": "Rs 2.11/unit approved for April to September 2026, subject to adjustment on actual SLDC-certified data."
+     },
+     {
+      "label": "Stranded energy",
+      "basis": [
+       "p21.24",
+       "p22.17"
+      ],
+      "detail": "For each month, the lower of unscheduled thermal energy and open access energy: 76095.40 MWh (17.33 MW)."
+     },
+     {
+      "label": "Total stranded cost",
+      "basis": [
+       "p23.12"
+      ],
+      "detail": "Generation, transmission and wheeling components on the stranded capacity: Rs 21.30 crore."
+     },
+     {
+      "label": "Deduct demand charges",
+      "basis": [
+       "p23.12"
+      ],
+      "detail": "Rs 5.20 crore recovered from open access consumers, leaving a net stranded cost of Rs 16.10 crore."
+     },
+     {
+      "label": "Approved rate",
+      "basis": [
+       "p24.1",
+       "p24.2"
+      ],
+      "detail": "Rs 2.12/unit replaces the provisional Rs 2.11/kWh."
+     },
+     {
+      "label": "Recovery",
+      "basis": [
+       "p24.2"
+      ],
+      "detail": "MePDCL may recover only the Rs 0.01/kWh difference on actual open access scheduled drawal through later bills; no duplicate recovery."
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "The Meghalaya commission reconciled the additional surcharge payable by open access consumers for April to September 2026. It had provisionally set Rs 2.11 per unit in its order of 26 March 2026, subject to adjustment on actual data certified by the SLDC. MePDCL sought Rs 2.12/kWh and recovery of the difference in later bills. The commission said this was a reconciliation of a completed six-month block, not a fresh determination, and followed the methodology of its orders of 9 February 2026 and 26 March 2026. It admitted the SLDC-certified data after a prudence check. MePDCL had treated the full 85,264.91 MWh scheduled by open access consumers as stranded capacity. The commission instead took, month by month, the lower of unscheduled thermal energy and open access energy, giving 76,095.40 MWh (17.33 MW). After deducting Rs 5.20 crore of demand charges from a total stranded cost of Rs 21.30 crore, the net stranded cost was Rs 16.10 crore. The commission approved Rs 2.12 per unit in place of the provisional rate. MePDCL may recover only the Rs 0.01/kWh difference on actual open access scheduled drawal through later bills, with no duplicate recovery.",
+  "headline": "Meghalaya open access additional surcharge for April–September 2026 finalised at Rs 2.12 per unit",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "f82ac9be2f8ffdb1ce0f1ba4a5bf588daa7bf516bdeeda99228bd511e0528504",
+  "path": "/orders/oerc/2026/39-2026-f82ac9",
+  "commission": "oerc",
+  "doc_type": "order",
+  "title": "OERC order in Case No. 39/2026",
+  "case_number": "Case No. 39/2026",
+  "date": "2026-12-09",
+  "source_url": "https://www.orierc.org/ORDERS/2026/C-39-2026.PDF",
+  "source_listing": false,
+  "pdf": "/pdf/f82ac9be2f8ffdb1.pdf",
+  "draft": true,
+  "topics": [
+   "transmission-tariff",
+   "arr-true-up"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Odisha Power Transmission Corporation Ltd. (OPTCL)",
+    "role": "petitioner"
+   },
+   {
+    "name": "TPWODL & Others",
+    "role": "respondent"
+   },
+   {
+    "name": "Shri Ananda Kumar Mohapatra",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether OPTCL's seven investment proposals for FY 2026-27 to FY 2030-31, filed under Condition 10 of its Licence Conditions at a revised aggregate cost of Rs.3,478.75 crore, should be granted investment approval.",
+  "outcome": "The Commission approved three proposals totalling Rs.567.83 crore (Equipment Up-gradation & SAS Conversion, STAMS Phase-II and coastal belt line strengthening), subject to conditions. It did not approve the other four, with liberty to file fresh proposals for the substation revamp and, after approval of the 15th Transmission Plan, for the two Plan-linked proposals.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "OPTCL's seven investment proposals: cost and the Commission's decision",
+    "items": [
+     {
+      "label": "Transformer capacity augmentation",
+      "basis": [
+       "p20.10",
+       "p23.18"
+      ],
+      "value": 1150.86,
+      "tag": "not approved at this stage"
+     },
+     {
+      "label": "Revamp of 20 Grid Substations + capacitor banks",
+      "basis": [
+       "p19.3"
+      ],
+      "value": 925.02,
+      "tag": "not approved"
+     },
+     {
+      "label": "HTLS upgradation of nine lines",
+      "basis": [
+       "p21.4",
+       "p23.18"
+      ],
+      "value": 739.0,
+      "tag": "not approved at this stage"
+     },
+     {
+      "label": "Equipment Up-gradation & SAS Conversion",
+      "basis": [
+       "p16.8",
+       "p22.19"
+      ],
+      "value": 234.16,
+      "tag": "approved"
+     },
+     {
+      "label": "STAMS Phase-II (excluding AMC)",
+      "basis": [
+       "p20.6",
+       "p22.19"
+      ],
+      "value": 208.19,
+      "tag": "approved"
+     },
+     {
+      "label": "Coastal belt overhead line strengthening",
+      "basis": [
+       "p22.4",
+       "p23.18"
+      ],
+      "value": 125.48,
+      "tag": "approved"
+     },
+     {
+      "label": "AI-based line maintenance",
+      "basis": [
+       "p22.1",
+       "p23.18"
+      ],
+      "value": 96.06,
+      "tag": "not approved"
+     }
+    ],
+    "unit": "Rs crore",
+    "note": "Costs are OPTCL's revised estimates; the three approved proposals total Rs.567.83 crore."
+   },
+   {
+    "type": "bars",
+    "title": "Aggregate cost sought by OPTCL and total investment approved",
+    "items": [
+     {
+      "label": "Aggregate cost as filed",
+      "basis": [
+       "p2.3",
+       "p2.23"
+      ],
+      "value": 3513.48,
+      "tag": "petitioner's claim",
+      "context": true
+     },
+     {
+      "label": "Revised aggregate cost",
+      "basis": [
+       "p2.3",
+       "p3.1"
+      ],
+      "value": 3478.75,
+      "tag": "petitioner's claim"
+     },
+     {
+      "label": "Total investment approval",
+      "basis": [
+       "p23.18"
+      ],
+      "value": 567.83,
+      "tag": "approved"
+     }
+    ],
+    "unit": "Rs crore",
+    "note": "The cost as filed and as revised are OPTCL's figures; the approved total is the Commission's."
+   },
+   {
+    "type": "timeline",
+    "title": "Case No. 39/2026: from petition to order",
+    "items": [
+     {
+      "label": "Petition filed",
+      "basis": [
+       "p15.4"
+      ],
+      "start": "2026-05-06"
+     },
+     {
+      "label": "OPTCL Board in-principle approval",
+      "basis": [
+       "p15.4"
+      ],
+      "start": "2026-07-09"
+     },
+     {
+      "label": "First hearing",
+      "basis": [
+       "p2.22"
+      ],
+      "start": "2026-07-21"
+     },
+     {
+      "label": "Revised DPRs filed by affidavit",
+      "basis": [
+       "p3.1"
+      ],
+      "start": "2026-07-27"
+     },
+     {
+      "label": "Second hearing; two proposals deferred",
+      "basis": [
+       "p3.2",
+       "p3.4"
+      ],
+      "start": "2026-07-28"
+     },
+     {
+      "label": "Public hearing",
+      "basis": [
+       "p4.3"
+      ],
+      "start": "2026-09-01"
+     },
+     {
+      "label": "Order",
+      "basis": [
+       "p1.4"
+      ],
+      "start": "2026-12-09"
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "OPTCL, the State Transmission Utility, sought approval under Condition 10 of its Licence Conditions for seven investment proposals with a revised aggregate cost of Rs.3,478.75 crore. The Commission approved three, totalling Rs.567.83 crore: Equipment Up-gradation and SAS Conversion of Substations (Rs.234.16 crore, 30% equity and 70% loan), STAMS Phase-II (Rs.208.19 crore excluding AMC charges) and strengthening of coastal belt overhead lines (Rs.125.48 crore, funded by an SDMF grant). It considered the first primarily on technical necessity and required OPTCL to separate capital expenditure from R&M items, with only the capital portion eligible for capitalisation. The Rs.925.02 crore revamp of 20 Grid Substations with capacitor banks was not approved: the Commission required a separate DPR for each substation and a Residual Life Assessment, found no system study supporting the capacitor banks, and noted possible overlap with works approved in Case No.11/2026. Transformer capacity augmentation (Rs.1,150.86 crore) and HTLS upgradation of nine lines (Rs.739.00 crore) were not approved at this stage because the 15th Transmission Plan is yet to be approved. AI-based line maintenance (Rs.96.06 crore) was not approved; OPTCL must submit quantified pilot outcomes, a cost-benefit analysis and administrative approval. Future proposals must follow administrative approval by OPTCL's Board.",
+  "headline": "OERC approves Rs 567.83 crore of OPTCL's Rs 3,478.75 crore investment proposals",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "bfc8bc610ccfa6fddf150d36467de66810c140471fe41af95620208c402b3bf9",
+  "path": "/orders/pserc/2026/29-of-2026-bfc8bc",
+  "commission": "pserc",
+  "doc_type": "order",
+  "title": "Petition under Section 86(1) (1) & 86(1) (b) of the Electricity Act, 2003 read with Regulations 64, 68, 69...",
+  "case_number": "Petition No. 29 of 2026",
+  "date": "2026-12-18",
+  "source_url": "https://pserc.punjab.gov.in/pages/Final%20Order%20in%20various%20petitions%20of%202025-26.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/bfc8bc610ccfa6fd.pdf",
+  "draft": true,
+  "topics": [
+   "retail-tariff",
+   "generation-tariff",
+   "ppa-adoption"
+  ],
+  "significance": 4,
+  "parties": [
+   {
+    "name": "M/s AB Sugar Limited",
+    "role": "petitioner (Petition No. 73 of 2025)"
+   },
+   {
+    "name": "M/s Chadha Sugar and Industries Ltd",
+    "role": "petitioner (Petition No. 29 of 2026)"
+   },
+   {
+    "name": "The Bhogpur Co-op Sugar Mills, Ltd",
+    "role": "petitioner (Petition No. 31 of 2026)"
+   },
+   {
+    "name": "M/s Nawanshahr Power Pvt. Limited",
+    "role": "petitioner (Petition No. 32 of 2026)"
+   },
+   {
+    "name": "M/s Rana Sugar Limited",
+    "role": "petitioner (Petition No. 48 of 2026)"
+   },
+   {
+    "name": "M/s Golden Sandhar Mills Limited",
+    "role": "petitioner (Petition No. 49 of 2026)"
+   },
+   {
+    "name": "Punjab State Power Corporation Ltd.",
+    "role": "respondent (all petitions)"
+   },
+   {
+    "name": "CE/PP&R, Punjab State Power Corporation Ltd.",
+    "role": "respondent (Petition Nos. 73 of 2025, 31 of 2026 and 32 of 2026)"
+   },
+   {
+    "name": "Chief Engineer, Commercial, Punjab State Power Corporation Ltd.",
+    "role": "respondent (Petition No. 32 of 2026)"
+   },
+   {
+    "name": "Dy. Chief Engineer Electrical (Thermal Design), PSPCL, Patiala",
+    "role": "respondent (Petition No. 29 of 2026)"
+   },
+   {
+    "name": "Assistant Executive Engineer, Sub-Division 1, Bhogpur",
+    "role": "respondent (Petition No. 31 of 2026)"
+   },
+   {
+    "name": "Assistant Executive Engineer, Suburban, Punjab State Power Corporation Ltd, Nawashahar",
+    "role": "respondent (Petition No. 32 of 2026)"
+   },
+   {
+    "name": "Assistant Executive Engineer, DS Subdivision PSPCL, Gudiwala",
+    "role": "respondent (Petition No. 73 of 2025)"
+   },
+   {
+    "name": "Assistant Executive Engineer, DS Sub-Division, PSPCL, Sh. Hargobindpur",
+    "role": "respondent (Petition No. 29 of 2026)"
+   },
+   {
+    "name": "Principal Accountant General (Audit) Punjab",
+    "role": "respondent (Petition Nos. 29 of 2026 and 31 of 2026)"
+   }
+  ],
+  "issue": "Whether PSPCL could treat co-generation plants as consumers for power drawn through their 66 kV evacuation lines and bill them LS-tariff fixed charges on a deemed demand of 15% of plant capacity, together with service connection charges and commitment charges, and could direct them to surrender their 11 kV connections; and whether the demands were barred by Order II Rule 2 CPC or by limitation under Section 56(2) of the Electricity Act, 2003.",
+  "outcome": "The Commission held that start-up power drawn through the 66 kV evacuation lines in the disputed periods is to be charged at the Start-up tariff of the relevant years, that no service connection charges or commitment charges are recoverable, and that PSPCL cannot coerce surrender of 11 kV connections where Clause 19 of the Supply Code is complied with. It rejected the objections based on Order II Rule 2 CPC and limitation, directed PSPCL to act on these findings and disposed of the petitions.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "flow",
+    "title": "How start-up power drawn through a 66 kV evacuation line is to be charged",
+    "items": [
+     {
+      "label": "Co-gen plant draws start-up power on its 66 kV line",
+      "basis": [
+       "p18.5",
+       "p20.3",
+       "p20.4"
+      ],
+      "detail": "A generator drawing start-up power through its evacuation line cannot ordinarily be considered a consumer.",
+      "otherwise": "If it becomes or has become a consumer on 66 kV, Clause 2.2.0 of the PPA applies."
+     },
+     {
+      "label": "Start-up tariff of the relevant years applies",
+      "basis": [
+       "p18.5",
+       "p19.5",
+       "p20.2",
+       "p20.3"
+      ],
+      "detail": "Single part tariff without fixed charges, up to a contract demand of 15% of the highest-rated unit capacity."
+     },
+     {
+      "label": "Demand above the 15% limit",
+      "basis": [
+       "p20.3"
+      ],
+      "detail": "Demand surcharge, if any, applies on the basis of the MDI as per the tariff schedule for the respective years."
+     },
+     {
+      "label": "Start-up power agreement",
+      "basis": [
+       "p20.3",
+       "p20.4"
+      ],
+      "detail": "To be executed immediately; the Start-up tariff schedule applies even if no agreement has been executed till date."
+     },
+     {
+      "label": "No service connection charges",
+      "basis": [
+       "p28.5"
+      ],
+      "detail": "Not recoverable for start-up supply through already existing evacuation lines."
+     },
+     {
+      "label": "No commitment charges",
+      "basis": [
+       "p29.6",
+       "p30.1",
+       "p30.3"
+      ],
+      "detail": "None of the petitioner plants is a captive power plant, so the CPP Regulations charge of Rs. 35 per kVA per month does not apply."
+     }
+    ],
+    "note": "As decided by the Commission for the six petitioner co-generation plants."
+   },
+   {
+    "type": "bars",
+    "title": "Amounts PSPCL demanded from each co-generation plant",
+    "items": [
+     {
+      "label": "AB Sugar (principal, 01/18–01/23)",
+      "basis": [
+       "p3.2",
+       "p7.10"
+      ],
+      "value": 15657909,
+      "tag": "PSPCL's demand"
+     },
+     {
+      "label": "Chadha Sugar (incl. interest, 4/19–12/24)",
+      "basis": [
+       "p4.2",
+       "p7.13"
+      ],
+      "value": 71399835,
+      "tag": "PSPCL's demand"
+     },
+     {
+      "label": "Bhogpur (incl. interest, 01/21–11/22)",
+      "basis": [
+       "p1.2",
+       "p7.11"
+      ],
+      "value": 10347519,
+      "tag": "PSPCL's demand"
+     },
+     {
+      "label": "Nawanshahr Power (incl. ACD, SCC; 08/17–06/25)",
+      "basis": [
+       "p2.1",
+       "p7.16"
+      ],
+      "value": 65369648,
+      "tag": "PSPCL's demand"
+     },
+     {
+      "label": "Golden Sandhar (fixed charges, 01/18–04/23)",
+      "basis": [
+       "p7.14",
+       "p7.18"
+      ],
+      "value": 12150089,
+      "tag": "PSPCL's demand"
+     }
+    ],
+    "unit": "Rs",
+    "note": "PSPCL's demands as challenged, not Commission findings. Make-up differs: some include interest, others security or connection charges."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Six co-generation plants challenged PSPCL's demands and directions concerning power drawn through their 66 kV evacuation lines. After audit observations, PSPCL had asked them to become consumers on those lines and raised arrear bills with fixed charges on a deemed demand of 15% of plant capacity. The Commission held that none of the petitioners was a consumer on the 66 kV lines in the disputed periods, so Article 2.2.0 of the PPAs did not apply. Following an APTEL judgment of 24.05.2011 and its own earlier orders, it held that a generator drawing start-up power cannot ordinarily be considered a consumer. Such power must be charged at the Start-up tariff of the relevant years, a single part tariff without fixed charges, with any demand surcharge above 15% of the highest rated unit capacity. Start-up power agreements are to be executed immediately. PSPCL cannot coerce surrender of 11 kV connections where Clause 19 of the Supply Code is complied with. No service connection charges are recoverable for start-up supply through existing evacuation lines, and no commitment charges are leviable because none of the plants is a captive power plant. Objections under Order II Rule 2 CPC and Section 56(2) were rejected.",
+  "headline": "PSERC: co-gen plants pay start-up tariff, not fixed charges, on 66 kV evacuation-line drawal",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "008e3c6bf0026da02f60acfc1e638b7235b7e4a75d366f6ce53a594e4472ecb6",
+  "path": "/orders/pserc/2026/64-of-2026-008e3c",
+  "commission": "pserc",
+  "doc_type": "order",
+  "title": "Petition under Regulation 64, 68, 69, 70, 71 and 72 and other relevant provisions of chapter xiii of the co...",
+  "case_number": "Petition No. 64 of 2026",
+  "date": "2026-12-18",
+  "source_url": "https://pserc.punjab.gov.in/pages/Final%20Order%20in%20Pt.%20No.%2064%20of%202026.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/008e3c6bf0026da0.pdf",
+  "draft": true,
+  "topics": [
+   "open-access",
+   "wheeling",
+   "green-energy-oa",
+   "retail-tariff"
+  ],
+  "significance": 4,
+  "parties": [
+   {
+    "name": "Mohan Dai Oswal Cancer Treatment & Research Foundation",
+    "role": "petitioner"
+   },
+   {
+    "name": "Punjab State Power Corporation Limited (PSPCL)",
+    "role": "respondent"
+   },
+   {
+    "name": "Chief Engineer/PP&R, Punjab State Power Corporation Limited (PSPCL)",
+    "role": "respondent"
+   },
+   {
+    "name": "Deputy Chief Engineer/East Circle, Punjab State Power Corporation Limited (PSPCL), Ludhiana",
+    "role": "respondent"
+   },
+   {
+    "name": "Additional Superintending Engineer, Commercial, CMC and Focal Point Spl. Division, Punjab State Power Corporation Limited (PSPCL), Ludhiana",
+    "role": "respondent"
+   },
+   {
+    "name": "Assistant Executive Engineer, Commercial, CMC and Focal Point Spl. Division, Punjab State Power Corporation Limited (PSPCL), Ludhiana",
+    "role": "respondent"
+   },
+   {
+    "name": "Chief Engineer (DS – Centre) Ludhiana",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether the petition was maintainable before the Commission rather than the CGRF, and whether PSPCL could, relying on the proviso to Regulation 3 of the PSERC (Harnessing of Captive Power Generation) Regulations, 2022, reverse open access captive energy adjustments for 20.12.2024 to 09.04.2026 and demand Rs. 90,01,145 from a captive user that also had rooftop solar plants under net metering.",
+  "outcome": "The Commission held the petition maintainable and quashed PSPCL's communication dated 20.07.2026 and its demand of Rs. 90,01,145 in its entirety. It directed PSPCL to withdraw the petitioner's net metering benefit, and to add a rooftop solar declaration to its open access/connectivity forms and ensure inter-departmental verification before consenting to open access for captive users.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "timeline",
+    "title": "Open access periods, the disallowed period and the net metering removal",
+    "items": [
+     {
+      "label": "Medium-term open access, first year",
+      "basis": [
+       "p11.3"
+      ],
+      "start": "2024-12-21",
+      "end": "2025-12-20"
+     },
+     {
+      "label": "Medium-term open access, renewal",
+      "basis": [
+       "p11.3"
+      ],
+      "start": "2025-12-21",
+      "end": "2026-12-20"
+     },
+     {
+      "label": "Adjustments PSPCL treated as inadmissible",
+      "basis": [
+       "p1.3",
+       "p23.1"
+      ],
+      "start": "2024-12-20",
+      "end": "2026-04-09"
+     },
+     {
+      "label": "Petitioner asks for net metering to be removed",
+      "basis": [
+       "p23.3"
+      ],
+      "start": "2025-09-22"
+     },
+     {
+      "label": "PSPCL approves the removal",
+      "basis": [
+       "p23.3"
+      ],
+      "start": "2026-03-02"
+     },
+     {
+      "label": "Bidirectional meter replaced",
+      "basis": [
+       "p23.3"
+      ],
+      "start": "2026-04-09"
+     },
+     {
+      "label": "PSPCL demand memo",
+      "basis": [
+       "p1.3"
+      ],
+      "start": "2026-07-20"
+     },
+     {
+      "label": "Commission's order",
+      "basis": [
+       "p1.3"
+      ],
+      "start": "2026-12-18"
+     }
+    ],
+    "note": "The disallowed period is the one in PSPCL's memo of 20.07.2026, which the Commission quashed."
+   },
+   {
+    "type": "flow",
+    "title": "How the Commission read the proviso to Regulation 3",
+    "items": [
+     {
+      "label": "Captive user who is also a consumer of the licensee",
+      "basis": [
+       "p22.1",
+       "p22.5"
+      ],
+      "detail": "Covered by the Captive Power Generation Regulations, 2022; the petitioner became a captive user on 21.12.2024."
+     },
+     {
+      "label": "Not eligible for net metering in its premises",
+      "basis": [
+       "p22.1"
+      ],
+      "detail": "The proviso bars net metering, net billing or gross metering under the Rooftop Solar Regulations, 2021."
+     },
+     {
+      "label": "Captive and open access status unaffected",
+      "basis": [
+       "p22.1",
+       "p22.2",
+       "p22.3"
+      ],
+      "detail": "The disqualification operates on the net metering arrangement, not on the captive plant or open access status."
+     },
+     {
+      "label": "No power to reverse open access adjustments",
+      "basis": [
+       "p22.3",
+       "p22.4"
+      ],
+      "detail": "Regulation 3 is an eligibility provision, not a charging or penal one; nothing authorises billing wheeled captive power at retail tariff."
+     },
+     {
+      "label": "Result: demand quashed, net metering withdrawn",
+      "basis": [
+       "p24.2"
+      ],
+      "detail": "The memo of 20.07.2026 demanding Rs. 90,01,145 is set aside; PSPCL must withdraw the net metering benefit."
+     }
+    ]
+   },
+   {
+    "type": "bars",
+    "title": "PSPCL's computation of the demand",
+    "items": [
+     {
+      "label": "Energy value, ED, IDF and MT",
+      "basis": [
+       "p13.5",
+       "p14.1"
+      ],
+      "value": 10174488.87,
+      "tag": "PSPCL's computation"
+     },
+     {
+      "label": "Credit for UI charges",
+      "basis": [
+       "p14.1"
+      ],
+      "value": 1173344,
+      "tag": "PSPCL's computation",
+      "context": true
+     },
+     {
+      "label": "Net demand raised",
+      "basis": [
+       "p14.3",
+       "p24.2"
+      ],
+      "value": 9001145,
+      "tag": "PSPCL's claim, quashed"
+     }
+    ],
+    "unit": "Rs",
+    "note": "PSPCL's own figures, not the Commission's findings. The Commission quashed the demand in its entirety."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Mohan Dai Oswal Cancer Treatment & Research Foundation, a Ludhiana hospital and PSPCL bulk supply consumer, had rooftop solar plants under net metering and a separate captive solar plant wheeling power under medium-term open access. PSPCL's communication dated 20.07.2026 treated the open access adjustments from 20.12.2024 to 09.04.2026 as inadmissible and demanded Rs. 90,01,145. The Commission rejected PSPCL's objection that the dispute belonged before the CGRF: open access matters are excluded from grievances under the Forum and Ombudsman Regulations, 2016, and open access disputes lie before the Commission. On merits, it read the proviso to Regulation 3 of the Captive Power Generation Regulations, 2022 as making a captive user ineligible for net metering, not as affecting captive or open access status, and as an eligibility provision rather than a charging or penal one. It found that neither set of regulations authorises reversing open access captive adjustments and billing wheeled captive power at retail tariff, and noted PSPCL's own oversight and delay in removing net metering. The demand was quashed. PSPCL must withdraw the net metering benefit, add a rooftop solar declaration to its open access forms and verify between departments before granting consent.",
+  "headline": "PSERC quashes PSPCL's Rs 90 lakh demand on a hospital's captive solar open access adjustments",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "83496b60223fe493c3bc9afe7446299d341022b3a9059109a3206324b12705e6",
+  "path": "/orders/uerc/2026/uttarakhand-power-corporation-ltd-application-seeking-approv-83496b",
+  "commission": "uerc",
+  "doc_type": "order",
+  "title": "Uttarakhand Power Corporation Ltd.",
+  "case_number": null,
+  "date": "2026-12-18",
+  "source_url": "https://cdnbbsr.s3waas.gov.in/s3cf05968255451bdefe3c5bc64d550517/uploads/2026/12/20261218950113280.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/83496b60223fe493.pdf",
+  "draft": true,
+  "topics": [
+   "retail-tariff",
+   "arr-true-up"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Uttarakhand Power Corporation Ltd.",
+    "role": "petitioner"
+   }
+  ],
+  "issue": "Whether to grant post facto approval to UPCL's computation and recovery of the Fuel and Power Purchase Cost Adjustment (FPPCA) for the quarter ending June, 2026 under Regulation 83 of the UERC MYT Regulations, 2024, and whether to allow carry forward of the over-recovery of Rs. 2.22 Crore.",
+  "outcome": "The Commission found the computation in order and approved FPPCA of Rs. 156.52 Crore for the quarter ending June, 2026, subject to truing up for FY 2026-27. It allowed adjustment of the Rs. 2.22 Crore over-recovery, as ad-interim, alongwith the FPPCA for November, 2026 to be billed in February, 2027.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Incremental power purchase cost and FPPCA billed against it, by month",
+    "items": [
+     {
+      "label": "April 2026 cost",
+      "basis": [
+       "p2.9"
+      ],
+      "value": 108.09,
+      "tag": "cost to be charged"
+     },
+     {
+      "label": "Billed on June 2026 consumption",
+      "basis": [
+       "p2.9"
+      ],
+      "value": 102.09,
+      "tag": "billed"
+     },
+     {
+      "label": "May 2026 cost",
+      "basis": [
+       "p2.9"
+      ],
+      "value": 23.97,
+      "tag": "cost to be charged"
+     },
+     {
+      "label": "Billed on July 2026 consumption",
+      "basis": [
+       "p2.9"
+      ],
+      "value": 24.66,
+      "tag": "billed"
+     },
+     {
+      "label": "June 2026 cost",
+      "basis": [
+       "p2.9"
+      ],
+      "value": 24.46,
+      "tag": "cost to be charged"
+     },
+     {
+      "label": "Billed on August 2026 consumption",
+      "basis": [
+       "p2.9"
+      ],
+      "value": 31.99,
+      "tag": "billed"
+     }
+    ],
+    "unit": "Rs. Crore",
+    "note": "UPCL's figures, found in order by the Commission and subject to truing up. Each month's cost is billed on consumption two months later."
+   },
+   {
+    "type": "timeline",
+    "title": "Brought forward amount of (minus) Rs. 1.39 Crore and this approval: sequence of dates",
+    "items": [
+     {
+      "label": "UPCL notifies FPPCA for March 2026",
+      "basis": [
+       "p9.6",
+       "p10.3"
+      ],
+      "start": "2026-04-25"
+     },
+     {
+      "label": "Order directing adjustment in March 2026 FPPCA",
+      "basis": [
+       "p9.4",
+       "p9.6"
+      ],
+      "start": "2026-05-15"
+     },
+     {
+      "label": "Commission's order observing delay in adjustment",
+      "basis": [
+       "p9.6"
+      ],
+      "start": "2026-09-02"
+     },
+     {
+      "label": "UPCL files petition for quarter ending June 2026",
+      "basis": [
+       "p1.10"
+      ],
+      "start": "2026-10-27"
+     },
+     {
+      "label": "Order approving FPPCA of Rs. 156.52 Crore",
+      "basis": [
+       "p1.9",
+       "p10.6"
+      ],
+      "start": "2026-12-18"
+     },
+     {
+      "label": "Rs. 2.22 Crore over-recovery adjusted in billing",
+      "basis": [
+       "p11.5"
+      ],
+      "start": "2027-02-01",
+      "end": "2027-02-28"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "title": "How FPPCA is charged, carried forward and approved under Regulation 83",
+    "items": [
+     {
+      "label": "Cost varies in month n",
+      "basis": [
+       "p5.5"
+      ],
+      "detail": "FPPCA is computed on actual variation in fuel and power purchase costs, not on estimated or expected variation."
+     },
+     {
+      "label": "Charged from month n+2",
+      "basis": [
+       "p5.6",
+       "p5.7"
+      ],
+      "detail": "Charged without prior approval of the Commission, e.g. June FPPCA on consumption of August billed in September."
+     },
+     {
+      "label": "Under or over recovery carried forward",
+      "basis": [
+       "p5.6",
+       "p5.9"
+      ],
+      "detail": "Carried forward to the next consumption month and adjusted within the next quarter.",
+      "otherwise": "An amount still pending after three months is adjusted through the post facto approval process."
+     },
+     {
+      "label": "Licensee files quarterly details",
+      "basis": [
+       "p5.10"
+      ],
+      "detail": "Details, computations and supporting documents within 45 days of the end of the next quarter, for post facto approval."
+     },
+     {
+      "label": "Commission examines and approves",
+      "basis": [
+       "p5.11",
+       "p5.12"
+      ],
+      "detail": "Approves with modifications, if required; any variation is adjusted in FPPCA computations of subsequent months."
+     },
+     {
+      "label": "True up on audited accounts",
+      "basis": [
+       "p10.6"
+      ],
+      "detail": "FPPCA of Rs. 156.52 Crore for the quarter is to be trued up at the truing up of FY 2026-27."
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "UPCL sought post facto approval of the Fuel and Power Purchase Cost Adjustment (FPPCA) for April to June 2026. It reported incremental power purchase cost of Rs. 156.52 Crore against Rs. 158.74 Crore billed, an over-recovery of Rs. 2.22 Crore. The Commission accepted UPCL's approved average power purchase rate of Rs. 5.59/kWh, derived from the tariff order for FY 2026-27, and relied on the power purchase data UPCL submitted. UPCL had adjusted a brought forward amount of (minus) Rs. 1.39 Crore in April 2026 instead of March 2026 as earlier directed. The Commission accepted this because the March FPPCA had been notified before that direction was issued, and advised UPCL to follow such directions within the specified period in future or report deviations in time. It approved FPPCA of Rs. 156.52 Crore for the quarter, subject to truing up on audited accounts for FY 2026-27. Because the over-recovery cannot be verified without audited commercial statements, its adjustment was allowed as ad-interim alongwith the FPPCA for November 2026, billed in February 2027. UPCL must keep category-wise records and continue uploading FPPCA details by the 28th of each preceding month.",
+  "headline": "UERC approves UPCL's Rs 156.52 crore FPPCA for April-June 2026; Rs 2.22 crore over-recovery adjusted",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "d16324533da468b8b6da1d73fe221537d849f7f7acb447b2b5daeacf64ba8709",
+  "path": "/orders/uperc/2026/2402-of-2026-d16324",
+  "commission": "uperc",
+  "doc_type": "order",
+  "title": "Order dated 22/12/26 for- 2402 of 2026 - Spaark Bresson WTE Pvt. Ltd. - Approval of provisional tariff from...",
+  "case_number": "Petition No. 2402 of 2026",
+  "date": "2026-12-22",
+  "source_url": "https://www.uperc.org/App_File/Pt-no-2402of2026SpaarkBresson-22-12-2026-PDF1222202652230PM.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/d16324533da468b8.pdf",
+  "draft": true,
+  "topics": [
+   "generation-tariff",
+   "ppa-adoption"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "M/s Spaark Bresson WTE Private Ltd. (SBWPL)",
+    "role": "petitioner"
+   },
+   {
+    "name": "Uttar Pradesh Power Corporation Limited (UPPCL)",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether a provisional tariff should be approved, from the second year after commercial operation, for supply of 21 MW to UPPCL from SBWPL's 24.70 MW municipal solid waste based waste-to-energy plant at Kuberpur, Agra, and whether the revised scheduled commissioning date of April 2027 and the Supplementary PPA dated 28.04.2025 should be approved.",
+  "outcome": "The Commission decided that the agreed first-year tariff of Rs. 6.90/kWh shall continue as a provisional tariff from the second year of operation until final tariff determination, which will be subject to CERC's ceiling capital cost norms for the year of COD. It acknowledged the SCOD as 30.04.2027, declined to approve the SPPA dated 28.04.2025 and directed the parties to execute a fresh SPPA aligned with the order.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Provisional tariff continued by the Commission and the tariff the petitioner computed",
+    "items": [
+     {
+      "label": "Agreed first-year tariff, continued provisionally",
+      "basis": [
+       "p15.3"
+      ],
+      "value": 6.9,
+      "tag": "provisional (Commission)"
+     },
+     {
+      "label": "Tariff computed by the petitioner",
+      "basis": [
+       "p9.3",
+       "p10.1"
+      ],
+      "value": 11.0,
+      "tag": "petitioner's claim",
+      "context": true
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "Rs. 11.00 is the petitioner's own computation on CERC RE Tariff Regulations, 2024 parameters; the Commission did not adopt it."
+   },
+   {
+    "type": "flow",
+    "title": "How the tariff applies from COD until final determination",
+    "items": [
+     {
+      "label": "First year of operation after COD",
+      "basis": [
+       "p15.3"
+      ],
+      "detail": "Agreed tariff of Rs. 6.90/kWh applies."
+     },
+     {
+      "label": "Second year onwards",
+      "basis": [
+       "p15.3"
+      ],
+      "detail": "Rs. 6.90/kWh continues as a provisional tariff until the final tariff is determined."
+     },
+     {
+      "label": "Petitioner approaches the Commission upon actual COD",
+      "basis": [
+       "p15.4",
+       "p15.5"
+      ],
+      "detail": "With COD certificate, audited accounts, actual capital expenditure, DPR, work orders and justification for cost and time overrun."
+     },
+     {
+      "label": "Prudence check",
+      "basis": [
+       "p15.3"
+      ],
+      "detail": "Subject to ceiling capital cost norms specified by CERC for the year in which the plant actually achieves COD."
+     },
+     {
+      "label": "Final project-specific tariff",
+      "basis": [
+       "p15.3"
+      ],
+      "detail": "Determined by the Commission in terms of clause 4.3 of Schedule-I of the 2024 Captive and Renewable Energy Regulations."
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "title": "From the lender's hold to the scheduled commissioning date",
+    "items": [
+     {
+      "label": "SBI keeps the financing proposal on hold",
+      "basis": [
+       "p6.5",
+       "p14.6"
+      ],
+      "start": "2026-01-21"
+     },
+     {
+      "label": "Earlier Petition No. 2373 of 2026 filed",
+      "basis": [
+       "p7.1",
+       "p7.2"
+      ],
+      "start": "2026-03-25"
+     },
+     {
+      "label": "Present petition filed",
+      "basis": [
+       "p11.8"
+      ],
+      "start": "2026-07-09"
+     },
+     {
+      "label": "Amended petition filed",
+      "basis": [
+       "p11.8"
+      ],
+      "start": "2026-10-14"
+     },
+     {
+      "label": "Final hearing",
+      "basis": [
+       "p2.11",
+       "p11.8"
+      ],
+      "start": "2026-10-15"
+     },
+     {
+      "label": "SCOD acknowledged by the Commission",
+      "basis": [
+       "p15.6"
+      ],
+      "start": "2027-04-30"
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Spaark Bresson WTE Private Ltd. asked UPERC for a provisional tariff from the second year after commercial operation for 21 MW supplied to UPPCL from its 24.70 MW municipal solid waste plant at Kuberpur, Agra. It said its lender had put the financing proposal on hold until the tariff from the second year was clarified. The parties had already agreed Rs. 6.90/kWh for the first year, and UPPCL did not object to continuing that rate provisionally. The Commission noted that clause 4.3 of Schedule-I of its 2024 Captive and Renewable Energy Regulations provides for a project-specific tariff for such plants, but that it has yet to frame regulations for determining it. It decided that Rs. 6.90/kWh shall continue as a provisional tariff from the second year until final determination after a prudence check, subject to CERC's ceiling capital cost norms for the year of COD. The petitioner must approach the Commission upon actual COD with audited accounts, actual capital expenditure and related details. The Commission acknowledged the SCOD as 30.04.2027, said the associated cost overrun may be admitted after prudence check, declined to approve the Supplementary PPA dated 28.04.2025 and directed a fresh one.",
+  "headline": "UPERC continues Rs 6.90/kWh as provisional tariff for Agra waste-to-energy plant beyond first year",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "91bc364f37fe4ee18cde62b03d23049938eeded77bddae7f12bfebe2de78d309",
+  "path": "/orders/uperc/2026/2437-of-2026-91bc36",
+  "commission": "uperc",
+  "doc_type": "order",
+  "title": "2437 of 2026 along with IA - NPCL - Seeking prior approval of additional deviations from the Model Bidding...",
+  "case_number": "Petition No. 2437 of 2026",
+  "date": "2026-12-22",
+  "source_url": "https://www.uperc.org/App_File/Pt-no-2437of2026NPCL-22-12-2026-PDF1222202652514PM.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/91bc364f37fe4ee1.pdf",
+  "draft": true,
+  "topics": [
+   "ppa-adoption",
+   "generation-tariff"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Noida Power Company Limited (NPCL)",
+    "role": "petitioner"
+   }
+  ],
+  "issue": "Whether to grant prior approval to the additional deviations from the Model Bidding Documents and the Thermal Guidelines that NPCL proposed, following queries from prospective bidders, in the Bid Documents for its procurement of 100 MW of long-term coal-based thermal power.",
+  "outcome": "The Commission approved all eight additional deviations, subject to the safeguards, conditions and clarifications in the order, and approved the tender documents. It directed NPCL to publish the revised Bid Documents through a corrigendum on the DEEP portal and to file an affidavit that the deviations in the final Bid Documents are confined to those sought and approved.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "flow",
+    "title": "Past-availability test for projects bidding in NPCL's 100 MW thermal tender",
+    "items": [
+     {
+      "label": "At least 36 months of commercial operation",
+      "basis": [
+       "p11.4",
+       "p5.6"
+      ],
+      "detail": "Must have achieved cumulative actual availability of at least 85% during the preceding 36 months.",
+      "otherwise": "With fewer than 36 months of operation, the 24-month test applies."
+     },
+     {
+      "label": "At least 24 but less than 36 months",
+      "basis": [
+       "p11.4",
+       "p5.6"
+      ],
+      "detail": "Must have achieved cumulative actual availability of at least 85% during the preceding 24 months.",
+      "otherwise": "Projects with less than 24 months of commercial operation are not eligible."
+     },
+     {
+      "label": "Auditor's Certificate",
+      "basis": [
+       "p11.4"
+      ],
+      "detail": "The Bidder submits an Auditor's Certificate certifying cumulative actual availability for the applicable period."
+     },
+     {
+      "label": "Deviation approved",
+      "basis": [
+       "p7.1",
+       "p11.4"
+      ],
+      "detail": "The Commission approved the deviation, saying it does not dilute the minimum availability benchmark of 85%."
+     }
+    ],
+    "note": "Months of commercial operation are counted as of the Bid Submission Date."
+   },
+   {
+    "type": "bars",
+    "title": "Station Heat Rate in the bid documents, before and after the approved revision",
+    "items": [
+     {
+      "label": "Earlier SHR",
+      "basis": [
+       "p8.3",
+       "p6.1"
+      ],
+      "value": 2300,
+      "tag": "before",
+      "context": true
+     },
+     {
+      "label": "Revised SHR",
+      "basis": [
+       "p8.4",
+       "p6.1"
+      ],
+      "value": 2450,
+      "tag": "approved"
+     }
+    ],
+    "unit": "kcal/kWh",
+    "note": "Revised to accommodate sub-critical generating stations; fuel charges remain governed by the PSA."
+   },
+   {
+    "type": "timeline",
+    "title": "NPCL 100 MW thermal tender: key dates",
+    "items": [
+     {
+      "label": "Tender floated on DEEP portal",
+      "basis": [
+       "p3.4",
+       "p4.5"
+      ],
+      "start": "2026-09-09"
+     },
+     {
+      "label": "Pre-bid meeting",
+      "basis": [
+       "p3.4",
+       "p6.4"
+      ],
+      "start": "2026-09-21"
+     },
+     {
+      "label": "Order approving the procurement (Petition 2419)",
+      "basis": [
+       "p3.3",
+       "p5.3"
+      ],
+      "start": "2026-10-07"
+     },
+     {
+      "label": "Hearing on additional deviations",
+      "basis": [
+       "p2.10",
+       "p4.5"
+      ],
+      "start": "2026-12-15"
+     },
+     {
+      "label": "Order approving eight deviations",
+      "basis": [
+       "p14.7",
+       "p10.8"
+      ],
+      "start": "2026-12-22"
+     },
+     {
+      "label": "15-year supply period commences",
+      "basis": [
+       "p3.3",
+       "p5.3"
+      ],
+      "start": "2028-04-01"
+     }
+    ],
+    "note": "Substitute power for Supplier-attributable delay is allowed for up to 12 months from 01.04.2028."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Noida Power Company Limited (NPCL) sought prior approval for additional deviations from the Model Bidding Documents and Thermal Guidelines in its tender for 100 MW of coal-based thermal power for 15 years from 01.04.2028. The Commission said relaxations must be examined for their effect on tariff competitiveness, reliability of supply and consumer interests, not only bidder participation. It approved all eight deviations, subject to conditions. Projects with at least 24 months of commercial operation may bid if they show 85% availability over the applicable period. Coal may be sourced under the SHAKTI Policy, 2019 or the Revised SHAKTI Policy, 2025. A five-year contract extension requires mutual agreement. Station Heat Rate is revised from 2,300 to 2,450 kcal/kWh. Coal may move by any permissible mode, with cost capped at the lower of 110% of rail freight or actual cost. Bidders without an LoA or FSA may give an undertaking. Substitute power at the PSA tariff is allowed for up to 12 months where the Supplier delays commencement. Fixed Charges follow monthly availability, capped at 85%. NPCL must issue a corrigendum on the DEEP portal and file an affidavit that the final deviations are limited to those approved.",
+  "headline": "NPCL wins approval for eight more deviations in its 100 MW coal power tender",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
  }
 ]
