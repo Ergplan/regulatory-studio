@@ -15530,5 +15530,1821 @@
   "language": "en",
   "sample": false,
   "links": []
+ },
+ {
+  "id": "dbe24603e099e3c73b54b094fe5116cd5ea0382df2aa6a5522d1c3e4c47a393b",
+  "path": "/orders/aperc/2026/06-of-2026-dbe246",
+  "commission": "aperc",
+  "doc_type": "order",
+  "title": "Order in OP No 06 of 2026 in the matter of Fuel Cost Adjustment (FCA) beyond 15% of the base variable cost...",
+  "case_number": "OP No 06 of 2026",
+  "date": null,
+  "source_url": "https://aperc.gov.in/upload/1798113142_be22d33262a8a862ab98.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/dbe24603e099e3c7.pdf",
+  "draft": true,
+  "topics": [
+   "generation-tariff"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Andhra Pradesh Power Generation Corporation Limited (APGENCO)",
+    "role": "petitioner"
+   },
+   {
+    "name": "Southern Power Distribution Company of Andhra Pradesh Limited (APSPDCL)",
+    "role": "respondent"
+   },
+   {
+    "name": "Eastern Power Distribution Company of Andhra Pradesh Limited (APEPDCL)",
+    "role": "respondent"
+   },
+   {
+    "name": "Andhra Pradesh Central Power Distribution Corporation Limited (APCPDCL)",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether APGENCO may recover Rs. 236.96 crore of fuel cost adjustment (FCA) for FY 2023-24 that exceeded 15% of the base variable cost at its thermal stations, which the three APDISCOMs had withheld.",
+  "outcome": "The Commission approved the full Rs. 236.96 crore. The APDISCOMs must pay the balance within 30 days, in proportion to the energy supplied to each. Any later credit or compensation from MCL or SCCL for FY 2023-24 must be passed on to the APDISCOMs.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "FY 2023-24 fuel cost: actual, claimed on norms, and admitted by the DISCOMs",
+    "items": [
+     {
+      "label": "Actual fuel cost as per books",
+      "basis": [
+       "p24.4",
+       "p24.9"
+      ],
+      "value": 8655.25,
+      "tag": "actual, absorbed above norms",
+      "context": true
+     },
+     {
+      "label": "FCA claim computed on APERC norms",
+      "basis": [
+       "p24.4",
+       "p24.9"
+      ],
+      "value": 8320.42,
+      "tag": "petitioner's claim"
+     },
+     {
+      "label": "Variable cost admitted by APDISCOMs",
+      "basis": [
+       "p24.4",
+       "p24.9"
+      ],
+      "value": 8083.46,
+      "tag": "paid up to 15% ceiling"
+     }
+    ],
+    "unit": "Rs crore",
+    "note": "APGENCO's figures from Table 13. The Commission approved the Rs 236.96 crore gap between the claim and the amount admitted."
+   },
+   {
+    "type": "bars",
+    "title": "FCA in excess of the 15% ceiling, by station, FY 2023-24",
+    "items": [
+     {
+      "label": "Dr. NTTPS I-III",
+      "basis": [
+       "p3.6",
+       "p3.11"
+      ],
+      "value": 138.4,
+      "tag": "claimed"
+     },
+     {
+      "label": "Dr. NTTPS IV",
+      "basis": [
+       "p3.6",
+       "p3.11"
+      ],
+      "value": 62.63,
+      "tag": "claimed"
+     },
+     {
+      "label": "RTPP-I",
+      "basis": [
+       "p3.6",
+       "p3.11"
+      ],
+      "value": 5.67,
+      "tag": "claimed"
+     },
+     {
+      "label": "RTPP-II",
+      "basis": [
+       "p3.6",
+       "p3.11"
+      ],
+      "value": 6.0,
+      "tag": "claimed"
+     },
+     {
+      "label": "RTPP-III",
+      "basis": [
+       "p3.6",
+       "p3.11"
+      ],
+      "value": 2.66,
+      "tag": "claimed"
+     },
+     {
+      "label": "RTPP-IV",
+      "basis": [
+       "p3.6",
+       "p3.11"
+      ],
+      "value": 21.6,
+      "tag": "claimed"
+     }
+    ],
+    "unit": "Rs crore",
+    "note": "Amounts as claimed by APGENCO. The Commission's recomputation matched them, and it approved the Rs 236.96 crore total."
+   },
+   {
+    "type": "bars",
+    "title": "Dr. NTTPS: components of the increase in variable cost over base, FY 2023-24",
+    "items": [
+     {
+      "label": "Coal price effect",
+      "basis": [
+       "p12.6",
+       "p12.7"
+      ],
+      "value": 580.2,
+      "tag": "Commission's computation"
+     },
+     {
+      "label": "GCV effect",
+      "basis": [
+       "p12.6",
+       "p12.7"
+      ],
+      "value": 120.9,
+      "tag": "Commission's computation"
+     },
+     {
+      "label": "Oil price effect",
+      "basis": [
+       "p13.2",
+       "p13.8"
+      ],
+      "value": 27.7,
+      "tag": "Commission's computation"
+     },
+     {
+      "label": "15% band allowed",
+      "basis": [
+       "p13.2",
+       "p13.8"
+      ],
+      "value": 529.3,
+      "tag": "ceiling band",
+      "context": true
+     }
+    ],
+    "unit": "Rs crore",
+    "note": "The Commission's decomposition for Dr. NTTPS Stages I-III and IV combined. The 15% band is shown for comparison."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "APGENCO asked APERC to approve Rs. 236.96 crore of fuel cost adjustment (FCA) for FY 2023-24 that exceeded 15% of the base variable cost for its thermal stations. The three APDISCOMs had paid FCA up to the 15% ceiling and withheld the balance. The Commission held that the 15% limit is a payment control and a trigger for scrutiny, not a cap on recoverable cost. Its prudence check found that the claim was computed on normative station heat rate, auxiliary consumption and oil consumption, and that APGENCO had absorbed Rs. 334.83 crore of actual fuel cost above the normative computation. It attributed the excess to notified coal price increases, lower GCV caused by grade slippage at source, and higher oil prices. It held that using washed coal was prudent, that rail-sea-rail freight is admissible, and that APGENCO should not bear the GCV decline. It rejected the objection that MCL and SCCL should have been joined as parties. The DISCOMs must pay the approved amount within 30 days, in proportion to their energy shares. Any later credit from the coal companies for FY 2023-24 must be passed on within 30 days of realisation. The DISCOMs must also verify Form-15 data every month on a random-sample basis.",
+  "headline": "APERC approves Rs 236.96 crore APGENCO fuel cost adjustment beyond 15% ceiling",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "1452f40ad61327ea98b1a70e9b5e6c582a3b537c842168c123a379da0e2b68b4",
+  "path": "/orders/derc/2026/57-2026-1452f4",
+  "commission": "derc",
+  "doc_type": "order",
+  "title": "Petition filed by Tata Power Delhi Distribution Limited under Section 86 (1)(b) and 86(1)(e) of the Electri...",
+  "case_number": "Petition No. 57/2026",
+  "date": "2026-12-23",
+  "source_url": "https://www.derc.gov.in/sites/default/files/Final%20Order%20in%20Petition%20No.%2057_2026_22.12.2026.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/1452f40ad61327ea.pdf",
+  "draft": true,
+  "topics": [
+   "ppa-adoption",
+   "dsm",
+   "connectivity-gna"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Tata Power Delhi Distribution Ltd. (TPDDL)",
+    "role": "petitioner"
+   }
+  ],
+  "issue": "Whether to approve TPDDL's draft Request for Qualification, Request for Proposal and Agreement for Procurement of Power for buying 200 MW of medium-term hydro power through competitive bidding. A second question was whether to approve, under Clause 4 of the MoP Guidelines, the deviations TPDDL proposed from the Model Bidding Documents.",
+  "outcome": "The Commission approved the procurement of 200 MW of medium-term hydro power through competitive bidding, and the bidding documents with the deviations set out in the order. It allowed some deviations as proposed, allowed some with changes and refused others. TPDDL must file a separate petition for approval of the PPA and adoption of tariff.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Power purchase tariffs noted by the Commission",
+    "items": [
+     {
+      "label": "TPDDL short-term tender, FY 2027-28 (RTC)",
+      "basis": [
+       "p36.3",
+       "p6.1"
+      ],
+      "value": 9.31,
+      "tag": "short-term tender"
+     },
+     {
+      "label": "Other discoms' short-term tenders FY 2027-28, low",
+      "basis": [
+       "p36.3"
+      ],
+      "value": 8.78,
+      "tag": "short-term tender"
+     },
+     {
+      "label": "Other discoms' short-term tenders FY 2027-28, high",
+      "basis": [
+       "p36.3"
+      ],
+      "value": 13.47,
+      "tag": "short-term tender"
+     },
+     {
+      "label": "Medium-term procurements 2025-26, low",
+      "basis": [
+       "p36.3"
+      ],
+      "value": 5.29,
+      "tag": "medium-term"
+     },
+     {
+      "label": "Medium-term procurements 2025-26, high",
+      "basis": [
+       "p36.3"
+      ],
+      "value": 7.1,
+      "tag": "medium-term"
+     },
+     {
+      "label": "TPDDL short-term bilateral avg, FY 2024-25",
+      "basis": [
+       "p36.3"
+      ],
+      "value": 6.42,
+      "tag": "weighted average",
+      "context": true
+     },
+     {
+      "label": "TPDDL short-term bilateral avg, FY 2025-26",
+      "basis": [
+       "p36.3"
+      ],
+      "value": 6.48,
+      "tag": "weighted average",
+      "context": true
+     },
+     {
+      "label": "TPDDL short-term bilateral avg, FY 2026-27",
+      "basis": [
+       "p36.3"
+      ],
+      "value": 5.74,
+      "tag": "weighted average",
+      "context": true
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "TPDDL's submissions, recorded by the Commission at para 10. Ranges are shown as their low and high ends."
+   },
+   {
+    "type": "bars",
+    "title": "TPDDL hydro requirement and tie-ups",
+    "items": [
+     {
+      "label": "Projected hydro requirement, FY 2027-28",
+      "basis": [
+       "p36.1"
+      ],
+      "value": 708,
+      "tag": "requirement"
+     },
+     {
+      "label": "Existing tied-up hydro capacity",
+      "basis": [
+       "p36.1"
+      ],
+      "value": 480,
+      "tag": "petitioner's submission"
+     },
+     {
+      "label": "Hydro portfolio with the 200 MW procurement",
+      "basis": [
+       "p36.1"
+      ],
+      "value": 680,
+      "tag": "after procurement"
+     },
+     {
+      "label": "Projected hydro requirement, FY 2028-29",
+      "basis": [
+       "p36.1"
+      ],
+      "value": 529,
+      "tag": "requirement",
+      "context": true
+     }
+    ],
+    "unit": "MW",
+    "note": "Requirement from the CEA Resource Adequacy Report (March 2026), as noted by the Commission. The tied-up capacity is TPDDL's own figure."
+   },
+   {
+    "type": "timeline",
+    "title": "Proposed tender start and the three contract supply seasons",
+    "items": [
+     {
+      "label": "e-Tender stage starts (proposed schedule)",
+      "basis": [
+       "p7.15"
+      ],
+      "start": "2027-01-01"
+     },
+     {
+      "label": "Supply season FY 2027-28 (May to October)",
+      "basis": [
+       "p1.3",
+       "p31.11"
+      ],
+      "start": "2027-05-01",
+      "end": "2027-10-31"
+     },
+     {
+      "label": "Supply season FY 2028-29 (May to October)",
+      "basis": [
+       "p1.3"
+      ],
+      "start": "2028-05-01",
+      "end": "2028-10-31"
+     },
+     {
+      "label": "Supply season FY 2029-30 (May to October)",
+      "basis": [
+       "p1.3"
+      ],
+      "start": "2029-05-01",
+      "end": "2029-10-31"
+     }
+    ],
+    "note": "Supply runs May to October each year. It can be extended by up to two years, to FY 2031-32, by mutual agreement with the Commission's prior approval."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Tata Power Delhi Distribution Ltd (TPDDL) sought approval of draft bidding documents to buy 200 MW of hydro power through competitive bidding. Supply would run from May to October each year, from FY 2027-28 to FY 2029-30, and could be extended by up to two years. TPDDL also sought approval of deviations from the MoP Model Bidding Documents. These included a single-part tariff, allowing hydro stations in neighbouring countries to bid, and a letter of credit in place of a default escrow account. The Commission noted a projected hydro requirement of 708 MW for FY 2027-28, against 480 MW already tied up. It also noted that an existing 200 MW medium-term hydro tie-up expires after summer 2027. TPDDL's short-term tender for FY 2027-28 discovered Rs 9.31/kWh. Medium-term procurements concluded in 2025-26 discovered Rs 5.29 to 7.10/kWh. The Commission approved the procurement and the documents with the deviations set out in the order. It allowed most deviations, but any extension of the contract must be on the same terms and at the same or lower tariff. It refused the proposed obligation on TPDDL to take 100% of scheduled energy. It also refused the changes to clauses 14.3 and 14.4 and to the change in law provisions. TPDDL must file a separate petition to approve the PPA and adopt the tariff.",
+  "headline": "DERC approves TPDDL bidding documents for 200 MW of medium-term summer hydro power",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "d56d002d8e21c69f844690ce88dd52f97f0a169ec313d2d527d132d41db93b53",
+  "path": "/orders/merc/2026/109-of-2026-d56d00",
+  "commission": "merc",
+  "doc_type": "order",
+  "title": "MERC order in Case No. 109 of 2026",
+  "case_number": "Case No. 109 of 2026",
+  "date": "2026-11-06",
+  "source_url": "https://merc.gov.in/orders-details/#case-no-109-of-2026",
+  "source_listing": true,
+  "pdf": "/pdf/d56d002d8e21c69f.pdf",
+  "draft": true,
+  "topics": [
+   "retail-tariff"
+  ],
+  "significance": 4,
+  "parties": [
+   {
+    "name": "Bhimashankar Sahakari Sakhar Karkhana Ltd.",
+    "role": "petitioner"
+   },
+   {
+    "name": "Maharashtra State Electricity Distribution Company Ltd. (MSEDCL)",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether a sugar factory supplied through two 132 kV feeders is a consumer availing \"multiple sources of supply\" under paragraph 7.26 of the MYT Order dated 28 March 2025 in Case No. 217 of 2024, and so liable to the 25% additional demand charge. The feeders come from separate bays of the same MSETCL substation and evacuate power from its two co-generation units.",
+  "outcome": "The Commission partly allowed the petition. It held that the 25% additional demand charge is not leviable on the petitioner's dual-feeder EHV arrangement and directed MSEDCL to stop levying it. MSEDCL must refund the amounts recovered as credits in later bills within one month, with interest under Section 62(6) of the Electricity Act, 2003 and the applicable provisions of the MYT Regulations, 2024.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "flow",
+    "title": "When the 25% additional demand charge applies, as read in this order",
+    "items": [
+     {
+      "label": "Consumer demanded a special system of supply",
+      "basis": [
+       "p15.10",
+       "p16.1"
+      ],
+      "detail": "Licensee may adopt a special system, including multiple sources, if the consumer demands it and it is technically feasible",
+      "otherwise": "The additional fixed charge proviso is not attracted"
+     },
+     {
+      "label": "Not just mandatory N-1 dual feeders",
+      "basis": [
+       "p20.2",
+       "p23.1"
+      ],
+      "detail": "Dual feeders forming part of the mandatory transmission-system configuration are not, on that basis alone, a special system",
+      "otherwise": "25% additional demand charge not leviable on such an EHV arrangement"
+     },
+     {
+      "label": "Additional demand charge",
+      "basis": [
+       "p20.1",
+       "p16.1"
+      ],
+      "detail": "Consumer billed an additional 25% of demand charges under para 7.26.8 of the MYT Order"
+     }
+    ],
+    "note": "How the Commission read Regulation 3.2 of the Supply Code Regulations, 2021 together with para 7.26 of the MYT Order"
+   },
+   {
+    "type": "timeline",
+    "title": "Key dates in Case No. 109 of 2026",
+    "items": [
+     {
+      "label": "MYT Order in Case No. 217 of 2024",
+      "basis": [
+       "p1.9"
+      ],
+      "start": "2025-03-28"
+     },
+     {
+      "label": "Petition filed",
+      "basis": [
+       "p1.9"
+      ],
+      "start": "2026-06-16"
+     },
+     {
+      "label": "Hearing on IA No. 114 of 2026",
+      "basis": [
+       "p7.3"
+      ],
+      "start": "2026-07-08"
+     },
+     {
+      "label": "E-hearing with similar petitions",
+      "basis": [
+       "p11.2"
+      ],
+      "start": "2026-07-21"
+     },
+     {
+      "label": "Order",
+      "basis": [
+       "p1.8"
+      ],
+      "start": "2026-11-06"
+     }
+    ]
+   },
+   {
+    "type": "bars",
+    "title": "Additional demand charge for multiple sources of supply: proposed and approved",
+    "items": [
+     {
+      "label": "MSEDCL proposal",
+      "basis": [
+       "p19.2"
+      ],
+      "value": 50,
+      "tag": "MSEDCL proposal",
+      "context": true
+     },
+     {
+      "label": "Approved in MYT Order",
+      "basis": [
+       "p20.1"
+      ],
+      "value": 25,
+      "tag": "approved"
+     }
+    ],
+    "unit": "%",
+    "note": "Share of demand charges; 50% was MSEDCL's proposal in the MYT proceedings"
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Bhimashankar Sahakari Sakhar Karkhana Ltd., a cooperative sugar factory with two co-generation units, asked MERC to clarify whether paragraph 7.26 of the MYT Order of 28 March 2025 in Case No. 217 of 2024 applies to it. That paragraph approved a 25% additional demand charge for consumers availing multiple sources of supply. MSEDCL had levied the charge since December 2025 because the factory is connected through two 132 kV feeders from separate bays at MSETCL's Kathapur EHV Substation. The feeders evacuate power from the two units, which have separate EPAs and tariffs. The Commission read Regulation 3.2 of the Supply Code Regulations, 2021 as allowing the charge only for a special system of supply demanded by a consumer. It found that N-1 redundancy is mandatory in transmission planning under the CEA criteria and the State Grid Code. It also found that MSEDCL does not operate or maintain the EHV feeders and that the arrangement arose from evacuation needs. Partly allowing the petition, it held that the charge cannot be levied on this arrangement and directed MSEDCL to stop levying it. MSEDCL must refund what it recovered as bill credits within one month, with interest under Section 62(6) of the Electricity Act, 2003.",
+  "headline": "MSEDCL to refund 25% extra demand charge on sugar factory's dual 132 kV evacuation feeders",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "925de4121a8ee90db83f10f0afee1bb6827a7bc7038a673b75a2e674134c1b1c",
+  "path": "/orders/merc/2026/201-of-2025-925de4",
+  "commission": "merc",
+  "doc_type": "order",
+  "title": "MERC order in Case No. 201 of 2025",
+  "case_number": "Case No. 201 of 2025",
+  "date": "2026-11-06",
+  "source_url": "https://merc.gov.in/orders-details/#case-no-201-of-2025",
+  "source_listing": true,
+  "pdf": "/pdf/925de4121a8ee90d.pdf",
+  "draft": true,
+  "topics": [
+   "wheeling",
+   "retail-tariff"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "M/s. Ramsons Industries Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "Maharashtra State Electricity Transmission Company Limited (MSETCL)",
+    "role": "respondent"
+   },
+   {
+    "name": "Maharashtra State Electricity Distribution Company Limited (MSEDCL)",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether the Commission should direct MSETCL and MSEDCL to provide EHV supply to Ramsons in a time-bound manner. Also whether Ramsons, supplied at 33 kV with a Contract Demand of 11,000 kVA, is entitled to Nil wheeling charges until EHV supply is available, and to a refund of wheeling charges collected since August 2024.",
+  "outcome": "The Petition was partly allowed. MSETCL must complete the 132/33 kV GIS Sub-station and associated EHV works for the connectivity granted on 17 March 2026 on priority. The wheeling charge claim was left to the CGRF, and Ramsons' Undertaking of 20 August 2024 is not to be treated as a waiver of, or bar to, that claim.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "timeline",
+    "title": "Ramsons' EHV connection request and this case, key dates",
+    "items": [
+     {
+      "label": "Undertaking not to claim EHV status (11 MVA load)",
+      "basis": [
+       "p5.3",
+       "p15.1"
+      ],
+      "start": "2024-08-20"
+     },
+     {
+      "label": "Application to raise load to 21 MVA at EHV level",
+      "basis": [
+       "p13.1"
+      ],
+      "start": "2025-07-12"
+     },
+     {
+      "label": "MSEDCL forwards application to MSETCL",
+      "basis": [
+       "p13.1"
+      ],
+      "start": "2025-07-17"
+     },
+     {
+      "label": "Petition filed",
+      "basis": [
+       "p1.8"
+      ],
+      "start": "2025-08-30"
+     },
+     {
+      "label": "Technical feasibility study completed",
+      "basis": [
+       "p13.1"
+      ],
+      "start": "2025-10-01"
+     },
+     {
+      "label": "Grid connectivity granted, 21 MW, Non-DDF",
+      "basis": [
+       "p13.1"
+      ],
+      "start": "2026-03-17"
+     },
+     {
+      "label": "Commission's order",
+      "basis": [
+       "p1.7"
+      ],
+      "start": "2026-11-06"
+     }
+    ],
+    "note": "Dates of the steps the Commission relied on to find no refusal or continuing inaction by MSETCL"
+   },
+   {
+    "type": "flow",
+    "title": "How Nil wheeling charges apply under the MYT and Clarificatory Orders, and who decides",
+    "items": [
+     {
+      "label": "Voltage level not available",
+      "basis": [
+       "p14.1"
+      ],
+      "detail": "Requisite voltage level not available in the area, certified by MSEDCL",
+      "otherwise": "Benefit not available; it is not automatic"
+     },
+     {
+      "label": "Billing demand maintained",
+      "basis": [
+       "p14.1"
+      ],
+      "detail": "Billing demand at the requisite voltage level for at least nine months in a financial year, or 75% of bills if billed less than a year",
+      "otherwise": "Benefit not available"
+     },
+     {
+      "label": "Nil wheeling charges",
+      "basis": [
+       "p14.1",
+       "p3.1"
+      ],
+      "detail": "Lower wheeling charges of the higher voltage apply once both conditions are met"
+     },
+     {
+      "label": "Disputed facts go to the CGRF",
+      "basis": [
+       "p14.1"
+      ],
+      "detail": "Whether the conditions are met, including whether the Nishant Feeder is an express feeder, is a billing grievance for the CGRF"
+     },
+     {
+      "label": "Undertaking is no bar",
+      "basis": [
+       "p15.1"
+      ],
+      "detail": "The CGRF must not treat the Undertaking of 20 August 2024 as a waiver of, or bar to, the claim"
+     }
+    ]
+   },
+   {
+    "type": "bars",
+    "title": "Ramsons' Contract Demand against the 33 kV supply limits",
+    "items": [
+     {
+      "label": "33 kV limit, outside Metro, non-express",
+      "basis": [
+       "p2.2",
+       "p12.2"
+      ],
+      "value": 10000,
+      "tag": "petitioner's statement",
+      "context": true
+     },
+     {
+      "label": "Contract Demand since August 2024",
+      "basis": [
+       "p13.1"
+      ],
+      "value": 11000,
+      "tag": "existing"
+     },
+     {
+      "label": "33 kV limit, Metro area or express feeder",
+      "basis": [
+       "p2.2"
+      ],
+      "value": 20000,
+      "tag": "petitioner's statement",
+      "context": true
+     },
+     {
+      "label": "Proposed demand (about)",
+      "basis": [
+       "p2.2",
+       "p12.1"
+      ],
+      "value": 21000,
+      "tag": "petitioner's plan"
+     }
+    ],
+    "unit": "kVA",
+    "note": "The 33 kV limits are as the Petitioner states them. The Commission left it to the CGRF to decide whether the feeder is an express feeder."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Ramsons Industries Limited is supplied by MSEDCL at 33 kV with a Contract Demand of 11,000 kVA. It asked MERC to direct MSETCL and MSEDCL to provide EHV supply, to levy Nil wheeling charges until EHV supply is available, and to refund wheeling charges collected since August 2024. MSEDCL and MSETCL argued that the wheeling charge claim was a billing dispute for the Consumer Grievance Redressal Forum (CGRF). The Commission held that creating EHV infrastructure falls within its jurisdiction. It found no refusal or continuing inaction, because MSETCL had granted grid connectivity for 21 MW under the Non-DDF scheme on 17 March 2026. It directed MSETCL to complete the 132/33 kV GIS Sub-station and associated EHV works on priority. On wheeling charges, the Commission said that checking the twin conditions in its MYT Order of 30 March 2020 and Clarificatory Order of 30 April 2020 needs consumer-specific facts that the parties dispute, including whether the Nishant Feeder is an express feeder. Following the Supreme Court in Lloyds Steel, it held that this is a billing grievance for the CGRF. The CGRF must not treat Ramsons' Undertaking of 20 August 2024, not to claim EHV status, as a waiver of, or bar to, the claim.",
+  "headline": "Ramsons' Nil wheeling charge claim goes to CGRF; MSETCL to complete GIS sub-station on priority",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "14c54270efa92271d82fa957e705decfde7f52c7ffee55e596a65c9549e24e09",
+  "path": "/orders/merc/2026/218-of-2026-and-ia-no-194-of-2026-14c542",
+  "commission": "merc",
+  "doc_type": "order",
+  "title": "MERC order in Case No. 218 of 2026 and IA No. 194 of 2026",
+  "case_number": "Case No. 218 of 2026 and IA No. 194 of 2026",
+  "date": "2026-11-23",
+  "source_url": "https://merc.gov.in/orders-details/#case-no-218-of-2026-and-ia-no-194-of-2026",
+  "source_listing": true,
+  "pdf": "/pdf/14c54270efa92271.pdf",
+  "draft": true,
+  "topics": [
+   "ppa-adoption",
+   "generation-tariff"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Maharashtra State Electricity Distribution Company Limited (MSEDCL)",
+    "role": "petitioner"
+   },
+   {
+    "name": "Aditya Green Energy Private Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Kotecha Sales Private Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Rudraksha Power Private Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Gurutara Green Energy Private Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Oriana Power Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Jailaxmi Sugar Products Nitali Private Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "Stockwell Solar Services Private Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "BSL ENGINEERING SERVICES LTD.",
+    "role": "respondent"
+   },
+   {
+    "name": "CLARO ENERGY LTD.",
+    "role": "respondent"
+   },
+   {
+    "name": "ArMee Infotech Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "GK Energy Ltd.",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether MERC should adopt, under Section 63 of the Electricity Act, 2003, the tariffs discovered in MSEDCL's fresh competitive bidding for 2,000 MW/4,000 MWh (one cycle per day) battery energy storage with VGF support through PSDF. It also had to decide whether the capacity can count towards MSEDCL's Energy Storage Obligation.",
+  "outcome": "MERC allowed the petition. It adopted Rs 2,40,000/MW/month for Part-A (500 MW/1,000 MWh) and Rs 2,38,000/MW/month for Part-B (1,500 MW/3,000 MWh) for 15 years, held the capacity eligible towards MSEDCL's Energy Storage Obligation subject to the MERC RPO Regulations, 2019, and directed MSEDCL to execute the BESPAs within 15 days.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "BESS tariffs adopted, the earlier adopted tariff and the disqualified highest bids",
+    "items": [
+     {
+      "label": "Part-A (500 MW)",
+      "basis": [
+       "p14.10",
+       "p13.1"
+      ],
+      "value": 240000,
+      "tag": "adopted"
+     },
+     {
+      "label": "Part-B (1,500 MW)",
+      "basis": [
+       "p14.10",
+       "p13.1"
+      ],
+      "value": 238000,
+      "tag": "adopted"
+     },
+     {
+      "label": "Earlier tender, Case No. 246 of 2025",
+      "basis": [
+       "p6.1"
+      ],
+      "value": 165998,
+      "tag": "earlier tender",
+      "context": true
+     },
+     {
+      "label": "Baidyanath Power, Part-A (100 MW)",
+      "basis": [
+       "p5.1"
+      ],
+      "value": 365000,
+      "tag": "highest bid, disqualified",
+      "context": true
+     },
+     {
+      "label": "Bondada Engineering, Part-B (200 MW)",
+      "basis": [
+       "p5.1"
+      ],
+      "value": 444000,
+      "tag": "highest bid, disqualified",
+      "context": true
+     }
+    ],
+    "unit": "Rs/MW/month",
+    "note": "Highest bids were disqualified under Section 41.9 of the RfS. The earlier tariff was adopted in Case No. 246 of 2025 and set aside by APTEL; the Supreme Court has stayed that."
+   },
+   {
+    "type": "timeline",
+    "title": "Earlier tender litigation and the fresh BESS tender, June to November 2026",
+    "items": [
+     {
+      "label": "APTEL sets aside earlier tender's adoption order",
+      "basis": [
+       "p13.1"
+      ],
+      "start": "2026-06-05"
+     },
+     {
+      "label": "Fresh RfS issued",
+      "basis": [
+       "p13.4"
+      ],
+      "start": "2026-06-30"
+     },
+     {
+      "label": "Bid submission deadline; technical bids opened",
+      "basis": [
+       "p4.1"
+      ],
+      "start": "2026-08-24"
+     },
+     {
+      "label": "Financial bids opened; e-reverse auctions",
+      "basis": [
+       "p10.1"
+      ],
+      "start": "2026-08-31"
+     },
+     {
+      "label": "Supreme Court stays APTEL judgment",
+      "basis": [
+       "p13.1"
+      ],
+      "start": "2026-09-09"
+     },
+     {
+      "label": "Letters of Award issued",
+      "basis": [
+       "p10.1"
+      ],
+      "start": "2026-09-18"
+     },
+     {
+      "label": "Petition filed",
+      "basis": [
+       "p2.5"
+      ],
+      "start": "2026-09-24"
+     },
+     {
+      "label": "MERC adopts tariffs",
+      "basis": [
+       "p2.4"
+      ],
+      "start": "2026-11-23"
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "MSEDCL asked MERC to adopt, under Section 63 of the Electricity Act, 2003, tariffs discovered in a fresh competitive bid for 2,000 MW/4,000 MWh (one cycle per day) battery energy storage with Viability Gap Funding from the PSDF. An earlier tender for the same capacity, whose tariff MERC adopted in Case No. 246 of 2025, was set aside by APTEL. The Supreme Court has stayed that judgment, and appeals against it are pending there. MERC treated the new Request for Selection of 30 June 2026 as a separate process. It noted MSEDCL's affidavit that it does not rely on the Supreme Court's interim order and that the VGF is reserved for developers selected in the new tender. MERC found that the process, with 45 bids, technical evaluation and separate e-reverse auctions on 31 August 2026, followed the RfS and the Ministry of Power guidelines. It held the tariffs of Rs 2,40,000/MW/month for Part-A (500 MW) and Rs 2,38,000/MW/month for Part-B (1,500 MW) reasonable and adopted them for 15 years. In doing so, it noted MSEDCL's comparison with other recent tenders at about Rs 3.14 to 3.75 lakh/MW/month. The capacity may count towards MSEDCL's Energy Storage Obligation under the MERC RPO Regulations, 2019. MSEDCL must sign the BESPAs within 15 days.",
+  "headline": "MERC adopts Rs 2,38,000–2,40,000/MW/month tariffs for MSEDCL's 2,000 MW battery storage",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "5bb8799dae2a857d0cd1dde1bf5fc706967552127054a0f8722239a7f46a6717",
+  "path": "/orders/merc/2026/221-of-2025-5bb879",
+  "commission": "merc",
+  "doc_type": "order",
+  "title": "MERC order in Case No. 221 of 2025",
+  "case_number": "Case No. 221 of 2025",
+  "date": "2026-12-22",
+  "source_url": "https://merc.gov.in/orders-details/#case-no-221-of-2025",
+  "source_listing": true,
+  "pdf": "/pdf/5bb8799dae2a857d.pdf",
+  "draft": true,
+  "topics": [
+   "generation-tariff",
+   "ppa-adoption"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Maharashtra State Cooperative Sugar Factories Federation Ltd.",
+    "role": "petitioner"
+   },
+   {
+    "name": "Cogeneration Association of India",
+    "role": "petitioner"
+   },
+   {
+    "name": "Maharashtra State Electricity Distribution Co. Ltd. (MSEDCL)",
+    "role": "respondent"
+   },
+   {
+    "name": "Department of Energy, Govt. of Maharashtra",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether the conditions in Paragraphs 24.4 and 24.5 of the Common Order dated 30 September 2020 in Case Nos. 26 and 27 of 2020 have become inoperative because of the Mukhyamantri Baliraja Mofat Veej Yojana 2024. These conditions link tariff payment under the Renewed EPAs of bagasse-based co-generation plants to collection efficiency from agricultural consumers. The Petitioners also asked whether all Renewed EPAs should be amended to remove the condition.",
+  "outcome": "The Commission rejected the prayers and dismissed the Petition. It held that each co-generation plant may approach MSEDCL separately and, on proof that it has achieved the applicable collection-efficiency threshold, is entitled to the full approved tariff under its Renewed EPA.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "flow",
+    "title": "How the collection-efficiency condition decides a plant's tariff",
+    "items": [
+     {
+      "label": "Plant chooses its collection area",
+      "basis": [
+       "p15.1"
+      ],
+      "detail": "Plant identifies subdivision(s)/division(s) in its command area and takes on bill collection from LT agriculture consumers who are its members"
+     },
+     {
+      "label": "MSEDCL sets the base level",
+      "basis": [
+       "p15.1"
+      ],
+      "detail": "MSEDCL identifies the agriculture collection efficiency of that area for FY 2019-20 as the base level"
+     },
+     {
+      "label": "Annual collection target",
+      "basis": [
+       "p15.1"
+      ],
+      "detail": "Improve collection efficiency from base level by at least 10% in the first year, then a further 10% each year until it reaches 90% or more",
+      "otherwise": "Plant is eligible for only 95% of the approved tariff for that year"
+     },
+     {
+      "label": "Plant proves it met the threshold to MSEDCL",
+      "basis": [
+       "p17.5",
+       "p18.1"
+      ],
+      "detail": "Each plant may approach MSEDCL separately; on proof that collection efficiency is at or above the required threshold, MSEDCL pays the full approved tariff"
+     }
+    ],
+    "note": "Condition from Para 24.5 of the 30 September 2020 Order, kept by this Order; the last step is the route this Order opens"
+   },
+   {
+    "type": "bars",
+    "title": "Tariffs for renewed bagasse co-generation EPAs",
+    "items": [
+     {
+      "label": "Approved tariff (MoU route)",
+      "basis": [
+       "p17.3",
+       "p16.2"
+      ],
+      "value": 4.75,
+      "tag": "approved"
+     },
+     {
+      "label": "95% of approved tariff (target missed)",
+      "basis": [
+       "p6.1",
+       "p11.1"
+      ],
+      "value": 4.51,
+      "tag": "parties' figure, approx."
+     },
+     {
+      "label": "Earlier ceiling tariff",
+      "basis": [
+       "p16.2",
+       "p6.1"
+      ],
+      "value": 3.56,
+      "tag": "earlier ceiling",
+      "context": true
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "Rs. 4.51 is the parties' approximate figure for 95% of the approved tariff; Rs. 3.56 was the earlier tender ceiling"
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Two associations of bagasse-based co-generators asked MERC to declare that Paragraphs 24.4 and 24.5 of its Order of 30 September 2020 had become inoperative. Those paragraphs require each plant to help improve the collection of agricultural electricity bills in its command area. A plant that misses its annual target receives only 95% of the approved tariff of Rs. 4.75/kWh. The Petitioners argued that the Mukhyamantri Baliraja Mofat Veej Yojana 2024 removed the basis for the condition, because under it the State bears the electricity bills of agricultural consumers. MSEDCL opposed the Petition. The Commission held that the tariff and the collection-efficiency condition formed a single regulatory arrangement, so the obligation could not be removed while the full benefit was kept. It noted that the Scheme is valid only until March 2029, while the EPAs may run until the plant completes twenty-five years. The Scheme also covers only eligible pump consumers with sanctioned load up to 7.5 HP and does not automatically extinguish earlier arrears. The Petitioners had not produced complete plant-wise information. The Commission dismissed the Petition. However, each plant may approach MSEDCL separately, and on proof that it meets the collection-efficiency threshold, MSEDCL shall pay the full approved tariff.",
+  "headline": "MERC keeps 95% tariff cut for bagasse co-generators missing farm bill collection targets",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "4101964f41ba7f56b235c84a6509072e68e8b7096f875a8a93fe433e77be0e45",
+  "path": "/orders/merc/2026/32-of-2016-410196",
+  "commission": "merc",
+  "doc_type": "order",
+  "title": "MERC order in Case No. 32 of 2016",
+  "case_number": "Case No. 32 of 2016",
+  "date": "2026-11-19",
+  "source_url": "https://merc.gov.in/orders-details/#case-no-32-of-2016",
+  "source_listing": true,
+  "pdf": "/pdf/4101964f41ba7f56.pdf",
+  "draft": true,
+  "topics": [
+   "generation-tariff",
+   "arr-true-up"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Tata Power Company Limited - Generation (TPC-G)",
+    "role": "petitioner"
+   },
+   {
+    "name": "Adani Electricity Mumbai Limited - Distribution (AEML-D)",
+    "role": "respondent"
+   },
+   {
+    "name": "Tata Power Company - Distribution (TPC-D)",
+    "role": "respondent"
+   },
+   {
+    "name": "Brihanmumbai Electric Supply and Transport Undertaking (BEST)",
+    "role": "respondent"
+   }
+  ],
+  "issue": "On remand from the Appellate Tribunal for Electricity's Judgment dated 31 July 2026 in Appeal No. 23 of 2017, the Commission had to decide two things. The first was how to treat TPC-G's incremental Property Tax for FY 2014-15 as an uncontrollable expense under Regulations 13 and 14 of the MYT Regulations, 2011. The second was how much Income Tax on deferred revenue-gap recoveries to allow after a prudence check. It also had to settle carrying cost, how the amounts are shared, and how they are recovered.",
+  "outcome": "The Commission allowed Rs. 6.11 Crore for Property Tax plus Rs. 7.65 Crore carrying cost, and Rs. 336.29 Crore for Income Tax plus Rs. 461.94 Crore carrying cost, a total of Rs. 811.99 Crore. BEST and TPC-D pay their shares in 12 monthly instalments and AEML-D in 2, starting November 2026. The distribution licensees may recover these amounts from consumers through ZFAC under Regulation 10.2 of the MYT Regulations 2024.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Share of the Rs. 811.99 crore total, by distribution licensee",
+    "items": [
+     {
+      "label": "BEST",
+      "basis": [
+       "p35.12",
+       "p38.4",
+       "p38.5"
+      ],
+      "value": 423.4
+     },
+     {
+      "label": "TPC-D",
+      "basis": [
+       "p35.12",
+       "p38.4",
+       "p38.5"
+      ],
+      "value": 363.33
+     },
+     {
+      "label": "AEML-D",
+      "basis": [
+       "p35.12",
+       "p38.5"
+      ],
+      "value": 25.25
+     }
+    ],
+    "unit": "Rs crore",
+    "note": "Amounts the Commission allowed for property tax and income tax, including carrying cost up to 31 October 2026"
+   },
+   {
+    "type": "bars",
+    "title": "Income tax on deferred recoveries: TPC-G's original claim and the amount allowed",
+    "items": [
+     {
+      "label": "Principal: TPC-G original claim",
+      "basis": [
+       "p9.24",
+       "p31.24"
+      ],
+      "value": 325.21,
+      "tag": "petitioner's claim",
+      "context": true
+     },
+     {
+      "label": "Principal: allowed",
+      "basis": [
+       "p31.24",
+       "p38.5"
+      ],
+      "value": 336.29,
+      "tag": "allowed"
+     },
+     {
+      "label": "Carrying cost: TPC-G original claim",
+      "basis": [
+       "p9.25",
+       "p13.2"
+      ],
+      "value": 446.21,
+      "tag": "petitioner's claim",
+      "context": true
+     },
+     {
+      "label": "Carrying cost: allowed",
+      "basis": [
+       "p33.6",
+       "p38.5"
+      ],
+      "value": 461.94,
+      "tag": "allowed"
+     }
+    ],
+    "unit": "Rs crore",
+    "note": "Muted bars are TPC-G's original claim; the others are the Commission's findings"
+   },
+   {
+    "type": "timeline",
+    "title": "From the Tribunal's judgment to recovery",
+    "items": [
+     {
+      "label": "ATE judgment in Appeal No. 23 of 2017",
+      "basis": [
+       "p2.4"
+      ],
+      "start": "2026-07-31"
+     },
+     {
+      "label": "Hearing before MERC",
+      "basis": [
+       "p11.2",
+       "p11.7"
+      ],
+      "start": "2026-09-10"
+     },
+     {
+      "label": "Carrying cost computed up to",
+      "basis": [
+       "p33.6",
+       "p38.4"
+      ],
+      "start": "2026-10-31"
+     },
+     {
+      "label": "MERC order",
+      "basis": [
+       "p1.6"
+      ],
+      "start": "2026-11-19"
+     },
+     {
+      "label": "AEML-D pays in 2 monthly instalments",
+      "basis": [
+       "p37.2",
+       "p37.10"
+      ],
+      "start": "2026-11-01",
+      "end": "2026-12-31"
+     },
+     {
+      "label": "BEST and TPC-D pay in 12 monthly instalments",
+      "basis": [
+       "p37.2",
+       "p37.10",
+       "p38.6"
+      ],
+      "start": "2026-11-01",
+      "end": "2027-10-31"
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Tata Power Company–Generation (TPC-G) asked MERC to implement the Appellate Tribunal for Electricity's 31 July 2026 judgment in Appeal No. 23 of 2017. That judgment set aside parts of MERC's 8 August 2016 MYT Order and sent two issues back to the Commission. On property tax, the Commission treated the incremental Rs. 12.85 crore for FY 2014-15 as an uncontrollable expense under Regulations 13 and 14 of the MYT Regulations, 2011. It declined to re-examine the amount, as BEST had asked, because the claim had been scrutinised in the original proceedings. This gave TPC-G an additional Rs. 6.11 crore. On income tax, it ran a prudence check on five deferred revenue-gap recoveries. After correcting the split between units in two of the claims, it allowed Rs. 336.29 crore, against TPC-G's original claim of Rs. 325.21 crore. It rejected BEST's argument that the tax is paid at group level. Following earlier Tribunal judgments, it allowed carrying cost up to 31 October 2026: Rs. 7.65 crore on property tax and Rs. 461.94 crore on income tax. The total of Rs. 811.99 crore is shared among BEST (Rs. 423.40 crore), TPC-D (Rs. 363.33 crore) and AEML-D (Rs. 25.25 crore). It is payable from November 2026 in 12 monthly instalments (2 for AEML-D), and the licensees may recover it from consumers through ZFAC under Regulation 10.2.",
+  "headline": "BEST, TPC-D and AEML-D to pay TPC-G Rs 811.99 crore for property and income tax",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "04f6acc57540bd12afc685901bdf2e7a16a7f0146e9c862601071f5932cb022a",
+  "path": "/orders/merc/2026/80-of-2026-04f6ac",
+  "commission": "merc",
+  "doc_type": "order",
+  "title": "MERC order in Case No. 80 of 2026",
+  "case_number": "Case No. 80 of 2026",
+  "date": "2026-11-06",
+  "source_url": "https://merc.gov.in/orders-details/#case-no-80-of-2026",
+  "source_listing": true,
+  "pdf": "/pdf/04f6acc57540bd12.pdf",
+  "draft": true,
+  "topics": [
+   "retail-tariff",
+   "open-access"
+  ],
+  "significance": 4,
+  "parties": [
+   {
+    "name": "Tata Motors Ltd.",
+    "role": "petitioner"
+   },
+   {
+    "name": "Maharashtra State Electricity Distribution Company Ltd. (MSEDCL)",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether the 25% additional demand charge for consumers availing 'multiple sources of supply', approved in paragraph 7.26 of MSEDCL's MYT Order dated 28 March 2025 (Case No. 217 of 2024), applies to the petitioner's Pimpri plant (220 kV, LILO-fed substation, three feeders) and Chinchwad plant (22 kV, two feeders from one substation).",
+  "outcome": "Partly allowed. The charge is not leviable on the Pimpri plant's EHV dual-feeder arrangement, which is part of the mandatory transmission-system configuration; MSEDCL must stop it and refund amounts recovered since July 2025 with interest under Section 62(6). The levy on the Chinchwad plant was upheld.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "flow",
+    "title": "How MERC decided whether the 25% additional demand charge applies",
+    "items": [
+     {
+      "label": "Special system of supply demanded by the consumer?",
+      "basis": [
+       "p13.4"
+      ],
+      "detail": "Provisos to Reg 3.2 read together: licensee may adopt multiple sources for a consumer who demands it, if technically feasible",
+      "otherwise": "The additional fixed charge under the later proviso is not attracted"
+     },
+     {
+      "label": "Dual EHV feeders under N-1 transmission planning?",
+      "basis": [
+       "p15.1"
+      ],
+      "detail": "N-1 redundancy is mandatory under CEA criteria and the State Grid Code; such feeders are not by themselves a special system of supply"
+     },
+     {
+      "label": "Pimpri: 220 kV feeders kept by transmission licensee",
+      "basis": [
+       "p16.7",
+       "p17.1",
+       "p21.2"
+      ],
+      "detail": "25% charge not leviable; MSEDCL to stop it and refund by bill credit with interest within a month"
+     },
+     {
+      "label": "Chinchwad: two dedicated 22 kV MSEDCL feeders",
+      "basis": [
+       "p18.2",
+       "p20.2"
+      ],
+      "detail": "Part of MSEDCL's distribution system, adding O&M obligations; levy stands, petitioner may ask MSEDCL to change it"
+     }
+    ],
+    "note": "Commission's reading of the provisos to Regulation 3.2 of the Supply Code Regulations, 2021 and para 7.26 of the MYT Order"
+   },
+   {
+    "type": "timeline",
+    "title": "Key dates in Case No. 80 of 2026",
+    "items": [
+     {
+      "label": "MYT Order approving 25% additional demand charge",
+      "basis": [
+       "p1.9"
+      ],
+      "start": "2025-03-28"
+     },
+     {
+      "label": "Chinchwad Plant transferred to TMPVL",
+      "basis": [
+       "p2.4"
+      ],
+      "start": "2025-10-01"
+     },
+     {
+      "label": "Petition filed",
+      "basis": [
+       "p1.9"
+      ],
+      "start": "2026-05-07"
+     },
+     {
+      "label": "Hearing on IA 72 of 2026",
+      "basis": [
+       "p5.2"
+      ],
+      "start": "2026-05-20"
+     },
+     {
+      "label": "Final hearing",
+      "basis": [
+       "p11.2"
+      ],
+      "start": "2026-07-21"
+     },
+     {
+      "label": "Order",
+      "basis": [
+       "p1.8"
+      ],
+      "start": "2026-11-06"
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Tata Motors Ltd. asked MERC to clarify whether the 25% additional demand charge approved in paragraph 7.26 of MSEDCL's MYT Order of 28 March 2025 for consumers availing multiple sources of supply applied to its Pimpri plant, supplied at 220 kV through three feeders from an MSETCL substation, and its Chinchwad plant, supplied at 22 kV through two dedicated feeders from one substation. MSEDCL argued that both arrangements gave redundancy and blocked network capacity. The Commission read the provisos to Regulation 3.2 of the Supply Code Regulations, 2021 together: the charge applies to a special system of supply demanded by the consumer. N-1 redundancy is mandatory in transmission planning under the CEA criteria and the State Grid Code, and the Pimpri EHV feeders are maintained by the transmission licensee, not MSEDCL. The charge therefore cannot be levied at Pimpri. MSEDCL must stop it and refund amounts recovered since July 2025 by bill credit, with interest as specified in the MYT Regulations under Section 62(6), within a month. The Chinchwad feeders are part of MSEDCL's distribution system and add to its O&M obligations, so the levy there stands. The petitioner may ask MSEDCL to change that arrangement.",
+  "headline": "MERC bars 25% extra demand charge on Tata Motors' Pimpri plant, keeps it at Chinchwad",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "20b6b8a41acd9064907d892897fa363bb8f2aa507fb22c3de73f98915a3fe3a1",
+  "path": "/orders/pserc/2026/41-of-2026-20b6b8",
+  "commission": "pserc",
+  "doc_type": "order",
+  "title": "Petition under Section 62 of Electricity Act 2003 read with �Punjab State Electricity Regulatory Commission...",
+  "case_number": "Petition No. 41 of 2026",
+  "date": "2026-12-24",
+  "source_url": "https://pserc.punjab.gov.in/pages/Final%20Order%20in%20Pt.%20No.%2041%20of%202026.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/20b6b8a41acd9064.pdf",
+  "draft": true,
+  "topics": [
+   "generation-tariff",
+   "ppa-adoption",
+   "dsm"
+  ],
+  "significance": 4,
+  "parties": [
+   {
+    "name": "M/s Shree Ganesh Edibles Pvt. Ltd.",
+    "role": "petitioner"
+   },
+   {
+    "name": "Punjab State Power Corporation Limited",
+    "role": "respondent"
+   },
+   {
+    "name": "The Chief Engineer, NRSE & Thermal Design, Thermal Sheds, PSPCL, Patiala",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether the petitioner could add a solar PV plant alongside its existing biomass captive co-generation plant, and what tariff and solar hours should apply to the up to 4 MW it exports to PSPCL under the PPA dated 22.12.2022.",
+  "outcome": "The Commission approved the solar plant alongside the co-generation plant. Up to 4 MW may be supplied at a fixed Rs 2.84/kWh during solar hours of 8 AM to 6 PM, and at the PPA tariff of Rs 5/kWh at other times (subject to Petition No. 90 of 2026), for the remaining PPA tenure. The parties are to sign a supplementary PPA.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Tariffs for power exported to PSPCL: adopted and sought",
+    "items": [
+     {
+      "label": "Solar hours, 08:00 to 18:00 (fixed)",
+      "basis": [
+       "p19.4",
+       "p18.2"
+      ],
+      "value": 2.84,
+      "tag": "adopted"
+     },
+     {
+      "label": "Non-solar hours (PPA tariff)",
+      "basis": [
+       "p19.4"
+      ],
+      "value": 5,
+      "tag": "adopted"
+     },
+     {
+      "label": "FY 2026-27 Feed-in Tariff, sought by petitioner",
+      "basis": [
+       "p12.4",
+       "p17.3"
+      ],
+      "value": 2.97,
+      "tag": "petitioner's claim",
+      "context": true
+     },
+     {
+      "label": "Revised PPA tariff sought by PSPCL",
+      "basis": [
+       "p13.1"
+      ],
+      "value": 4.74,
+      "tag": "PSPCL's claim, pending",
+      "context": true
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "Rs 2.84 and Rs 5 are the tariffs the Commission set. Rs 5 is subject to its decision in Petition No. 90 of 2026. Muted bars are the parties' claims."
+   },
+   {
+    "type": "flow",
+    "title": "How exports from the combined solar and biomass plant are paid",
+    "items": [
+     {
+      "label": "Undertakings",
+      "basis": [
+       "p19.2",
+       "p19.3"
+      ],
+      "detail": "Petitioner undertakes not to install any battery or other energy storage, and to install a separate solar generation meter"
+     },
+     {
+      "label": "Supply to PSPCL",
+      "basis": [
+       "p19.4"
+      ],
+      "detail": "Up to 4 MW from the combined facility, for the remaining tenure of the PPA dated 22.12.2022"
+     },
+     {
+      "label": "Solar hours (08:00 to 18:00)?",
+      "basis": [
+       "p19.4"
+      ],
+      "detail": "Exports are paid a fixed Rs 2.84/kWh",
+      "otherwise": "Paid the PPA tariff of Rs 5/kWh, subject to the decision in Petition No. 90 of 2026"
+     },
+     {
+      "label": "Supplementary PPA",
+      "basis": [
+       "p19.4"
+      ],
+      "detail": "The parties are directed to sign a supplementary PPA to this effect"
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "M/s Shree Ganesh Edibles operates a 15 MW paddy-straw biomass captive co-generation plant. Under a PPA dated 22.12.2022 it sells up to 4 MW of surplus power to PSPCL at Rs 5.00/kWh. It sought permission to add a 6.5 MW solar PV plant on its factory rooftops and vacant spaces, and asked for a composite tariff for the pooled power. In an earlier order dated 11.11.2026, the Commission held that the CPP Regulations, 2022 do not bar adding solar to captive capacity. It also held that the F&S Regulations, 2019 do not apply because supply to the distribution licensee is limited to 4 MW. On the remaining issues, the Commission rejected PSPCL's reliance on the ToD structure to set solar hours, because ToD tariffs are charged to consumers and are not the tariff PSPCL pays a generator. Given seasonal daytime variations, it accepted solar hours of 8 AM to 6 PM. It adopted Rs 2.84/kWh, the tariff approved in Petition No. 40 of 2026, which was derived from Rs 2.97/kWh less 13 paise for the GST reduction. Exports are paid a fixed Rs 2.84/kWh in solar hours and Rs 5/kWh at other times (subject to Petition No. 90 of 2026) for the rest of the PPA. The petitioner undertook not to install battery storage and to meter solar generation separately.",
+  "headline": "Punjab regulator lets biomass co-gen plant add 6.5 MW solar; PSPCL pays Rs 2.84/kWh daytime",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "5e9b8884a8b401987f6902971c2c2b046a8d921775d83fdc965896227d6aa501",
+  "path": "/orders/tnerc/2026/p-p-a-p-no-7-of-2026-5e9b88",
+  "commission": "tnerc",
+  "doc_type": "order",
+  "title": "Chief Engineer/PPP, Tamil Nadu Power Distribution Corporation Limited",
+  "case_number": "P.P.A.P.No.7 of 2026",
+  "date": "2026-12-24",
+  "source_url": "https://tnerc.tn.gov.in/Orders/files/CO-PPAPNo241220261858.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/5e9b8884a8b40198.pdf",
+  "draft": true,
+  "topics": [
+   "ppa-adoption",
+   "ists-charges"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Tamil Nadu Power Distribution Corporation Ltd.",
+    "role": "petitioner"
+   }
+  ],
+  "issue": "Whether TNPDCL should be allowed to buy 700 MW / 2800 MWh of firm and dispatchable renewable energy (FDRE) from SJVN Limited for 25 years at Rs.6.74/kWh plus a Rs.0.07/kWh trading margin, and whether the Power Sale Agreement it signed subject to approval should be ratified.",
+  "outcome": "The Commission approved the procurement at the CERC-adopted tariff of Rs.6.74/kWh plus a trading margin of Rs.0.07/kWh (Rs.6.81/kWh in total) for 25 years from the start of supply. It also ratified the Power Sale Agreement dated 06.03.2026, subject to the directions in the order.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Peak-hour power costs compared with the SJVN FDRE tariff",
+    "items": [
+     {
+      "label": "Exchange, peak hours, FY 2024-25 (average)",
+      "basis": [
+       "p28.4",
+       "p28.5",
+       "p29.1"
+      ],
+      "value": 8.17,
+      "tag": "petitioner's figure",
+      "context": true
+     },
+     {
+      "label": "Exchange, peak hours, Apr 2025–Feb 2026 (average)",
+      "basis": [
+       "p29.1",
+       "p29.4"
+      ],
+      "value": 7.57,
+      "tag": "petitioner's figure",
+      "context": true
+     },
+     {
+      "label": "1000 MWh BESS procurement (M.P. No.37 of 2025)",
+      "basis": [
+       "p29.1",
+       "p29.4"
+      ],
+      "value": 7.57,
+      "tag": "petitioner's figure",
+      "context": true
+     },
+     {
+      "label": "SJVN FDRE, incl. Rs.0.07 trading margin",
+      "basis": [
+       "p29.1",
+       "p29.4",
+       "p33.3"
+      ],
+      "value": 6.81,
+      "tag": "approved"
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "Figures furnished by the petitioner. The Commission said past exchange prices alone do not settle a 25-year contract."
+   },
+   {
+    "type": "series",
+    "title": "Total renewable energy obligation, TNERC 2025 amendment",
+    "items": [
+     {
+      "label": "2025-26",
+      "basis": [
+       "p6.7",
+       "p6.10"
+      ],
+      "value": 33.01
+     },
+     {
+      "label": "2026-27",
+      "basis": [
+       "p6.10",
+       "p28.1"
+      ],
+      "value": 35.95
+     },
+     {
+      "label": "2027-28",
+      "basis": [
+       "p6.7",
+       "p6.10"
+      ],
+      "value": 38.81
+     },
+     {
+      "label": "2028-29",
+      "basis": [
+       "p6.7",
+       "p6.10"
+      ],
+      "value": 41.36
+     },
+     {
+      "label": "2029-30",
+      "basis": [
+       "p6.10",
+       "p28.1"
+      ],
+      "value": 43.33
+     }
+    ],
+    "unit": "%"
+   },
+   {
+    "type": "timeline",
+    "title": "From PSA signing to the Commission's order",
+    "items": [
+     {
+      "label": "PSA with SJVN signed, subject to approval",
+      "basis": [
+       "p18.8",
+       "p30.2"
+      ],
+      "start": "2026-03-06"
+     },
+     {
+      "label": "Daily order asks for justification (M.P. No.12 of 2026)",
+      "basis": [
+       "p25.3"
+      ],
+      "start": "2026-03-10"
+     },
+     {
+      "label": "CERC adopts Rs.6.74/kWh tariff (Pet. 31/AT/2026)",
+      "basis": [
+       "p25.2"
+      ],
+      "start": "2026-06-20"
+     },
+     {
+      "label": "Final hearing",
+      "basis": [
+       "p2.2"
+      ],
+      "start": "2026-10-27"
+     },
+     {
+      "label": "Petitioner's written submission",
+      "basis": [
+       "p20.1"
+      ],
+      "start": "2026-12-08"
+     },
+     {
+      "label": "Commission's order",
+      "basis": [
+       "p1.1"
+      ],
+      "start": "2026-12-24"
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Tamil Nadu Power Distribution Corporation Ltd (TNPDCL) asked for approval under Section 86(1)(b) of the Electricity Act, 2003 to buy 700 MW / 2800 MWh of firm and dispatchable renewable energy (FDRE) from SJVN Limited for 25 years. It also asked the Commission to ratify a Power Sale Agreement (PSA) signed on 06.03.2026 subject to approval. SJVN ran competitive bidding for 1500 MW / 6000 MWh of assured peak power, and CERC adopted the Rs.6.74/kWh tariff under Section 63 on 20.06.2026. The supply is 700 MW for four non-solar peak hours, with at least 90% availability in peak hours each month. The Commission noted a projected peak deficit of 3,715 MW for FY 2028-29 even after existing and proposed purchases. It also noted the rising renewable obligations under the 2025 amendment regulations. The tariff is below past peak-hour exchange prices, but the Commission said those prices alone do not settle the case for a 25-year contract. The Commission approved the procurement at Rs.6.81/kWh, including SJVN's Rs.0.07/kWh trading margin, and ratified the PSA. The margin must follow CERC's condition that limits it to Rs.0.02/kWh if SJVN does not provide payment security. The directions cover the start of supply, availability, the ISTS charge waiver, charging the storage only from renewable sources, and a prudence check at true-up.",
+  "headline": "Tamil Nadu approves 700 MW FDRE power from SJVN at Rs 6.81/kWh for 25 years",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "0b064365a78891d4bb649cbfd111cd8822e268dd8dc61c3f1a73066600767eff",
+  "path": "/orders/uperc/2026/2366-of-2026-0b0643",
+  "commission": "uperc",
+  "doc_type": "order",
+  "title": "Admittance Order dated 23/12/26 for - 2366 of 2026 -Rosa Power Supply Company Ltd. - Removal of Difficulty,...",
+  "case_number": "Petition No. 2366 of 2026",
+  "date": "2026-12-23",
+  "source_url": "https://www.uperc.org/App_File/Orderdated23-12-2026inPetNo-2366of2026-1-pdf1223202665320PM.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/0b064365a78891d4.pdf",
+  "draft": true,
+  "topics": [
+   "transmission-tariff",
+   "arr-true-up"
+  ],
+  "significance": 4,
+  "parties": [
+   {
+    "name": "Rosa Power Supply Company Limited",
+    "role": "petitioner"
+   },
+   {
+    "name": "Uttar Pradesh Power Corporation Limited",
+    "role": "respondent"
+   }
+  ],
+  "issue": "Whether to admit Rosa Power Supply Company Limited's petition on the tariff of its 7.2 km 400 kV dedicated transmission line. The petition covers true-up for FY 2017-18 to FY 2024-25 and tariff for FY 2025-26 to FY 2029-30. The question was whether that tariff should be set under the transmission tariff regulations, even though the Commission's order of 09.05.2024 treated the line as part of the generation business.",
+  "outcome": "The Commission decided to determine the line's tariff under the applicable Transmission Tariff Regulations for each control period and admitted Petition No. 2366/2026. It directed the petitioner to publish a public notice by 26 December 2026, invite objections by 16 January 2027, and it proposed a public hearing on 21 January 2027.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "timeline",
+    "title": "Petition No. 2366/2026: filing, technical validation and public consultation dates",
+    "items": [
+     {
+      "label": "Petition submitted",
+      "basis": [
+       "p9.8"
+      ],
+      "start": "2026-03-19"
+     },
+     {
+      "label": "Deficiencies raised with petitioner",
+      "basis": [
+       "p9.8"
+      ],
+      "start": "2026-08-21"
+     },
+     {
+      "label": "Technical Validation Session",
+      "basis": [
+       "p10.4"
+      ],
+      "start": "2026-09-17"
+     },
+     {
+      "label": "Second data deficiency raised",
+      "basis": [
+       "p10.7"
+      ],
+      "start": "2026-10-14"
+     },
+     {
+      "label": "Public notice to be published by",
+      "basis": [
+       "p13.5"
+      ],
+      "start": "2026-12-26"
+     },
+     {
+      "label": "Suggestions and objections due by",
+      "basis": [
+       "p13.5"
+      ],
+      "start": "2027-01-16"
+     },
+     {
+      "label": "Proposed public hearing (4.00 PM)",
+      "basis": [
+       "p13.7",
+       "p13.8"
+      ],
+      "start": "2027-01-21"
+     }
+    ],
+    "note": "The hearing date is proposed by the Commission. The notice and objection dates are the deadlines it set."
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "Rosa Power Supply Company Limited owns the 1200 MW Rosa Thermal Power Project. It petitioned the Uttar Pradesh Electricity Regulatory Commission to true up the transmission tariff of its 7.2 km 400 kV dedicated transmission line for FY 2017-18 to FY 2024-25 and to set its tariff for FY 2025-26 to FY 2029-30. Under a 2012 MoU, UPPCL bears the line's transmission charges as determined by the Commission. In an order dated 09.05.2024, the Commission had treated the line as part of the generation business and directed that its cost be merged with the generating station. The petitioner invoked the Commission's removal-of-difficulty powers. The Commission noted three points. First, the line's tariff had always been set separately under transmission tariff regulations. Second, a merger would require revisiting generation tariffs already determined and could cause inconsistencies. Third, the proviso to Regulation 1(3) of the MYT Transmission Regulations, 2025 supports continuity for dedicated lines of existing generators. It decided to determine the tariff under the applicable transmission tariff regulations and admitted the petition. The petitioner must publish a public notice by 26 December 2026. Objections are due by 16 January 2027, and a public hearing is proposed for 21 January 2027.",
+  "headline": "UPERC admits Rosa's dedicated-line tariff petition and will set it under transmission tariff rules",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
  }
 ]
