@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:25:45+00:00",
+ "generated_at": "2026-12-25T01:25:57+00:00",
  "commissions": {
   "cerc": "Central Electricity Regulatory Commission",
   "aptel": "Appellate Tribunal for Electricity",
@@ -63,6 +63,6 @@
   "amends": "Amends",
   "made_under": "Made under"
  },
- "preview": false,
+ "preview": true,
  "contains_sample_data": false
 }
