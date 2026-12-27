@@ -684,3 +684,18 @@ ul.d-nums span { font-size: 14px; line-height: 1.4; color: var(--body); }
 .sim-table tfoot th, .sim-table tfoot td { color: var(--ink); font-weight: 600; }
 .sim-cost th { white-space: normal; } .sim-total th, .sim-total td { font-weight: 600; color: var(--ink) !important; font-size: 15px; }
 .sim-checks { padding-left: 0; list-style: none; } .sim-checks li { margin: 8px 0; color: var(--body); } .sim-checks li.bad b { color: var(--bad); } .sim-checks li.good b { color: var(--good); }
+.sim-explain { margin: 8px 0 24px; }
+.sim-steps { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+.sim-steps .card p { margin: 6px 0 0; color: var(--body); font-size: 14.5px; }
+.sim-changes td, .sim-changes th { white-space: normal; text-align: left; vertical-align: top; min-width: 160px; line-height: 1.45; padding-right: 16px; }
+.sim-changes thead th { color: var(--ink); font-size: 13px; }
+.sim-changes td:last-child { color: var(--ink); }
+.sim-why { font-size: 13.5px; color: var(--mute); margin: 2px 0 8px; line-height: 1.45; }
+.sim-kpis small { display: block; font-size: 12.5px; color: var(--mute); margin-top: 2px; }
+.sim-story { margin: 4px 0 8px; } .sim-story ol { margin: 6px 0 0; padding-left: 20px; } .sim-story li { margin: 10px 0; color: var(--body); line-height: 1.55; }
+.sim-story li b { color: var(--ink); } .sim-story li.warn { color: var(--heat); }
+.sim-cmp td { text-align: right; } .sim-cmp th[colspan] { text-align: left; color: var(--power) !important; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding-top: 14px; }
+.sim-cmp td:nth-child(2), .sim-cmp td:nth-child(3) { white-space: normal; }
+.sim-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-top: 28px; } .sim-head h3 { margin: 0; }
+.sim-toggle { display: flex; gap: 6px; flex-wrap: wrap; }
+.sim-gloss { margin-top: 28px; } .sim-gloss summary { cursor: pointer; color: var(--ink); } .sim-gloss dt { color: var(--ink); font-weight: 600; margin-top: 10px; } .sim-gloss dd { margin: 2px 0 0; color: var(--body); }
