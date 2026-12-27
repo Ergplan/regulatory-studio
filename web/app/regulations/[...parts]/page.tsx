@@ -93,6 +93,7 @@ export default async function RegulationPage({ params }: { params: Promise<Param
         ask={askFor({ impact: reg.impact, text: reg.title })} about={reg.title} path={reg.path} />}
       <Charts figures={reg.figures ?? []} pdf={reg.pdf} pending={site.preview || reg.draft} />
       {reg.impact && <Impact impact={reg.impact} pdf={reg.pdf} draft={site.preview || reg.draft} />}
+      {reg.id === "merc/distribution-open-access-2026" && <p className="card"><b>Try it on your numbers.</b> The <Link href="/tools/maharashtra-re">Maharashtra RE transition simulator</Link> settles your load, rooftop and open access RE and banking under these regulations.</p>}
       {!reg.impact && <ProjectCta ask={askFor({ text: reg.title })} about={reg.title} path={reg.path} compact />}
       <h2>Clauses</h2>
       <table className="list"><thead><tr><th>Clause</th><th>Heading</th><th>Orders citing it</th></tr></thead>
