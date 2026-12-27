@@ -82,15 +82,18 @@ def run(clean: bool = False, preview: bool = False, out=None) -> dict:
         docs = [d for d in docs if not (clean and SAMPLE_MARK in d["source_url"])]
         published_docs = {d["id"]: d for d in docs}
 
-        regs = [dict(r) for r in conn.execute(f"SELECT * FROM regulations WHERE status IN ({marks})", ok)]
+        regs = [dict(r) for r in conn.execute(
+            f"SELECT * FROM regulations WHERE status IN ({marks}) OR (status = 'proposed' AND pending_public = 1)", ok)]
+        pending_regs = {r["id"] for r in regs if r["status"] != "approved"}
         if clean:
             sample_reg_docs = {r[0] for r in conn.execute(
                 "SELECT id FROM documents WHERE source_url LIKE ?", (f"%{SAMPLE_MARK}%",))}
             regs = [r for r in regs if r["doc_id"] not in sample_reg_docs]
         reg_ids = {r["id"] for r in regs}
         clauses = [dict(c) for c in conn.execute(
-            f"SELECT * FROM clauses WHERE status IN ({marks}) ORDER BY regulation_id, CAST(number AS INTEGER), number", ok)
-            if c["regulation_id"] in reg_ids]
+            "SELECT * FROM clauses WHERE status IN ('approved', 'proposed') ORDER BY regulation_id, CAST(number AS INTEGER), number")
+            if c["regulation_id"] in reg_ids and (c["status"] in ok or c["regulation_id"] in pending_regs)]
+        # A regulation shown before review brings its proposed clauses with it; the page marks both as awaiting review.
         clause_ids = {c["id"] for c in clauses}
         acts = [dict(a) for a in conn.execute("SELECT * FROM act_sections")]
         act_ids = {a["id"] for a in acts}
@@ -147,6 +150,8 @@ def run(clean: bool = False, preview: bool = False, out=None) -> dict:
 
         for r in regs:
             r["path"] = f"/regulations/{r['id']}"
+            r["draft"] = r.pop("status") != "approved"
+            r.pop("pending_public", None)
             r["made_under"] = json.loads(r["made_under"] or "[]")
             r["sample"] = False
             r["impact"] = impact_load(r.pop("impact", None))

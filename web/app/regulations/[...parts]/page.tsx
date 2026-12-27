@@ -54,7 +54,7 @@ export default async function RegulationPage({ params }: { params: Promise<Param
     return (
       <article>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-        <div className="meta"><span className="tag">{reg.commission.toUpperCase()}</span><Link href={reg.path}>{reg.title}</Link></div>
+        <div className="meta"><span className="tag">{reg.commission.toUpperCase()}</span><Link href={reg.path}>{reg.title}</Link>{reg.draft && <span className="tag">awaiting legal review</span>}</div>
         <h1>Regulation {clause.number}{clause.heading ? `: ${clause.heading}` : ""}</h1>
         <blockquote className="card summary">{clause.text || <span className="muted">Heading only; see sub-clauses.</span>}</blockquote>
         {clause.in_force_to
@@ -84,15 +84,15 @@ export default async function RegulationPage({ params }: { params: Promise<Param
   const cl = clausesOf(reg.id);
   return (
     <article>
-      <div className="meta"><span className="tag">{reg.commission.toUpperCase()}</span>{reg.notified_date && <span>Notified {fmtDate(reg.notified_date)}</span>}</div>
+      <div className="meta"><span className="tag">{reg.commission.toUpperCase()}</span>{reg.notified_date && <span>Notified {fmtDate(reg.notified_date)}</span>}{reg.draft && <span className="tag">awaiting legal review</span>}</div>
       {reg.impact?.headline ? <><h1>{reg.impact.headline}</h1><p className="formal">{reg.title}</p></> : <h1>{reg.title}</h1>}
       <p>{reg.pdf && <><a href={reg.pdf}>Read the regulations (PDF)</a> · </>}
         {reg.source_url && <a href={reg.source_url} rel="nofollow noopener">{reg.source_listing ? "The commission's regulations listing" : "On the commission's website"}</a>}</p>
       {reg.impact && <Brief impact={reg.impact} status={`Notified regulation${reg.notified_date ? `, ${fmtDate(reg.notified_date)}` : ""}: in force`}
-        analysis={site.preview ? "prepared with AI, awaiting legal review" : "reviewed by the legal team"}
+        analysis={site.preview || reg.draft ? "prepared with AI, awaiting legal review" : "reviewed by the legal team"}
         ask={askFor({ impact: reg.impact, text: reg.title })} about={reg.title} path={reg.path} />}
-      <Charts figures={reg.figures ?? []} pdf={reg.pdf} pending={site.preview} />
-      {reg.impact && <Impact impact={reg.impact} pdf={reg.pdf} draft={site.preview} />}
+      <Charts figures={reg.figures ?? []} pdf={reg.pdf} pending={site.preview || reg.draft} />
+      {reg.impact && <Impact impact={reg.impact} pdf={reg.pdf} draft={site.preview || reg.draft} />}
       {!reg.impact && <ProjectCta ask={askFor({ text: reg.title })} about={reg.title} path={reg.path} compact />}
       <h2>Clauses</h2>
       <table className="list"><thead><tr><th>Clause</th><th>Heading</th><th>Orders citing it</th></tr></thead>

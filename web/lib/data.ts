@@ -13,7 +13,7 @@ export interface Order {
   parties: { name: string; role: string }[]; issue: string; outcome: string; summary: string; headline?: string | null;
   reviewed_by: string; approved_at: string; revised_at: string | null; language: string | null; sample: boolean; draft?: boolean; links: Link[]; impact?: Impact | null; rating?: Rating; figures?: Figure[]; checked?: Checked | null; commercial?: Commercial | null;
 }
-export interface Regulation { id: string; path: string; commission: string; title: string; short_title: string | null; notified_date: string | null; source_url: string | null; source_listing?: boolean; pdf?: string | null; sample: boolean; impact?: Impact | null; rating?: Rating; figures?: Figure[] }
+export interface Regulation { id: string; path: string; commission: string; title: string; short_title: string | null; notified_date: string | null; source_url: string | null; source_listing?: boolean; pdf?: string | null; sample: boolean; impact?: Impact | null; rating?: Rating; figures?: Figure[]; draft?: boolean }
 export interface ClauseVersion { text: string; in_force_from: string | null; in_force_to: string | null }
 export interface Clause { id: string; path: string; regulation_id: string; number: string; heading: string | null; text: string; in_force_from: string | null; in_force_to: string | null; versions?: ClauseVersion[] }
 export interface ActSection { id: string; act: string; number: string; title: string }

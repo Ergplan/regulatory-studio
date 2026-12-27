@@ -748,3 +748,28 @@ def test_a_model_limit_switches_to_the_fallback_model_for_the_rest_of_the_run(mo
     monkeypatch.setattr(subprocess, "run", run)
     assert claude_runner._call("x") == "ok" and claude_runner._call("y") == "ok"
     assert seen == [None, "opus", "opus"]                      # the limited model is not asked again
+
+
+def test_pending_regulation_is_shown_as_awaiting_review_only_with_an_assessment(server):
+    import subprocess, sys
+    from regstudio import config, publish
+    _, reg, _ = _ids()
+
+    def published():
+        publish.run()
+        return {r["id"]: r for r in json.loads((config.SNAPSHOT / "regulations.json").read_text())}, \
+            json.loads((config.SNAPSHOT / "clauses.json").read_text())
+    regs, clauses = published()
+    assert reg not in regs and not [c for c in clauses if c["regulation_id"] == reg]   # proposed: not public
+    cli = [sys.executable, "-m", "regstudio.cli", "publish-pending", reg, "--as", "Site Owner"]
+    out = subprocess.run(cli, capture_output=True, text=True)
+    assert reg not in out.stdout.split("skipped")[0]                  # no assessment yet: not flagged
+    conn = _db()
+    conn.execute("UPDATE regulations SET impact = ? WHERE id = ?", (json.dumps(
+        {"market_note": "m", "key_points": [], "procurement": [], "stakeholders": {}, "open_questions": []}), reg))
+    conn.commit()
+    subprocess.run([sys.executable, "-m", "regstudio.cli", "publish-pending", "--all", "--as", "Site Owner"], check=True, capture_output=True)
+    regs, clauses = published()
+    assert regs[reg]["draft"] is True and "status" not in regs[reg]
+    assert [c for c in clauses if c["regulation_id"] == reg]          # its proposed clauses come with it
+    assert _db().execute("SELECT status FROM regulations WHERE id = ?", (reg,)).fetchone()[0] == "proposed"

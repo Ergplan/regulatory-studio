@@ -232,6 +232,8 @@ def main(argv: list[str] | None = None) -> None:
                 ids += [r[0] for r in conn.execute("SELECT doc_id FROM orders WHERE summary IS NOT NULL AND summary_status = 'proposed'")]
                 ids += [r[0] for r in conn.execute("SELECT doc_id FROM consultations WHERE summary IS NOT NULL AND summary_status = 'proposed'")]
                 ids += [r[0] for r in conn.execute("SELECT id FROM digests WHERE status = 'proposed'")]
+                ids += [r[0] for r in conn.execute(
+                    "SELECT doc_id FROM regulations WHERE status = 'proposed' AND doc_id IS NOT NULL AND impact IS NOT NULL AND impact != 'requested'")]
             for ref in dict.fromkeys(ids):
                 if re.fullmatch(r"\d{4}-[Ww]\d{2}", ref):
                     n = conn.execute("UPDATE digests SET pending_public = ? WHERE id = ? AND status IN ('proposed', 'approved')", (flag, ref.upper())).rowcount
@@ -240,7 +242,11 @@ def main(argv: list[str] | None = None) -> None:
                         db.audit(conn, args.who, "publish.pending.off" if args.off else "publish.pending", ref.upper())
                     continue
                 hit = None
-                for table in ("orders", "consultations"):
+                reg = conn.execute("""SELECT doc_id FROM regulations WHERE (id = ? OR doc_id LIKE ?) AND status IN ('proposed', 'approved')
+                                      AND impact IS NOT NULL AND impact != 'requested'""", (ref, ref + "%")).fetchall()
+                if len(reg) == 1:          # a notified regulation, shown once its assessment is written
+                    hit = ("regulations", reg[0][0])
+                for table in ("orders", "consultations") if not hit else ():
                     rows = conn.execute(f"""SELECT t.doc_id, t.summary_status, t.summary FROM {table} t WHERE t.doc_id LIKE ?""", (ref + "%",)).fetchall()
                     if len(rows) == 1 and rows[0]["summary"] and rows[0]["summary_status"] in ("proposed", "approved"):
                         hit = (table, rows[0]["doc_id"])
