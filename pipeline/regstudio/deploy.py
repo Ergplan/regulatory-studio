@@ -15,6 +15,7 @@ from __future__ import annotations
 import datetime as dt
 import fcntl
 import json
+import os
 import shutil
 import subprocess
 from pathlib import Path
@@ -93,6 +94,21 @@ def _push(target: str, refresh: bool) -> dict:
     return {"pushed": True, "commit": _git(wt, "rev-parse", "--short", "HEAD"), "files": len(real), **counts}
 
 
+# Each push is a Vercel build, and Vercel bills builds and keeps every deployment. The preview only serves
+# the legal team, so it is rebuilt at most this often (a scan's `deploy --refresh` always pushes).
+PREVIEW_EVERY_HOURS = float(os.environ.get("REGSTUDIO_PREVIEW_EVERY_HOURS", "24"))
+
+
+def _recent(pushed_at: str | None) -> bool:
+    if not pushed_at or PREVIEW_EVERY_HOURS <= 0:
+        return False
+    try:
+        age = dt.datetime.now().astimezone() - dt.datetime.fromisoformat(pushed_at)
+    except ValueError:
+        return False
+    return age < dt.timedelta(hours=PREVIEW_EVERY_HOURS)
+
+
 def last() -> dict:
     f = config.STORE / "deploy_last.json"
     try:
@@ -119,6 +135,9 @@ def run(targets: list[str] | None = None, refresh: bool = False) -> dict:
             out = {t: {"pushed": False, "error": str(e)[:400]} for t in targets}
         else:
             for t in targets:
+                if t == "preview" and not refresh and _recent(state.get(t, {}).get("pushed_at")):
+                    out[t] = {"pushed": False, "reason": f"preview is pushed at most every {PREVIEW_EVERY_HOURS:g} h"}
+                    continue
                 try:
                     out[t] = _push(t, refresh)
                 except (DeployError, subprocess.TimeoutExpired, OSError, ValueError) as e:
