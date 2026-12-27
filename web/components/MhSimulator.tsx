@@ -110,7 +110,7 @@ function Story({ res, inp }: { res: Result; inp: Inputs }) {
       <ol>
         <li><b>Your site uses {kwh(m.load)} a month.</b> Your RE (rooftop {num(inp.rooftop.kw)} kW, open access {num(inp.oaSolar.kw + inp.oaWind.kw)} kW) delivers {kwh(reTotal)} to your meter.
           {" "}{kwh(m.reDirect)} of it is used the moment it is made{m.batteryIn > 0 ? `, ${kwh(m.batteryIn)} goes into your battery` : ""}.
-          {m.surplus > 0 ? <> The remaining <b>{kwh(m.surplus)} is surplus</b>, mostly from {span}, when you make more than you use then, and it flows into the grid. What it is worth depends on the banking rules.</>
+          {m.surplus > 0 ? <> The remaining <b>{kwh(m.surplus)} is surplus</b>, mostly from {span}, when you make more than you use; it flows into the grid. What it is worth depends on the banking rules.</>
             : <> Nothing is left over, so banking does not matter for you: the old and new rules give the same bill (except any standby charge).</>}</li>
         {m.surplus > 0 && <>
           <li><b>Old rules (until 20 December 2026).</b> Surplus was banked by your tariff&apos;s time-of-day periods and settled once a month. The discom kept {pct(OLD_BANKING_CHARGE * 100)} ({kwh(o.kept)}) as its banking charge.
