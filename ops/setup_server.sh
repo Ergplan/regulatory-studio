@@ -67,5 +67,5 @@ Done. Open https://$HOST from a phone on mobile data and sign in with a reviewer
 Two settings to make by hand on this Mac (System Settings):
   - Energy: "Prevent automatic sleeping when the display is off" and "Start up automatically after a power failure"
   - Users & Groups: automatic login for this user
-The first scan runs on the next Tuesday or Friday at 06:00. To scan now: ops/scan.sh
+The first scan runs at 06:00 tomorrow. To scan now: ops/scan.sh
 TXT

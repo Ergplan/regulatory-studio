@@ -1,6 +1,6 @@
 #!/bin/zsh
 # Sets the Mac mini up as the Regulatory Studio server: four background jobs that start at login.
-#   scan    Tuesday and Friday 06:00   fetch, read, check, queue for review, refresh the preview site
+#   scan    every day at 06:00         fetch, read, check, queue for review, refresh the preview site
 #   review  always                     the review screen, on this Mac only (127.0.0.1:8765)
 #   sync    always                     link to the review site on Vercel: applies reviewers' decisions, pushes pages
 #   deploy  every 10 minutes           push approved items to the public site

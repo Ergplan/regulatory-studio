@@ -43,7 +43,7 @@ Regulatory Studio publishes legal summaries under jouleWise's name. Accuracy bea
 See `docs/ARCHITECTURE.md`. Four launchd jobs (`ops/launchd/`, installed by `ops/install_mac.sh`; `ops/start.sh`
 does everything in one command):
 
-- **scan** (`ops/scan.sh`, Tuesday and Friday 06:00): first `git pull` (if the code changed it reinstalls, restarts
+- **scan** (`ops/scan.sh`, every day at 06:00): first `git pull` (if the code changed it reinstalls, restarts
   review and sync, and starts again from the new script), then download, intake, extract, registry, amend, consult,
   triage, read, check, impact, figures, comments, revise, learn, commercial, the Friday digest draft, then
   `regstudio deploy --refresh`. Every stage has a `--limit`; a run that hits a usage limit stops cleanly and the

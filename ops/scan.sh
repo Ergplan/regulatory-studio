@@ -1,5 +1,5 @@
 #!/bin/zsh
-# The scan: runs on the Mac mini on Tuesday and Friday mornings (ops/launchd/scan.plist).
+# The scan: runs on the Mac mini every morning at 06:00 (ops/launchd/scan.plist).
 # It fetches what the commissions and APTEL have posted, has Claude read it, runs the checks,
 # and leaves everything as PROPOSED in the review queue. It then refreshes the preview site.
 # Nothing reaches the public site from here: that needs a reviewer's approval.
@@ -31,6 +31,7 @@ if [ -z "${RS_UPDATED:-}" ]; then
     echo "=== $(date): updated $BEFORE -> $(git rev-parse --short HEAD) ===" >> "data/store/logs/scan-$(date +%Y-%m-%d).log"
     .venv/bin/pip install --quiet -e pipeline >> "data/store/logs/scan-$(date +%Y-%m-%d).log" 2>&1
     for j in review sync; do launchctl kickstart -k "gui/$(id -u)/in.joulewise.regstudio.$j" >/dev/null 2>&1; done
+    ops/refresh_jobs.sh   # new job schedules take effect without a terminal (this scan's own: via the deploy job)
     trap - EXIT
     RS_LOCK_HELD=1 RS_UPDATED=1 exec ops/scan.sh
   fi

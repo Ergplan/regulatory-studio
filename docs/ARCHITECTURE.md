@@ -9,7 +9,7 @@ flowchart LR
     C[CERC, state commissions<br/>and APTEL websites]
   end
   subgraph MAC[Mac mini: the server]
-    S[Scan<br/>Tue and Fri 06:00]
+    S[Scan<br/>daily 06:00]
     A[Claude agent<br/>read, impact, charts]
     K[Checks<br/>numbers + 2 AI reviewers]
     DB[(Working database<br/>everything PROPOSED)]
@@ -44,7 +44,7 @@ flowchart LR
 
 | Part | Where | What it does | Started by |
 |---|---|---|---|
-| Scan | Mac mini | Downloads new orders, drafts and regulations; Claude reads them; number check and two AI reviewers; everything lands as `proposed` | `ops/launchd/scan.plist`, Tuesday and Friday 06:00 |
+| Scan | Mac mini | Downloads new orders, drafts and regulations; Claude reads them; number check and two AI reviewers; everything lands as `proposed` | `ops/launchd/scan.plist`, every day at 06:00 |
 | Review screen | Mac mini, `127.0.0.1:8765` | The legal team reads, edits, approves or rejects. Every action is recorded with the reviewer's name | `ops/launchd/review.plist`, always on |
 | Tunnel | Mac mini to Cloudflare | An outbound connection, so the Mac needs no fixed address and no open port | `ops/launchd/tunnel.plist`, always on |
 | Access | Cloudflare | Asks for the reviewer's email and a one-time code before any request reaches the Mac | Cloudflare Zero Trust |
@@ -54,7 +54,7 @@ flowchart LR
 
 ## The path of one order
 
-1. **Tuesday or Friday, 06:00.** The scan fetches what each commission posted in the last 14 days.
+1. **Every day, 06:00.** The scan fetches what each commission posted in the last 14 days.
 2. Claude writes the summary, impact notes, charts and schematics. Each statement cites a paragraph.
 3. The number check and the two AI reviewers test the summary. Their findings are stored for the reviewer.
 4. The scan pushes the preview site. The order appears there marked "awaiting legal review".
@@ -128,7 +128,7 @@ Both are on the Mac mini; neither is used, on purpose.
 
 - **Claude** runs through the Claude Code CLI signed in to the subscription in the Mac user's keychain.
   That sign-in is not available inside a container, so the scan runs on the Mac itself.
-- **SQLite** is enough for this load: one scan writing twice a week and a few reviewers. It runs in
+- **SQLite** is enough for this load: one scan writing once a day and a few reviewers. It runs in
   write-ahead mode with a 30 second wait, and each scan first takes a backup copy (the last 14 are kept in
   `data/store/backups/`). A SQLite file shared between the Mac and a container is a known way to corrupt it.
 - Move to Postgres when reviewers work in parallel all day, or when a second machine must write.
