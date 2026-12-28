@@ -27,6 +27,24 @@ const CHANGES: [string, string, string][] = [
   ["Getting permission", "One open access application.", "An in-principle approval, then a transaction application on SLDC's online portal; if the discom does not respond in time, consent is assumed."],
 ];
 
+
+const FAQ: [string, string][] = [
+  ["Will my open access solar plant need to be bigger or smaller?",
+    "Usually bigger, if your site also runs in the evening or at night. Under the old rules, solar beyond your daytime load mostly lapsed unpaid, so the best size was roughly what you could use during the day. Under the new rules midday surplus can cover evening and night consumption (for a variable banking charge), so a larger plant keeps paying off until there is no more evening or night shortfall to cover, or until you reach the limit of 1.5 times your contract demand. Three things pull the other way: the banking and standby charges MERC has yet to set, the storage a new 0.5-5 MW plant must now carry (which raises its tariff), and, at 5 MW and above, the 30% cap per hour. The calculator works out the cheapest size for your own numbers in step 3."],
+  ["I already have open access. Does any of this apply to me?",
+    "Your existing arrangement continues on the old terms until it ends. You may move to the new framework once, by choice, and you are moved to it if you add RE capacity."],
+  ["How do I know my band?",
+    "Add up all your RE: rooftop, open access and captive, in kW. Batteries do not count. That total sets your band: up to 3 kW, 3-10 kW, 10-100 kW, 100 kW-1 MW, 1-5 MW or 5 MW and above. The calculator shows your band and the full table."],
+  ["Is it worth opting out of banking?",
+    "Rarely. You still pay the fixed standby charge on your contracted RE capacity, and all your surplus then lapses at 12% of APPC-RE. Untick \u201copt for banking\u201d under all inputs to see the effect."],
+  ["Does a battery help?",
+    "A battery behind your meter stores your own midday surplus for the evening, so less needs banking, and it does not push you into a bigger band. Whether it pays depends on its monthly cost against the banking charges it avoids; try it in the calculator."],
+  ["When will the banking and standby charges be known?",
+    "MERC will set them in the next tariff order, or earlier in a separate order after public consultation (Reg. 21.9). Until then, try the low, medium and high levels in step 1 to see how sensitive your saving is."],
+  ["Why is my saving so different from a consultant's figure?",
+    "This page repeats one typical day for a month, leaves out demand charges, seasons and deviation charges, and uses the costs you enter. Treat it as a way to understand the rules and compare options, not as a bankable estimate."],
+];
+
 export default function Page() {
   return (
     <>
@@ -58,6 +76,11 @@ export default function Page() {
       </section>
 
       <MhSimulator />
+
+      <section aria-labelledby="faq" style={{ marginTop: 32 }}>
+        <h2 id="faq">Questions people ask</h2>
+        {FAQ.map(([q, a]) => <details key={q} className="card sim-faq"><summary>{q}</summary><p>{a}</p></details>)}
+      </section>
 
       <div className="card sim-about">
         <p><b>How the calculator works.</b> One typical day is repeated for the month. Each hour, rooftop solar is used first, then open access RE (after losses),

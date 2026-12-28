@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
-import { DEFAULTS, LOADS, SOLAR, WIND, OLD_BANKING_CHARGE, simulate, type Inputs, type Profile, type Result, type Settlement } from "@/lib/mhSim";
+import { DEFAULTS, LOADS, SOLAR, WIND, OLD_BANKING_CHARGE, SCENARIOS, BAND_TABLE, oldSlots, simulate, sizeSweep, type Inputs, type Profile, type Result, type Settlement, type SlotDef } from "@/lib/mhSim";
 
 const REG = "/regulations/merc/distribution-open-access-2026";
 const KEY = "mh-re-sim-v1";
@@ -147,16 +147,153 @@ function SlotTable({ st }: { st: Settlement }) {
   );
 }
 
+const CHARGE_LEVELS: { key: string; label: string; fsc: number; fbc: number; vbc: number }[] = [
+  { key: "zero", label: "None (best case)", fsc: 0, fbc: 0, vbc: 0 },
+  { key: "low", label: "Low: Rs 25/kW standby, Rs 10/kW banking, Rs 0.50/kWh moved", fsc: 25, fbc: 10, vbc: 0.5 },
+  { key: "mid", label: "Medium: Rs 50/kW, Rs 25/kW, Rs 1.00/kWh", fsc: 50, fbc: 25, vbc: 1 },
+  { key: "high", label: "High: Rs 100/kW, Rs 50/kW, Rs 2.00/kWh", fsc: 100, fbc: 50, vbc: 2 },
+];
+
+/** Bills as stacked bars: what you pay for, under each set of rules. */
+function BillBars({ res }: { res: Result }) {
+  const rows = [
+    { label: "All from the discom", parts: { discom: res.before, rooftop: 0, oa: 0, battery: 0, charges: 0 }, total: res.before, credit: 0 },
+    ...([["Your RE, old rules", res.old], ["Your RE, new rules", res.neu]] as const).map(([label, st]) => ({
+      label, total: st.cost.after, credit: st.cost.lapseCredit,
+      parts: { discom: st.cost.grid, rooftop: st.cost.rooftop, oa: st.cost.oa, battery: st.cost.bess, charges: st.cost.fsc + st.cost.fbc + st.cost.vbc },
+    })),
+  ];
+  const max = Math.max(...rows.map((r) => Object.values(r.parts).reduce((t, v) => t + v, 0)), 1);
+  const seg: [keyof (typeof rows)[0]["parts"], string, string][] = [["discom", "Discom energy", COLORS.discom], ["rooftop", "Rooftop", COLORS.rooftop], ["oa", "Open access RE", COLORS.oa], ["battery", "Battery", COLORS.battery], ["charges", "Standby and banking charges", "#f5a65b"]];
+  return (
+    <figure className="card sim-fig">
+      <figcaption><b>Your monthly bill, three ways</b><span>what each rupee pays for</span></figcaption>
+      {rows.map((r) => (
+        <div className="sim-bar-row" key={r.label}>
+          <div className="sim-bar-label"><span>{r.label}</span><b>{lakh(r.total)}</b></div>
+          <div className="sim-bar">{seg.map(([k, name, c]) => r.parts[k] > 0 && <i key={k} style={{ width: `${(100 * r.parts[k]) / max}%`, background: c }} title={`${name}: ${inr(r.parts[k])}`} />)}</div>
+          {r.credit > 0 && <small className="muted">after a credit of {inr(r.credit)} for lapsed surplus</small>}
+        </div>
+      ))}
+      <ul className="sim-legend">{seg.map(([k, name, c]) => <li key={k}><i style={{ background: c }} />{name}</li>)}</ul>
+    </figure>
+  );
+}
+
+/** What became of the surplus under each set of rules. */
+function SurplusFlow({ res }: { res: Result }) {
+  if (res.month.surplus <= 0) return null;
+  const parts = (st: Settlement): [string, number, string][] => [
+    ["Kept by the discom (8%)", st.kept, "#e07a7a"], ["Used in the same slot", st.same, COLORS.bank], ["Moved to another slot", st.cross, "#b9a3f5"], ["Lapsed", st.lapsed, "#3a4658"]];
+  return (
+    <figure className="card sim-fig">
+      <figcaption><b>Where your {kwh(res.month.surplus)} of surplus ends up</b><span>energy you made but could not use at that moment</span></figcaption>
+      {([["Old rules", res.old], ["New rules", res.neu]] as const).map(([label, st]) => (
+        <div className="sim-bar-row" key={label}>
+          <div className="sim-bar-label"><span>{label}</span><b>{pct((100 * (st.same + st.cross)) / res.month.surplus)} put to use</b></div>
+          <div className="sim-bar">{parts(st).map(([name, v, c]) => v > 0.5 && <i key={name} style={{ width: `${(100 * v) / st.banked}%`, background: c }} title={`${name}: ${kwh(v)}`} />)}</div>
+          <small className="muted">{parts(st).filter(([, v]) => v > 0.5).map(([name, v]) => `${name.toLowerCase()} ${kwh(v)}`).join(" · ")}</small>
+        </div>
+      ))}
+      <ul className="sim-legend">{parts(res.neu).map(([name, , c]) => <li key={name}><i style={{ background: c }} />{name}</li>)}</ul>
+    </figure>
+  );
+}
+
+/** The day as 24 cells, cut into the old periods and the new slots, so the rule change is visible. */
+function SlotRibbon({ res, inp }: { res: Result; inp: Inputs }) {
+  const row = (defs: SlotDef[], title: string, rateOf: (d: SlotDef) => number) => (
+    <div className="sim-ribbon-row">
+      <span className="sim-ribbon-title">{title}</span>
+      <div className="sim-ribbon">{defs.map((d) => {
+        const sur = d.hours.reduce((t, h) => t + res.hours[h].surplus, 0), def = d.hours.reduce((t, h) => t + res.hours[h].deficit, 0);
+        const cls = sur > def ? "sur" : def > 0 ? "def" : "even";
+        return <div key={d.label + d.hours[0]} className={`sim-slot ${cls}`} style={{ flexGrow: d.hours.length }} title={`${d.label}: surplus ${Math.round(sur)} kWh, shortfall ${Math.round(def)} kWh a day`}>
+          {defs.length <= 12 && <><b>{d.label}</b><small>Rs {rateOf(d).toFixed(2)}</small></>}</div>;
+      })}</div>
+    </div>
+  );
+  const rate = (d: SlotDef) => d.hours.reduce((t, h) => t + res.hours[h].rate, 0) / d.hours.length;
+  return (
+    <figure className="card sim-fig">
+      <figcaption><b>How the day is cut up for banking</b><span>violet: you have surplus · grey: you need power</span></figcaption>
+      {row(oldSlots(inp), "Old: your tariff periods", rate)}
+      {row(res.band.slots, `New: ${res.band.slots.length === 1 ? "one slot" : `${res.band.slots.length} slots`} (${res.band.label})`, rate)}
+      <div className="sim-hourscale">{[0, 6, 12, 18, 24].map((h) => <span key={h}>{String(h).padStart(2, "0")}:00</span>)}</div>
+      <p className="small muted" style={{ marginTop: 10 }}>Surplus is first matched within its own box on other days of the month. Under the old rules it could then only move to a box with a
+        <i> lower</i> rate, so midday solar (in the cheap daytime period) could not reach the dear evening. Under the new rules it can move to any box, dearest first, for a charge.</p>
+    </figure>
+  );
+}
+
+/** Should the open access solar plant be bigger or smaller now? Bill against size under both rule sets. */
+function SizeAnswer({ inp }: { inp: Inputs }) {
+  const sw = useMemo(() => sizeSweep(inp), [inp]);
+  const { pts, bestOld, bestNew, room } = sw;
+  const W = 720, H = 260, pl = 64, pr = 12, pt = 14, pb = 34;
+  const xs = pts.map((p) => p.kw), ys = pts.flatMap((p) => [p.old, p.neu]);
+  const x0 = 0, x1 = Math.max(...xs, 1), y0 = Math.min(...ys), y1 = Math.max(...ys), pad = (y1 - y0) * 0.08 || 1;
+  const X = (v: number) => pl + ((v - x0) / (x1 - x0)) * (W - pl - pr);
+  const Y = (v: number) => pt + (1 - (v - (y0 - pad)) / (y1 - y0 + 2 * pad)) * (H - pt - pb);
+  const line = (k: "old" | "neu") => pts.map((p) => `${X(p.kw)},${Y(p[k])}`).join(" ");
+  const cur = inp.oaSolar.kw;
+  const change = bestNew.kw - bestOld.kw;
+  const verdict = Math.abs(change) <= Math.max(50, 0.05 * Math.max(bestOld.kw, bestNew.kw)) ? "about the same" : change > 0 ? "bigger" : "smaller";
+  const yt = [y0, (y0 + y1) / 2, y1];
+  return (
+    <figure className="card sim-fig sim-size">
+      <figcaption><b>Should your open access solar be bigger or smaller now?</b><span>your monthly bill at every plant size, all else as you entered</span></figcaption>
+      <p className="sim-verdict">For this site: <b className={verdict === "bigger" ? "good" : verdict === "smaller" ? "bad" : ""}>{verdict}</b>.
+        {" "}The cheapest size was about <b>{num(bestOld.kw)} kW</b> under the old rules and is about <b>{num(bestNew.kw)} kW</b> under the new ones
+        {bestNew.kw >= room - 1 ? " (the most the rules allow you: 1.5 times contract demand, less any wind)" : ""}. You entered {num(cur)} kW.</p>
+      <div className="sim-svg"><svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`Monthly bill against open access solar size. Cheapest size: ${Math.round(bestOld.kw)} kW under the old rules, ${Math.round(bestNew.kw)} kW under the new rules.`}>
+        {yt.map((v) => <g key={v}><line x1={pl} x2={W - pr} y1={Y(v)} y2={Y(v)} stroke="var(--line)" /><text x={pl - 6} y={Y(v) + 4} textAnchor="end" fontSize="11" fill="var(--mute)">{(v / 1e5).toFixed(1)} L</text></g>)}
+        {[0, 0.25, 0.5, 0.75, 1].map((f) => <text key={f} x={X(x1 * f)} y={H - 12} textAnchor={f === 0 ? "start" : f === 1 ? "end" : "middle"} fontSize="11" fill="var(--mute)">{num(x1 * f)} kW</text>)}
+        <line x1={X(cur)} x2={X(cur)} y1={pt} y2={H - pb} stroke="var(--line-2)" strokeDasharray="4 4" /><text x={X(cur) + 4} y={pt + 10} fontSize="11" fill="var(--mute)">yours</text>
+        <polyline points={line("old")} fill="none" stroke="#9aa7bb" strokeWidth={2} strokeDasharray="6 4" />
+        <polyline points={line("neu")} fill="none" stroke={COLORS.oa} strokeWidth={2.5} />
+        <circle cx={X(bestOld.kw)} cy={Y(bestOld.old)} r={6} fill="#9aa7bb" stroke="var(--solid)" strokeWidth={2}><title>{`Old rules: cheapest at ${num(bestOld.kw)} kW, ${inr(bestOld.old)} a month`}</title></circle>
+        <circle cx={X(bestNew.kw)} cy={Y(bestNew.neu)} r={6} fill={COLORS.oa} stroke="var(--solid)" strokeWidth={2}><title>{`New rules: cheapest at ${num(bestNew.kw)} kW, ${inr(bestNew.neu)} a month`}</title></circle>
+      </svg></div>
+      <ul className="sim-legend"><li><i style={{ background: "#9aa7bb" }} />Old rules (dashed)</li><li><i style={{ background: COLORS.oa }} />New rules</li><li>Dots: cheapest size</li></ul>
+      <div className="sim-why-block">
+        <p><b>Why it moves.</b> Under the old rules, solar beyond your daytime load mostly lapsed unpaid, because midday surplus could not reach the dearer evening; past a point every extra kW
+          cost you money. Under the new rules that surplus can cover evening and night consumption, so a bigger plant keeps paying off as long as its delivered cost plus the variable banking charge
+          stays below your tariff in those hours. It stops paying once there is no more shortfall left to cover: then the extra power lapses at 12% of APPC-RE.</p>
+        <p><b>What pulls it back down.</b> Higher banking or standby charges (try the charge levels in step 1); a lower evening tariff; a battery that already covers the evening; and, for a
+          new 0.5-5 MW plant, the storage it must now carry, which raises the plant&apos;s tariff. That storage cost is not built in: raise &quot;tariff at the plant&quot; under all inputs to test it.
+          Above 5 MW of total RE, banked power can cover at most 30% of your discom drawal in each hour, which also caps the benefit.</p>
+      </div>
+      <details className="chart-data"><summary>The numbers</summary><div className="sim-scroll"><table>
+        <thead><tr><th>Solar kW</th><td>Old rules</td><td>New rules</td><td>Lapsed, old</td><td>Lapsed, new</td><td>Band (new)</td></tr></thead>
+        <tbody>{pts.filter((_, k) => k % 4 === 0 || pts[k] === bestOld || pts[k] === bestNew).map((p) => <tr key={p.kw}><th>{num(p.kw)}</th><td>{inr(p.old)}</td><td>{inr(p.neu)}</td><td>{kwh(p.oldLapsed)}</td><td>{kwh(p.neuLapsed)}</td><td>{p.band}</td></tr>)}</tbody>
+      </table></div></details>
+    </figure>
+  );
+}
+
+function BandTable({ current }: { current: string }) {
+  return (
+    <div className="sim-scroll card"><table className="sim-table sim-changes">
+      <thead><tr><th>Your total RE (rooftop + open access + captive)</th><th>Settled</th><th>Banking slots</th><th>Standby and banking charges</th><th>Unused surplus bought at</th></tr></thead>
+      <tbody>{BAND_TABLE.map((b) => <tr key={b.key} className={b.key === current ? "sim-here" : ""}><th>{b.size}{b.key === current && <span className="tag">you</span>}</th><td>{b.settle}</td><td>{b.slots}</td><td>{b.charges}</td><td>{b.lapse}</td></tr>)}</tbody>
+    </table></div>
+  );
+}
+
 export default function MhSimulator() {
   const [inp, setInp] = useState<Inputs>(DEFAULTS);
   const [peak, setPeak] = useState(700);
   const [rule, setRule] = useState<Rule>("new");
+  const [shape, setShape] = useState<string>("two");
+  const [scenario, setScenario] = useState<string>("factory");
   useEffect(() => { try { const s = localStorage.getItem(KEY); if (s) setInp({ ...DEFAULTS, ...JSON.parse(s) }); } catch { /* storage unavailable */ } }, []);
   useEffect(() => { try { localStorage.setItem(KEY, JSON.stringify(inp)); } catch { /* storage unavailable */ } }, [inp]);
   const set: Setter = (f) => setInp((i) => f(i));
   const res = useMemo(() => simulate(inp), [inp]);
   const { band, month: m, old: o, neu: n } = res;
   const st = rule === "new" ? n : o;
+  const level = CHARGE_LEVELS.find((c) => c.fsc === inp.banking.fsc && c.fbc === inp.banking.fbc && c.vbc === inp.banking.vbc)?.key ?? "custom";
   const fy = (y: number) => `${y}-${String((y + 1) % 100).padStart(2, "0")}`;
   const src = (key: "oaSolar" | "oaWind", label: string, preset: Profile) => (
     <fieldset className="card sim-card">
@@ -177,9 +314,35 @@ export default function MhSimulator() {
   return (
     <div className="sim">
       <noscript><p className="card warn">The calculator needs JavaScript to recalculate. Below are the results for the example inputs.</p></noscript>
-      <h2>Try it on your site</h2>
-      <p className="muted small">Every value is yours to enter; the starting numbers are only an example (a 700 kW two-shift factory with 200 kW rooftop and 1.3 MW open access solar).
-        Nothing you type leaves this browser. <button type="button" className="chip" style={{ marginLeft: 6 }} onClick={() => setInp(DEFAULTS)}>Reset to example</button></p>
+      <h2 id="try">Step 1 · Describe your site</h2>
+      <p className="muted">Start from an example close to yours, then change the six numbers below. Everything else has sensible example values you can open and edit.
+        Nothing you type leaves this browser.</p>
+      <div className="sim-scenarios">{SCENARIOS.map((sc) => (
+        <button type="button" key={sc.key} className={"card sim-scenario" + (scenario === sc.key ? " active" : "")} aria-pressed={scenario === sc.key}
+          onClick={() => { setScenario(sc.key); setPeak(sc.peak); setShape(sc.shape); setInp(sc.make()); }}>
+          <b>{sc.label}</b><span>{sc.blurb}</span></button>))}
+      </div>
+
+      <fieldset className="card sim-card sim-quick">
+        <legend>Quick setup</legend>
+        <div className="sim-row">
+          <label className="sim-field"><span>When you run</span><span className="sim-input"><select value={shape} onChange={(e) => { const k = e.target.value; setShape(k); setScenario(""); set((i) => ({ ...i, load: LOADS[k].profile(peak) })); }}>
+            {Object.entries(LOADS).map(([k, l]) => <option key={k} value={k}>{l.label}</option>)}</select></span></label>
+          <Num label="Load while running" unit="kW" value={peak} onChange={(v) => { setPeak(v); setScenario(""); set((i) => ({ ...i, load: LOADS[shape].profile(v) })); }} />
+          <Num label="Discom energy charge" hint="before time-of-day changes" unit="Rs/kWh" step={0.01} value={inp.baseRate} onChange={(v) => { setScenario(""); set((i) => ({ ...i, baseRate: v })); }} />
+          <Num label="Rooftop solar" unit="kW" value={inp.rooftop.kw} onChange={(v) => { setScenario(""); set((i) => ({ ...i, rooftop: { ...i.rooftop, kw: v } })); }} />
+          <Num label="Open access solar" unit="kW" value={inp.oaSolar.kw} onChange={(v) => { setScenario(""); set((i) => ({ ...i, oaSolar: { ...i.oaSolar, kw: v } })); }} />
+          <Num label="Open access wind" unit="kW" value={inp.oaWind.kw} onChange={(v) => { setScenario(""); set((i) => ({ ...i, oaWind: { ...i.oaWind, kw: v } })); }} />
+          <Num label="Battery" hint="behind your meter" unit="kWh" value={inp.bess.kwh} onChange={(v) => { setScenario(""); set((i) => ({ ...i, bess: { ...i.bess, kwh: v, kw: i.bess.kw > 0 ? i.bess.kw : Math.round(v / 2) } })); }} />
+          <label className="sim-field"><span>New banking charges to assume <em>not yet set by MERC</em></span><span className="sim-input"><select value={level} onChange={(e) => {
+            const c = CHARGE_LEVELS.find((x) => x.key === e.target.value); if (c) set((i) => ({ ...i, banking: { ...i.banking, fsc: c.fsc, fbc: c.fbc, vbc: c.vbc } })); }}>
+            {CHARGE_LEVELS.map((c) => <option key={c.key} value={c.key}>{c.label}</option>)}{level === "custom" && <option value="custom">Your own values (below)</option>}</select></span></label>
+        </div>
+        <p className="muted small">That is a monthly consumption of {kwh(m.load)}, with {num(res.contractedRe)} kW of RE in total, which puts you in the <b>{band.label}</b> band under the new rules.</p>
+      </fieldset>
+
+      <details className="sim-more">
+        <summary>All inputs: tariff periods, hourly profiles, open access costs, battery and charges</summary>
       <div className="sim-grid">
         <fieldset className="card sim-card">
           <legend>Your site and tariff</legend>
@@ -245,8 +408,9 @@ export default function MhSimulator() {
           </div>
         </fieldset>
       </div>
+      </details>
 
-      <h2 id="results">Your month, old rules against new</h2>
+      <h2 id="results">Step 2 · Your month, old rules against new</h2>
       <div className="sim-kpis">
         <div className="card"><span>All power from the discom</span><b>{lakh(res.before)}</b><small>the starting point</small></div>
         <div className="card"><span>With your RE, old rules</span><b>{lakh(o.cost.after)}</b><small>saves {pct(o.cost.savingPct)} · RE share {pct(o.reShare)}</small></div>
@@ -255,6 +419,14 @@ export default function MhSimulator() {
       </div>
 
       <Story res={res} inp={inp} />
+
+      <h2>Step 3 · See why</h2>
+      <SizeAnswer inp={inp} />
+      <div className="sim-figs">
+        <BillBars res={res} />
+        <SurplusFlow res={res} />
+      </div>
+      <SlotRibbon res={res} inp={inp} />
 
       <h3 style={{ marginTop: 28 }}>Side by side</h3>
       <div className="sim-scroll card"><table className="sim-table sim-cmp">
@@ -291,8 +463,11 @@ export default function MhSimulator() {
           fixed and variable banking charges {band.bankCharges ? (inp.banking.opt ? "apply (you opted for banking)" : "apply only if you opt for banking") : "do not apply"} ·
           unused banked energy bought at {band.key === "le3" ? "APPC-RE" : "12% of APPC-RE"}.</p>
       </div>
+      <details className="sim-more"><summary>All six bands under the new rules</summary><BandTable current={band.key} /></details>
 
-      <div className="sim-head"><h3>Hour by hour</h3><Toggle rule={rule} set={setRule} /></div>
+      <h2>Step 4 · The detail, hour by hour</h2>
+
+      <div className="sim-head"><h3>A typical day</h3><Toggle rule={rule} set={setRule} /></div>
       <Dispatch res={res} st={st} />
 
       <div className="sim-head"><h3>Banking, slot by slot (month)</h3><Toggle rule={rule} set={setRule} /></div>

@@ -269,3 +269,42 @@ export const DEFAULTS: Inputs = {
   bess: { kwh: 0, kw: 0, eff: 88, monthlyCost: 0 },
   banking: { opt: true, fsc: 0, fbc: 0, vbc: 0, appcRe: 3.0 },
 };
+
+/** Ready-made example sites; every value stays editable. */
+export const SCENARIOS: { key: string; label: string; blurb: string; peak: number; shape: keyof typeof LOADS; make: () => Inputs }[] = [
+  { key: "factory", label: "Two-shift factory, solar", blurb: "700 kW load 06-22, 200 kW rooftop, 1.3 MW open access solar", peak: 700, shape: "two", make: () => DEFAULTS },
+  { key: "rtc", label: "Round-the-clock plant, solar + wind", blurb: "1.2 MW load all day, 300 kW rooftop, 1 MW solar, 1 MW wind", peak: 1200, shape: "rtc",
+    make: () => ({ ...DEFAULTS, contractDemandKva: 1600, load: LOADS.rtc.profile(1200), rooftop: { ...DEFAULTS.rooftop, kw: 300 },
+      oaSolar: { ...DEFAULTS.oaSolar, kw: 1000 }, oaWind: { ...DEFAULTS.oaWind, kw: 1000 } }) },
+  { key: "small", label: "Small business, rooftop only", blurb: "60 kW day-shift load, 90 kW rooftop", peak: 60, shape: "day",
+    make: () => ({ ...DEFAULTS, contractDemandKva: 100, load: LOADS.day.profile(60), rooftop: { ...DEFAULTS.rooftop, kw: 90 },
+      oaSolar: { ...DEFAULTS.oaSolar, kw: 0 }, oaWind: { ...DEFAULTS.oaWind, kw: 0 } }) },
+  { key: "large", label: "Large plant, 8 MW solar + battery", blurb: "4 MW two-shift load, 8 MW open access solar, 4 MWh battery", peak: 4000, shape: "two",
+    make: () => ({ ...DEFAULTS, contractDemandKva: 6000, load: LOADS.two.profile(4000), rooftop: { ...DEFAULTS.rooftop, kw: 0 },
+      oaSolar: { ...DEFAULTS.oaSolar, kw: 8000 }, bess: { kwh: 4000, kw: 2000, eff: 88, monthlyCost: 900000 } }) },
+];
+
+/** All bands of Reg. 21.3, for the explainer table. */
+export const BAND_TABLE: { key: string; size: string; settle: string; slots: string; charges: string; lapse: string }[] = [
+  { key: "le3", size: "Up to 3 kW", settle: "Yearly", slots: "None: any time of day", charges: "None", lapse: "APPC-RE" },
+  { key: "3to10", size: "3 kW to under 10 kW", settle: "Monthly", slots: "None until March 2035 (8 may follow)", charges: "None until March 2035", lapse: "12% of APPC-RE" },
+  { key: "10to100", size: "10 kW to under 100 kW", settle: "Monthly", slots: "4 a day: 00-06, 06-09, 09-17, 17-24; 8 of 3 h from April 2030", charges: "Standby; banking if you bank", lapse: "12% of APPC-RE" },
+  { key: "100to1000", size: "100 kW to under 1 MW", settle: "Monthly", slots: "8 a day: 00-03, 03-06, 06-09, 09-12, 12-15, 15-17, 17-21, 21-24", charges: "Standby; banking if you bank", lapse: "12% of APPC-RE" },
+  { key: "1to5mw", size: "1 MW to under 5 MW", settle: "Monthly", slots: "Same 8 a day (24 hourly may follow from April 2030)", charges: "Standby; banking if you bank", lapse: "12% of APPC-RE" },
+  { key: "ge5mw", size: "5 MW and above", settle: "Monthly", slots: "24 hourly; banked power covers at most 30% of discom drawal per hour", charges: "Standby; banking if you bank", lapse: "12% of APPC-RE" },
+];
+
+/** Bill against open access solar size, under both sets of rules, all else equal. Answers "should my plant be bigger or smaller now?". */
+export function sizeSweep(i: Inputs, steps = 48) {
+  const limit = 1.5 * i.contractDemandKva;                       // Reg. 4: open access RE up to 1.5 x contract demand (wind included)
+  const room = Math.max(0, limit - i.oaWind.kw);
+  const top = Math.max(room, i.oaSolar.kw, 100);
+  const pts = [...Array(steps + 1).keys()].map((k) => {
+    const kw = Math.round((top * k) / steps);
+    const r = simulate({ ...i, oaSolar: { ...i.oaSolar, kw } });
+    return { kw, old: r.old.cost.after, neu: r.neu.cost.after, oldLapsed: r.old.lapsed, neuLapsed: r.neu.lapsed, band: r.band.label };
+  });
+  const allowed = pts.filter((p) => p.kw <= room + 1e-6);
+  const pick = (k: "old" | "neu") => (allowed.length ? allowed : pts).reduce((a, b) => (b[k] < a[k] - 1 ? b : a));
+  return { pts, limit, room, bestOld: pick("old"), bestNew: pick("neu") };
+}
