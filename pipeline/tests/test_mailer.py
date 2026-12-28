@@ -1,3 +1,4 @@
+import datetime as dt
 import base64
 import email
 import json
@@ -94,7 +95,7 @@ def test_invitations_asked_for_on_the_admin_page_are_made_here_and_emailed(outbo
 def test_review_notice_lists_what_waits_highest_priority_first(outbox):
     from regstudio import drafting, extract, intake, reader, registry, triage
     assert outbox.review_notice(["lawyer@urjapraxis.com"]) == "nothing waiting"
-    intake.run(); extract.run(); registry.run(); triage.run(); reader.run(); drafting.run()
+    intake.run(); extract.run(); registry.run(); triage.run(); reader.run(); drafting.run(day=dt.date(2026, 11, 20))
     assert outbox.review_notice([]) .startswith("no addresses")
     assert outbox.review_notice(["lawyer@urjapraxis.com"]) == "written"
     (m,) = _mails(outbox).values()

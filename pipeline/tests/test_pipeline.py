@@ -1,3 +1,4 @@
+import datetime
 import json
 
 import pytest
@@ -15,7 +16,9 @@ def _db():
 
 def run_all():
     from regstudio import amend
-    intake.run(); extract.run(); registry.run(); amend.run(); triage.run(); reader.run(); drafting.run()
+    intake.run(); extract.run(); registry.run(); amend.run(); triage.run(); reader.run()
+    # a fixed edition day, so the SAMPLE order (5 Nov 2026) stays inside the six-week look-back
+    drafting.run(day=datetime.date(2026, 11, 20))
 
 
 def test_intake_is_idempotent(env):

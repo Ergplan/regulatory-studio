@@ -24,7 +24,7 @@ def _db():
 
 @pytest.fixture()
 def server(env):
-    intake.run(); extract.run(); registry.run(); triage.run(); reader.run(); drafting.run()
+    intake.run(); extract.run(); registry.run(); triage.run(); reader.run(); drafting.run(day=dt.date(2026, 11, 20))
     from regstudio.review_app import app
     with socket.socket() as s:
         s.bind(("127.0.0.1", 0))
