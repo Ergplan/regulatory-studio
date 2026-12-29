@@ -1,1 +1,1217 @@
-[]
+[
+ {
+  "id": "cerc/deviation-settlement-mechanism-related-matters-2024",
+  "commission": "cerc",
+  "title": "Central Electricity Regulatory Commission (Deviation Settlement Mechanism and Related Matters) Regulations, 2024",
+  "short_title": null,
+  "notified_date": "2024-08-05",
+  "doc_id": "65391e07c38be35426f6d83e2713dfe5325dca56a0a8eb2149c827bddd8c3838",
+  "made_under": [],
+  "reviewer": null,
+  "approved_at": null,
+  "rating": null,
+  "path": "/regulations/cerc/deviation-settlement-mechanism-related-matters-2024",
+  "draft": true,
+  "sample": false,
+  "impact": {
+   "headline": "Selling or buying power on the inter-State grid? Check how deviation from schedule is priced for your type of plant.",
+   "checks": [
+    "Are you a wind, solar or hybrid seller, a general seller, a storage system or a buyer?",
+    "What is your contract rate or reference charge rate?",
+    "How far does your actual injection or drawal usually deviate from schedule?",
+    "Do wind, solar or storage share one interconnection point?"
+   ],
+   "market_note": "Deviation is priced off the market: the normal rate is the highest of the DAM price, the RTM price, or a blend that includes ancillary service cost. Wind and solar sellers settle at their own contract rate without frequency linkage, inside bands that tightened from 01.04.2026 to 5% for solar and hybrids and 10% for wind.",
+   "key_points": [
+    {
+     "text": "Normal rate = highest of the weighted average DAM price, RTM price, or one third each of DAM, RTM and the ancillary service charge",
+     "basis": [
+      "p6.7",
+      "p6.8",
+      "p6.9",
+      "p6.11"
+     ]
+    },
+    {
+     "text": "Wind and solar: under-injection beyond the outer band costs 200% of contract rate; over-injection beyond it earns nothing",
+     "basis": [
+      "p9.4",
+      "p9.5",
+      "p9.6"
+     ]
+    },
+    {
+     "text": "From 01.04.2026 the inner band is 5% for solar and hybrids and 10% for wind; the denominator moves to X% of available capacity plus (100-X)% of schedule, X set by separate order",
+     "basis": [
+      "p9.18",
+      "p9.21",
+      "p6.1",
+      "p6.2"
+     ]
+    },
+    {
+     "text": "Pool deficits are recovered from drawee DICs: 50% on drawal and 50% on GNA to 31.03.2026, then by each DIC's reserve shortfall",
+     "basis": [
+      "p14.13",
+      "p14.14",
+      "p15.1"
+     ]
+    },
+    {
+     "text": "Deviation charges are payable within 10 days; a defaulter must open an LC of 110% of its average payable",
+     "basis": [
+      "p15.5",
+      "p15.6"
+     ]
+    }
+   ],
+   "procurement": [
+    {
+     "text": "Each generator and ESS at a shared interconnection point needs its own Special Energy Meter",
+     "basis": [
+      "p10.11"
+     ]
+    },
+    {
+     "text": "Aggregation at a pooling station through a QCA settles at the weighted average contract rate; de-pooling is by agreement",
+     "basis": [
+      "p9.24",
+      "p9.25",
+      "p10.2"
+     ]
+    },
+    {
+     "text": "Sellers cleared in HP-DAM: under-injection on that quantum is priced at the HP-DAM price",
+     "basis": [
+      "p13.2"
+     ]
+    }
+   ],
+   "stakeholders": {
+    "discoms": {
+     "effect": "cost",
+     "comment": "States as buyers pay over-drawal at up to 200% of the market-linked normal rate beyond the outer volume limit; RE-rich and RE super-rich states get wider limits (200 MW and 250 MW inner).",
+     "basis": [
+      "p11.13",
+      "p12.4",
+      "p12.6",
+      "p12.8"
+     ]
+    },
+    "re_developers": {
+     "effect": "cost",
+     "comment": "Deviation is settled at contract rate without frequency linkage; beyond the outer band under-injection costs 200% of contract rate and over-injection earns nothing. From 01.04.2026 the inner band is 5% for solar and hybrids, 10% for wind.",
+     "basis": [
+      "p9.2",
+      "p9.6",
+      "p9.18",
+      "p9.21"
+     ]
+    },
+    "storage": {
+     "effect": "mixed",
+     "comment": "Standalone ESS settles like a general seller, with over-drawal while charging treated as under-injection; pumped-storage charging follows the solar rules for the initial period.",
+     "basis": [
+      "p10.3",
+      "p10.4",
+      "p10.6"
+     ]
+    },
+    "conventional": {
+     "effect": "cost",
+     "comment": "General sellers settle at their reference charge rate with frequency linkage: beyond 10% or 100 MW, under-injection pays up to 200% of RR below 49.90 Hz, and over-injection earns nothing below 50.10 Hz.",
+     "basis": [
+      "p7.19",
+      "p7.20",
+      "p7.24"
+     ]
+    },
+    "transmission": {
+     "effect": "mixed",
+     "comment": "RLDCs and RPCs run weekly deviation accounts and the pool; NLDC frames the deficit-recovery procedure and the reserve-shortfall method.",
+     "basis": [
+      "p13.5",
+      "p13.7",
+      "p15.2",
+      "p15.3"
+     ]
+    },
+    "traders": {
+     "effect": "mixed",
+     "comment": "Because the normal rate tracks DAM and RTM prices, deviation cost moves with exchange prices; HP-DAM sellers' under-injection is priced at the HP-DAM price.",
+     "basis": [
+      "p6.7",
+      "p6.8",
+      "p6.9",
+      "p13.2"
+     ]
+    }
+   },
+   "open_questions": [
+    "The value of X in the post-01.04.2026 formula for wind and solar is set by a separate CERC order; check the one in force.",
+    "CERC has since deferred reserve-shortfall based deficit recovery (to 05.04.2027 by a later order); this reads the 2024 text as notified."
+   ]
+  },
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Deviation allowed at contract rate, before and after 1 April 2026",
+    "items": [
+     {
+      "label": "Solar and hybrid, to 31.03.2026",
+      "basis": [
+       "p9.10",
+       "p9.11"
+      ],
+      "value": 10,
+      "context": true
+     },
+     {
+      "label": "Solar and hybrid, from 01.04.2026",
+      "basis": [
+       "p9.18",
+       "p9.19"
+      ],
+      "value": 5
+     },
+     {
+      "label": "Wind, to 31.03.2026",
+      "basis": [
+       "p9.13",
+       "p9.14"
+      ],
+      "value": 15,
+      "context": true
+     },
+     {
+      "label": "Wind, from 01.04.2026",
+      "basis": [
+       "p9.21",
+       "p9.22"
+      ],
+      "value": 10
+     }
+    ],
+    "unit": "% deviation"
+   },
+   {
+    "type": "flow",
+    "title": "How a wind or solar seller's deviation is priced from 1 April 2026",
+    "items": [
+     {
+      "label": "Within the first band",
+      "basis": [
+       "p9.2",
+       "p9.18",
+       "p9.21"
+      ],
+      "detail": "Up to 5% for solar and hybrid, up to 10% for wind: settled at the contract rate either way"
+     },
+     {
+      "label": "Within the second band",
+      "basis": [
+       "p9.3",
+       "p9.4"
+      ],
+      "detail": "Under-injection pays 110% of the contract rate; over-injection receives 90%"
+     },
+     {
+      "label": "Beyond the second band",
+      "basis": [
+       "p9.5",
+       "p9.6"
+      ],
+      "detail": "Under-injection pays 200% of the contract rate; over-injection receives nothing"
+     }
+    ],
+    "note": "Deviation is measured against the bands in Regulation 8(4)."
+   }
+  ],
+  "source_url": "https://cercind.gov.in/regulations/192-Noti.pdf",
+  "pdf": "https://cercind.gov.in/regulations/192-Noti.pdf",
+  "source_listing": false
+ },
+ {
+  "id": "rerc/terms-conditions-green-energy-open-access-2025",
+  "commission": "rerc",
+  "title": "RERC (Terms and Conditions for Green Energy Open Access) Regulations, 2025",
+  "short_title": null,
+  "notified_date": "2025-07-17",
+  "doc_id": "9273c10489c1d8052b2f0215dd2a49d78cfb036f1f5da2a0d9dd033df861f9a4",
+  "made_under": [],
+  "reviewer": null,
+  "approved_at": null,
+  "rating": null,
+  "path": "/regulations/rerc/terms-conditions-green-energy-open-access-2025",
+  "draft": true,
+  "sample": false,
+  "impact": {
+   "headline": "Planning green open access or captive renewables in Rajasthan? Check the capacity limit, storage and banking conditions.",
+   "checks": [
+    "What is your contract demand, and how much renewable capacity do you have or plan against it?",
+    "Is the plant captive, third-party or behind the meter?",
+    "Is it a new plant, or an existing one that would need to convert to the new regime?",
+    "Will the project connect to the State transmission network above 5 MW?"
+   ],
+   "market_note": "Rajasthan opens green open access from 100 kW of contract demand (no floor for captive). New captive RE can go up to 200% of contract demand if 20% of the extra energy is stored in BESS. New STU-connected RE above 5 MW must add 2-hour storage of at least 5% of capacity, and storage earns transmission and wheeling charge exemptions.",
+   "key_points": [
+    {
+     "text": "Eligibility from 100 kW of contract demand, aggregated within an electricity division; no lower limit for captive use",
+     "basis": [
+      "p37.1"
+     ]
+    },
+    {
+     "text": "New captive RE up to 200% of contract demand; capacity above 100% must store at least 20% of its energy in BESS, operated as SLDC or the discom directs",
+     "basis": [
+      "p37.1"
+     ]
+    },
+    {
+     "text": "BESS supplying in peak or non-solar hours: 75% T&W exemption at 5% storage, +1% per extra 1% up to 30%, 100% above 30%, for seven years, capped at 2,000 MW or 2030",
+     "basis": [
+      "p42.2",
+      "p42.3"
+     ]
+    },
+    {
+     "text": "Banking up to 100% of contract demand: annual, capped at the higher of 25% of injection or 30% of consumption; from 100% to 200%: within the billing cycle, 30% cap; 8% charge in kind; none for third-party sale or behind-the-meter",
+     "basis": [
+      "p45.1",
+      "p47.2",
+      "p47.7",
+      "p48.1"
+     ]
+    },
+    {
+     "text": "Generators with a discom PPA cannot take open access for that capacity except under the PPA",
+     "basis": [
+      "p36.2"
+     ]
+    }
+   ],
+   "procurement": [
+    {
+     "text": "BESS for at least 20% of the energy from captive capacity above 100% of contract demand",
+     "basis": [
+      "p37.1"
+     ]
+    },
+    {
+     "text": "New STU-connected RE over 5 MW (excluding hydro): ESS of at least 2 hours for at least 5% of RE capacity",
+     "basis": [
+      "p37.1"
+     ]
+    },
+    {
+     "text": "ABT-compliant 15-minute Special Energy Meters at generator, interface and consumption points",
+     "basis": [
+      "p48.1"
+     ]
+    },
+    {
+     "text": "Fees: Rs 1 lakh long-term, Rs 20,000 medium-term, Rs 5,000 short-term; bank guarantee of Rs 10,000/MW; three months' charges as deposit",
+     "basis": [
+      "p49.2",
+      "p50.1",
+      "p50.3"
+     ]
+    },
+    {
+     "text": "Green tariff from the discom: requisitions for at least a year, in steps of 25%",
+     "basis": [
+      "p52.8"
+     ]
+    },
+    {
+     "text": "Relinquishing long-term access early costs 66% of transmission and wheeling charges for the stranded period",
+     "basis": [
+      "p39.2",
+      "p40.2"
+     ]
+    }
+   ],
+   "stakeholders": {
+    "discoms": {
+     "effect": "mixed",
+     "comment": "Sales to OA consumers from 100 kW are exposed, but cross-subsidy and additional surcharges, standby charges and the 8% banking charge stay; green energy bought above RPO counts towards the discom's RPO.",
+     "basis": [
+      "p43.1",
+      "p44.1",
+      "p48.1",
+      "p52.8"
+     ]
+    },
+    "ci_consumers": {
+     "effect": "opportunity",
+     "comment": "Consumers from 100 kW can source green power through OA or ask the discom for green tariff in 25% steps. They pay cross-subsidy and additional surcharge, and additional surcharge also applies to OA above contract demand.",
+     "basis": [
+      "p37.1",
+      "p52.8",
+      "p43.1",
+      "p44.1"
+     ]
+    },
+    "captive": {
+     "effect": "opportunity",
+     "comment": "New captive RE up to 200% of contract demand (BESS for 20% of the extra energy); no additional surcharge on captive supply; annual banking for plants up to 100% of contract demand.",
+     "basis": [
+      "p37.1",
+      "p44.2",
+      "p45.1"
+     ]
+    },
+    "re_developers": {
+     "effect": "mixed",
+     "comment": "Captive and OA demand opens up, but new STU-connected projects above 5 MW must add storage, and hybrid injection above contracted capacity is neither paid nor settled.",
+     "basis": [
+      "p37.1",
+      "p42.2"
+     ]
+    },
+    "storage": {
+     "effect": "opportunity",
+     "comment": "Demand from two mandates (20% storage for captive capacity above 100%, 5% two-hour ESS for new STU RE above 5 MW) and T&W exemptions of 75% to 100% for BESS supply in peak or non-solar hours.",
+     "basis": [
+      "p37.1",
+      "p42.2",
+      "p42.3",
+      "p42.4"
+     ]
+    },
+    "transmission": {
+     "effect": "mixed",
+     "comment": "STU is the nodal agency for long and medium term, SLDC for short term; applications from the central portal are decided within 15 days, and system strengthening for RE is paid by the applicant.",
+     "basis": [
+      "p35.3",
+      "p37.2",
+      "p38.1"
+     ]
+    }
+   },
+   "open_questions": [
+    "How BESS for 100% to 200% captive plants is operated is left to a separate SLDC or discom order.",
+    "The green energy tariff is to be set by a separate RERC order.",
+    "RERC's order of 04.11.2026 (Petition 2416/2026) reads the 200% limit as available to existing behind-the-meter plants only after migrating under Regulation 7."
+   ]
+  },
+  "figures": [
+   {
+    "type": "flow",
+    "title": "How large a new captive renewable plant can be",
+    "items": [
+     {
+      "label": "Up to 100% of contract demand",
+      "basis": [
+       "p37.1",
+       "p45.1"
+      ],
+      "detail": "Banking terms for plants up to 100% of contract demand apply"
+     },
+     {
+      "label": "Above 100% and up to 200%",
+      "basis": [
+       "p37.1",
+       "p47.2",
+       "p47.7"
+      ],
+      "detail": "BESS for at least 20% of the energy from the capacity above 100%; banked energy is adjusted within the same billing cycle"
+     },
+     {
+      "label": "200% of contract demand is the ceiling",
+      "basis": [
+       "p37.1"
+      ],
+      "detail": "The maximum for a new captive plant, including one behind the meter"
+     }
+    ],
+    "note": "Fourth and fifth provisos to Regulation 5(ii), and the banking terms in Regulation 11.8."
+   }
+  ],
+  "source_url": "https://rerc.rajasthan.gov.in/rerc-user-files/regulations",
+  "pdf": "/pdf/9273c10489c1d805.pdf",
+  "source_listing": true
+ },
+ {
+  "id": "merc/battery-energy-storage-system-2026",
+  "commission": "merc",
+  "title": "Maharashtra Electricity Regulatory Commission (Battery Energy Storage System) Regulations, 2026",
+  "short_title": null,
+  "notified_date": "2026-12-21",
+  "doc_id": "0cb65501299a04dbaa3436c660b95cf34b68b46de8c418df46027c5b26c0ed73",
+  "made_under": [],
+  "reviewer": null,
+  "approved_at": null,
+  "rating": null,
+  "path": "/regulations/merc/battery-energy-storage-system-2026",
+  "draft": true,
+  "sample": false,
+  "impact": {
+   "headline": "Planning a battery in Maharashtra? Check which of the six BESS categories it falls in, and whether grid charging is exempt.",
+   "checks": [
+    "Is the battery behind your meter, co-located with a generator, or standalone on the grid?",
+    "Is it 100 kW or more (registration with the discom) or, if standalone, at least 0.5 MW / 5 MW with 2 hours' duration?",
+    "Will the stored energy be consumed inside Maharashtra (needed for the charging-charge exemption)?",
+    "Had your project reached financial closure or started construction before 21 December 2026?"
+   ],
+   "market_note": "MERC's first BESS framework lets any entity own or operate storage under six models (generation-, transmission- and distribution-linked, standalone, consumer-side and Lead BESS). Grid charging for intermediate storage is exempt from InSTS transmission, demand, wheeling, cross-subsidy and additional surcharges if the energy is consumed in Maharashtra; standalone units need at least 5 MW (InSTS) or 0.5 MW (distribution) and 2 hours.",
+   "key_points": [
+    {
+     "text": "Any entity listed in Regulation 3.2 (generators, licensees, standalone developers, open access and captive consumers, traders, prosumers) may own, procure and operate a BESS, standalone or alongside generation, network or consumer assets.",
+     "basis": [
+      "p18.2",
+      "p18.3"
+     ]
+    },
+    {
+     "text": "A co-located BESS needs no separate connectivity or open access while total injection or drawal at the interconnection point stays within the generator's existing quantum; it may charge from the plant or the grid.",
+     "basis": [
+      "p19.2"
+     ]
+    },
+    {
+     "text": "Energy drawn from the grid purely for intermediate storage is exempt from InSTS transmission charges, distribution demand charges, wheeling, cross-subsidy and additional surcharge, but only if it is later consumed within Maharashtra.",
+     "basis": [
+      "p25.3"
+     ]
+    },
+    {
+     "text": "Standalone BESS: minimum 5 MW for InSTS and 0.5 MW for distribution connectivity, minimum 2 hours' duration; projects at financial closure or under construction before notification are deemed compliant; connectivity is sought on the higher of maximum injection or drawal.",
+     "basis": [
+      "p24.2",
+      "p25.2"
+     ]
+    },
+    {
+     "text": "Behind-the-meter BESS that does not export needs no connectivity approval and no scheduling, but units of 100 kW and above must be registered with the discom.",
+     "basis": [
+      "p20.2"
+     ]
+    }
+   ],
+   "procurement": [
+    {
+     "text": "Licensees procuring BESS capacity or services should use Section 63 competitive bidding under MoP guidelines; Battery-as-a-Service with availability-based fixed charges is allowed.",
+     "basis": [
+      "p22.2",
+      "p24.2"
+     ]
+    },
+    {
+     "text": "Transmission-linked BESS: two coordinated tenders, one for capacity (Rs/MW/month) and one for five-year rental rights open to traders, generators, open access consumers and discoms, with network operating limits such as mandatory evening discharge.",
+     "basis": [
+      "p23.2"
+     ]
+    },
+    {
+     "text": "Award is based on net cost to the transmission company (lowest capacity charge less highest rental offer) and network benefits; unsold capacity is allocated to InSTS users in proportion to their Base Transmission Capacity Rights at the discovered charge.",
+     "basis": [
+      "p23.3",
+      "p23.5"
+     ]
+    },
+    {
+     "text": "Rental users schedule their own charging and discharging, buy their own charging energy, and bear their share of round-trip losses and auxiliary consumption.",
+     "basis": [
+      "p23.6"
+     ]
+    },
+    {
+     "text": "STU must run a cost-benefit analysis for each transmission-linked BESS and place it before MSPC before it enters the transmission plan.",
+     "basis": [
+      "p21.2",
+      "p22.2"
+     ]
+    },
+    {
+     "text": "Section 62 (cost-plus) procurement of BESS only in exceptional circumstances, with the Commission's prior approval.",
+     "basis": [
+      "p24.2"
+     ]
+    }
+   ],
+   "stakeholders": {
+    "discoms": {
+     "effect": "mixed",
+     "comment": "Discoms can own or contract BESS for peak, deviation and banking, but lose charges on grid energy drawn by BESS for in-state storage.",
+     "basis": [
+      "p19.2",
+      "p20.2",
+      "p25.3"
+     ]
+    },
+    "ci_consumers": {
+     "effect": "opportunity",
+     "comment": "Consumer-side and open access BESS allowed for self-use, demand management, arbitrage and demand response; no grid approval if non-exporting, registration from 100 kW.",
+     "basis": [
+      "p20.2"
+     ]
+    },
+    "re_developers": {
+     "effect": "opportunity",
+     "comment": "Co-located storage can be added without new connectivity or open access within the existing quantum, and charged from the plant or the grid.",
+     "basis": [
+      "p19.2"
+     ]
+    },
+    "storage": {
+     "effect": "opportunity",
+     "comment": "Clear ownership models, six service lines (arbitrage, ancillary, banking, market participation) and a charging-charge exemption for in-state use; standalone units must meet the 5 MW / 0.5 MW and 2-hour floors.",
+     "basis": [
+      "p18.3",
+      "p20.2",
+      "p25.3",
+      "p24.2"
+     ]
+    },
+    "transmission": {
+     "effect": "mixed",
+     "comment": "STU must plan BESS with cost-benefit analysis and MSPC review; transmission licensees run dual capacity and rental tenders, with net cost passed through the ARR on approval.",
+     "basis": [
+      "p22.2",
+      "p23.2",
+      "p23.4"
+     ]
+    },
+    "traders": {
+     "effect": "opportunity",
+     "comment": "Traders are named among eligible bidders for rental rights on transmission-linked BESS and may hold BESS themselves.",
+     "basis": [
+      "p18.2",
+      "p23.2"
+     ]
+    }
+   },
+   "open_questions": [
+    "MSLDC, STU and discom procedures for BESS scheduling, connectivity, metering and registration are still to be issued.",
+    "How the in-state consumption condition for the charging exemption will be proven and metered is not specified.",
+    "Separate DSM treatment for standalone BESS depends on the MERC DSM Regulations, 2026 as applied."
+   ]
+  },
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Standalone BESS minimum capacity for connectivity",
+    "items": [
+     {
+      "label": "Intra-State Transmission System",
+      "basis": [
+       "p24.2"
+      ],
+      "value": 5
+     },
+     {
+      "label": "Distribution system",
+      "basis": [
+       "p24.2"
+      ],
+      "value": 0.5
+     }
+    ],
+    "unit": "MW",
+    "note": "Minimum duration 2 hours; not applicable behind the meter."
+   },
+   {
+    "type": "flow",
+    "title": "Transmission-linked BESS: how it is procured",
+    "items": [
+     {
+      "label": "STU identifies need",
+      "basis": [
+       "p21.2",
+       "p22.2"
+      ],
+      "detail": "Cost-benefit analysis, placed before MSPC"
+     },
+     {
+      "label": "Capacity tender",
+      "basis": [
+       "p23.2"
+      ],
+      "detail": "Capacity charge in Rs per MW per month"
+     },
+     {
+      "label": "Rental tender",
+      "basis": [
+       "p23.2"
+      ],
+      "detail": "Five-year rental rights for traders, generators, OA consumers, discoms"
+     },
+     {
+      "label": "Award on net cost",
+      "basis": [
+       "p23.3"
+      ],
+      "detail": "Lowest capacity charge vs highest rental offer, plus network benefits"
+     },
+     {
+      "label": "Unsold capacity",
+      "basis": [
+       "p23.5"
+      ],
+      "detail": "Allocated to InSTS users by Base Transmission Capacity Rights"
+     }
+    ]
+   }
+  ],
+  "source_url": "https://merc.gov.in/#bess-regulations-2026",
+  "pdf": "/pdf/0cb65501299a04db.pdf",
+  "source_listing": true
+ },
+ {
+  "id": "merc/distribution-open-access-2026",
+  "commission": "merc",
+  "title": "Maharashtra Electricity Regulatory Commission (Distribution Open Access) Regulations, 2026",
+  "short_title": null,
+  "notified_date": "2026-12-21",
+  "doc_id": "9db0734d6804f9749e978520cef999b3dbeee8d9dbd495c51d4278b2cf13a692",
+  "made_under": [],
+  "reviewer": null,
+  "approved_at": null,
+  "rating": null,
+  "path": "/regulations/merc/distribution-open-access-2026",
+  "draft": true,
+  "sample": false,
+  "impact": {
+   "headline": "Buying green power through open access in Maharashtra? Your banking slots and charges now depend on your total contracted RE capacity.",
+   "checks": [
+    "What is your total contracted RE capacity (rooftop, open access and captive combined)?",
+    "Is your connectivity for a variable RE plant applied for before or after 31 March 2030 (ESS mandate doubles)?",
+    "Do you need Non-Solar Hour Access, and can your plant inject the ESS-equivalent energy outside 06:00-18:00?",
+    "Is your contract demand 100 kW+ for green open access, or 1 MVA+ for non-RE open access?"
+   ],
+   "market_note": "The new Distribution Open Access Regulations replace the 2016 rules: a two-step permission (in-principle approval, then transaction applications on SOAR), 100 kW green open access with circle-level aggregation, mandatory ESS (50% for 2h or 25% for 4h) for new variable RE connectivity of 0.5-5 MW, and a slot-based banking framework with fixed standby, fixed banking and variable banking charges.",
+   "key_points": [
+    {
+     "text": "Consumers with 100 kW or more, including multiple connections aggregated within the same MSEDCL circle, may take green open access; captive consumers have no load limit; RE open access capacity up to 1.5 times contract demand.",
+     "basis": [
+      "p17.7",
+      "p18.1"
+     ]
+    },
+    {
+     "text": "New distribution connectivity for 0.5-5 MW variable RE must include ESS of 50% of connectivity for 2 hours or 25% for 4 hours; after 31 March 2030 this rises to 50% for 4 hours or 25% for 8 hours, with 1.5% annual degradation allowed.",
+     "basis": [
+      "p7.8",
+      "p8.6",
+      "p9.1"
+     ]
+    },
+    {
+     "text": "Connectivity is Solar Hour Access (06:00-18:00), Non-Solar Hour Access or both; Non-Solar access needs ESS-mandate energy injected outside solar hours, and existing RE becomes Solar Hour Access after six months unless it commits to comply.",
+     "basis": [
+      "p14.11",
+      "p14.12",
+      "p15.4",
+      "p15.5"
+     ]
+    },
+    {
+     "text": "Banking: annual and slot-free up to 3 kW; monthly above, with finer slots as capacity rises, from 4 a day (10-100 kW) to 8 three-hour and 24 hourly slots (5 MW+), where banked energy offsets at most 30% of discom supply per slot.",
+     "basis": [
+      "p47.1",
+      "p47.5",
+      "p47.18",
+      "p47.21"
+     ]
+    },
+    {
+     "text": "Unused banked energy lapses as infirm power, bought at APPC-RE up to 3 kW but at 12% of APPC-RE above 3 kW; opting into banking for any part makes fixed and variable banking charges apply to the whole contracted RE capacity.",
+     "basis": [
+      "p48.2",
+      "p48.3",
+      "p48.7"
+     ]
+    }
+   ],
+   "procurement": [
+    {
+     "text": "Two steps: an In-principle Open Access Permission (STU for long term, decided within 30 working days; SLDC for short term, within 10), then Open Access Transaction Applications on the SLDC's SOAR portal; discom silence counts as consent.",
+     "basis": [
+      "p26.8",
+      "p26.9"
+     ]
+    },
+    {
+     "text": "Four transaction categories from 1-2 day exigency (five times the fee, no termination) to more than 11 months, with notice periods of 3, 8 and 30 days.",
+     "basis": [
+      "p27.13",
+      "p29.2",
+      "p30.2"
+     ]
+    },
+    {
+     "text": "Permission lapses if less than 15% of the approved quantum is used for two consecutive years; existing partial OA consumers get a one-time free relinquishment of LTOA.",
+     "basis": [
+      "p30.3"
+     ]
+    },
+    {
+     "text": "Non-RE open access requires 1 MVA contract demand and keeping maximum demand at 70% of the threshold, with a penalty of twice the wheeling charges for two months' shortfall.",
+     "basis": [
+      "p18.2"
+     ]
+    },
+    {
+     "text": "Partial OA consumers above 5 MW, and generators and storage on the distribution network, must submit day-ahead schedules on a discom portal; after a year, non-submission costs Rs 10/kW per day up to Rs 50,000 a month.",
+     "basis": [
+      "p41.10"
+     ]
+    },
+    {
+     "text": "Connectivity fees for REGS and ESS: Rs 50,000 application plus Rs 1 lakh per MW commitment fee, refunded on commissioning.",
+     "basis": [
+      "p13.11",
+      "p13.12"
+     ]
+    }
+   ],
+   "stakeholders": {
+    "discoms": {
+     "effect": "opportunity",
+     "comment": "Fixed banking and standby charges, variable banking charges and the low lapse price compensate the discom for firming RE; demand charges rise to 1.25 times above notional contract demand for non-RE OA.",
+     "basis": [
+      "p48.3",
+      "p48.6",
+      "p19.10"
+     ]
+    },
+    "ci_consumers": {
+     "effect": "mixed",
+     "comment": "Lower 100 kW entry, aggregation and faster permissions widen access, but banking slots, standby charges and the 12% of APPC-RE lapse price shift balancing risk to larger RE users.",
+     "basis": [
+      "p17.7",
+      "p26.9",
+      "p48.3",
+      "p48.6"
+     ]
+    },
+    "captive": {
+     "effect": "opportunity",
+     "comment": "Captive consumers have no load limit for green open access and captive RE gets first priority in energy-credit adjustment.",
+     "basis": [
+      "p17.7",
+      "p40.10"
+     ]
+    },
+    "re_developers": {
+     "effect": "cost",
+     "comment": "New distribution-connected variable RE must carry 50%/2h or 25%/4h storage, doubling after March 2030, and existing plants default to Solar Hour Access.",
+     "basis": [
+      "p8.6",
+      "p15.4"
+     ]
+    },
+    "storage": {
+     "effect": "opportunity",
+     "comment": "The ESS mandate creates demand, and ESS drawing for intermediate storage is exempt from transmission, demand, wheeling, cross-subsidy and additional surcharge if used in-state.",
+     "basis": [
+      "p8.6",
+      "p33.6"
+     ]
+    },
+    "transmission": {
+     "effect": "mixed",
+     "comment": "SLDC must build and run SOAR with audit trails and process transactions within fixed timelines; STU convenes the open access monitoring committee.",
+     "basis": [
+      "p26.9",
+      "p54.13"
+     ]
+    }
+   },
+   "open_questions": [
+    "The actual fixed and variable banking and standby charges are to be set in the next tariff order or a suo motu order.",
+    "Detailed procedures, forms and the SOAR portal are due within 15 to 90 days of notification.",
+    "Existing open access arrangements continue on old terms; whether migrating to the new framework pays depends on charges not yet set."
+   ]
+  },
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Mandatory ESS with new variable RE connectivity (power rating)",
+    "items": [
+     {
+      "label": "Option a: 2 hours",
+      "basis": [
+       "p8.6"
+      ],
+      "value": 50
+     },
+     {
+      "label": "Option b: 4 hours",
+      "basis": [
+       "p8.6"
+      ],
+      "value": 25
+     }
+    ],
+    "unit": "% of conn.",
+    "note": "Applications after 31 March 2030: 50% for 4 h or 25% for 8 h."
+   }
+  ],
+  "source_url": "https://merc.gov.in/#distribution-open-access-regulations-2026",
+  "pdf": "/pdf/9db0734d6804f974.pdf",
+  "source_listing": true
+ },
+ {
+  "id": "merc/forecasting-scheduling-deviation-settlement-solar-wind-2026",
+  "commission": "merc",
+  "title": "Maharashtra Electricity Regulatory Commission (Forecasting, Scheduling and Deviation Settlement for Solar and Wind Generation) (Second Amendment) Regulations, 2026",
+  "short_title": null,
+  "notified_date": "2026-12-21",
+  "doc_id": "4a789920c309ec7aea510e33766b5795efcd7330d12ec018dc83ffda86ed292d",
+  "made_under": [],
+  "reviewer": null,
+  "approved_at": null,
+  "rating": null,
+  "path": "/regulations/merc/forecasting-scheduling-deviation-settlement-solar-wind-2026",
+  "draft": true,
+  "sample": false,
+  "impact": {
+   "headline": "Selling wind or solar inside Maharashtra? From 2028 you are paid on schedule, and deviations cost up to 200% of the contract rate.",
+   "checks": [
+    "Is the project an existing WS seller, or bid on/after 1 Jan 2027 or commissioned on/after 1 Jan 2029 (then the general DSM regulations apply)?",
+    "Do you have a PPA with a discom, or sell outside one (contract rate becomes the marginal variable cost, capped at Rs 10/kWh)?",
+    "Which pooling sub-station and QCA are you under, and what de-pooling method does it use?",
+    "How accurate are your day-ahead forecasts against available capacity?"
+   ],
+   "market_note": "Maharashtra moves wind and solar sellers to settlement on scheduled generation from an implementation date no later than 1 April 2028. Deviations are banded at 5%/10% (solar) and 10%/15% (wind); under-injection beyond the second band costs 200% of the contract rate, and the error denominator shifts from available capacity to schedule (X falls from 100 to 0 by April 2031).",
+   "key_points": [
+    {
+     "text": "Sale and self-consumption within Maharashtra will be settled on scheduled generation from an implementation date the Commission notifies, no later than 1 April 2028, after an SLDC readiness report due by 31 December 2027.",
+     "basis": [
+      "p12.5",
+      "p12.6",
+      "p16.3"
+     ]
+    },
+    {
+     "text": "Volume limits: solar and wind-solar hybrid 5% (VL1) and 10% (VL2); wind 10% and 15%.",
+     "basis": [
+      "p16.15"
+     ]
+    },
+    {
+     "text": "Under-injection is charged at 100% of contract rate up to VL1, 110% up to VL2 and 200% beyond; over-injection is paid at 100%, then 90%, then nil, dropping to 25% after 8 consecutive blocks and nil after 12.",
+     "basis": [
+      "p17.4",
+      "p17.5"
+     ]
+    },
+    {
+     "text": "The error formula weights available capacity by X and schedule by 100−X; X steps down from 100 (2026-27) to 90/95, 75/85, 55/65, 30/35 and 0 from 1 April 2031, so errors are measured increasingly against schedule.",
+     "basis": [
+      "p13.2",
+      "p16.9"
+     ]
+    },
+    {
+     "text": "Projects bid on or after 1 January 2027, or otherwise commissioned on or after 1 January 2029, fall under the general-seller rules of the MERC DSM Regulations, 2026; existing sellers stay under these regulations.",
+     "basis": [
+      "p15.3",
+      "p15.4",
+      "p15.5",
+      "p15.6"
+     ]
+    }
+   ],
+   "procurement": [
+    {
+     "text": "For generators without a discom PPA the contract rate is the variable cost of the intra-state marginal generator in that block, capped at Rs 10/kWh; SLDC must publish the generator list and computation.",
+     "basis": [
+      "p13.5"
+     ]
+    },
+    {
+     "text": "At a pooling sub-station with several contracts, the contract rate is the capacity-weighted average.",
+     "basis": [
+      "p13.7"
+     ]
+    },
+    {
+     "text": "SLDC must publish a draft amended Detailed Procedure within 60 days and submit it for approval within 90 days.",
+     "basis": [
+      "p15.9"
+     ]
+    },
+    {
+     "text": "SLDC runs parallel trial accounts for at least three monthly cycles before implementation, and publishes an analysis of the previous 12 months' deviations.",
+     "basis": [
+      "p18.12",
+      "p19.2"
+     ]
+    },
+    {
+     "text": "Default de-pooling is by scheduled generation; another method needs approval by sellers holding 51% of the PSS capacity within six months and stays for at least a year.",
+     "basis": [
+      "p20.5"
+     ]
+    },
+    {
+     "text": "Settlement chain: QCA shares de-pooled data within 2 days of SLDC's bill, sellers pay QCA within 6 days, QCA pays SLDC within 2 days.",
+     "basis": [
+      "p20.8"
+     ]
+    }
+   ],
+   "stakeholders": {
+    "discoms": {
+     "effect": "opportunity",
+     "comment": "Procurers pay on scheduled generation, so forecast error is borne by sellers through the DSM pool.",
+     "basis": [
+      "p12.5",
+      "p16.3"
+     ]
+    },
+    "ci_consumers": {
+     "effect": "mixed",
+     "comment": "Self-consumption by captive wind and solar sellers is also settled on schedule, so captive users carry deviation risk through their QCA.",
+     "basis": [
+      "p16.3"
+     ]
+    },
+    "re_developers": {
+     "effect": "cost",
+     "comment": "Revenue moves from metered to scheduled energy; persistent under-forecasting costs up to 200% of the contract rate and over-injection beyond VL2 earns nothing.",
+     "basis": [
+      "p16.3",
+      "p17.5",
+      "p17.4"
+     ]
+    },
+    "storage": {
+     "effect": "opportunity",
+     "comment": "Co-located BESS gets a 2% (vs 1%) auxiliary-demand threshold and a possible separate volume limit later, which makes firming schedules with storage more valuable.",
+     "basis": [
+      "p18.8",
+      "p17.2"
+     ]
+    },
+    "transmission": {
+     "effect": "mixed",
+     "comment": "SLDC must build a web portal, Detailed Procedure, trial accounts and readiness report; QCAs report weekly meter data by Thursday 00:00.",
+     "basis": [
+      "p15.9",
+      "p19.4",
+      "p19.10"
+     ]
+    }
+   },
+   "open_questions": [
+    "The implementation date itself is not yet notified (not later than 1 April 2028).",
+    "Treatment of curtailment, outages, zero denominators and mixed resources is left to the SLDC Detailed Procedure.",
+    "Distribution-connected sellers' method awaits Grid Coordination Committee recommendations due within six months."
+   ]
+  },
+  "figures": [
+   {
+    "type": "series",
+    "title": "X value for solar and hybrid: weight of available capacity in the error formula",
+    "items": [
+     {
+      "label": "2026-27",
+      "basis": [
+       "p16.9"
+      ],
+      "value": 100
+     },
+     {
+      "label": "2027-28",
+      "basis": [
+       "p16.9"
+      ],
+      "value": 90
+     },
+     {
+      "label": "2028-29",
+      "basis": [
+       "p16.9"
+      ],
+      "value": 75
+     },
+     {
+      "label": "2029-30",
+      "basis": [
+       "p16.9"
+      ],
+      "value": 55
+     },
+     {
+      "label": "2030-31",
+      "basis": [
+       "p16.9"
+      ],
+      "value": 30
+     },
+     {
+      "label": "From 2031-32",
+      "basis": [
+       "p16.9"
+      ],
+      "value": 0
+     }
+    ],
+    "unit": "%",
+    "note": "Wind: 100, 95, 85, 65, 35, 0. Lower X measures error against schedule."
+   },
+   {
+    "type": "bars",
+    "title": "Under-injection charge by deviation band",
+    "items": [
+     {
+      "label": "Up to VL1",
+      "basis": [
+       "p17.5"
+      ],
+      "value": 100
+     },
+     {
+      "label": "VL1 to VL2",
+      "basis": [
+       "p17.5"
+      ],
+      "value": 110
+     },
+     {
+      "label": "Above VL2",
+      "basis": [
+       "p17.5"
+      ],
+      "value": 200
+     }
+    ],
+    "unit": "% of rate",
+    "note": "VL1/VL2: 5%/10% solar and hybrid, 10%/15% wind."
+   }
+  ],
+  "source_url": "https://merc.gov.in/#fsd-second-amendment-2026",
+  "pdf": "/pdf/4a789920c309ec7a.pdf",
+  "source_listing": true
+ },
+ {
+  "id": "merc/grid-interactive-rooftop-renewable-energy-generating-2024",
+  "commission": "merc",
+  "title": "Maharashtra Electricity Regulatory Commission (Grid Interactive Rooftop Renewable Energy Generating Systems) (Second Amendment) Regulations, 2024",
+  "short_title": null,
+  "notified_date": "2024-08-29",
+  "doc_id": "8012c891fa43da119cf961680a57f7cccc5a1bbae06e4e6c7167975a263a67e2",
+  "made_under": [],
+  "reviewer": null,
+  "approved_at": null,
+  "rating": null,
+  "path": "/regulations/merc/grid-interactive-rooftop-renewable-energy-generating-2024",
+  "draft": true,
+  "sample": false,
+  "impact": {
+   "headline": "Housing society or flat owner in Maharashtra? Virtual net metering lets you share one RE plant across members' bills.",
+   "checks": [
+    "Are all participants residential consumers in the same society or apartment association, within one discom's area?",
+    "Is the plant capacity within the sum of each participant's eligible net-metering capacity?",
+    "Was your net metering agreement signed before rooftop solar in Maharashtra reached 5,000 MW?",
+    "Is your system up to 10 kW (deemed accepted, no feasibility study)?"
+   ],
+   "market_note": "This 2024 amendment to MERC's rooftop RE regulations introduces virtual net metering for residential consumers in multi-storied buildings: one RE plant, anywhere in the same discom area, credited to participants' bills in an agreed ratio, with open access charges and losses waived until rooftop solar reaches 5,000 MW. Systems up to 10 kW are deemed accepted.",
+   "key_points": [
+    {
+     "text": "Residential consumers in multi-storied buildings may set up an RE system anywhere in the same discom's area and receive its energy under virtual net metering.",
+     "basis": [
+      "p6.8"
+     ]
+    },
+    {
+     "text": "Societies or apartment associations may pool members, including the common connection, provided total capacity does not exceed the sum of each participant's eligible capacity; they may also set up grid-connected micro-grids with or without storage.",
+     "basis": [
+      "p6.9",
+      "p6.11",
+      "p6.12"
+     ]
+    },
+    {
+     "text": "Generation is credited monthly to each participant in the ratio in the net metering agreement, changeable once a year with two months' notice through a nominated Lead Person.",
+     "basis": [
+      "p6.10",
+      "p7.10",
+      "p8.2"
+     ]
+    },
+    {
+     "text": "Open access charges and losses are waived for virtual net metering until installed rooftop solar in Maharashtra reaches 5,000 MW; agreements signed before then keep the waiver for their validity.",
+     "basis": [
+      "p8.6",
+      "p9.9"
+     ]
+    },
+    {
+     "text": "Applications up to 10 kW complete in all respects are deemed accepted without a feasibility study; larger ones must be studied within 15 days or are presumed feasible.",
+     "basis": [
+      "p8.9",
+      "p8.10"
+     ]
+    }
+   ],
+   "procurement": [
+    {
+     "text": "Discoms must install an additional check meter for gross-metered and virtual net-metered systems.",
+     "basis": [
+      "p7.5"
+     ]
+    },
+    {
+     "text": "Before rejecting an application at a transformer, the discom must give 15 days to cure defects and handle applications in order of seniority.",
+     "basis": [
+      "p7.5",
+      "p7.6"
+     ]
+    },
+    {
+     "text": "Network upgrades needed for rooftop solar follow Supply Code timelines, with the cost included in the discom's annual revenue requirement.",
+     "basis": [
+      "p7.8"
+     ]
+    },
+    {
+     "text": "Model net metering, net billing and gross metering agreements must be published on the discom's web portal.",
+     "basis": [
+      "p8.10"
+     ]
+    }
+   ],
+   "stakeholders": {
+    "discoms": {
+     "effect": "cost",
+     "comment": "Discoms bear check meters and infrastructure upgrades (recovered through the ARR) and lose open access charges on virtual net metering until the 5,000 MW threshold.",
+     "basis": [
+      "p7.5",
+      "p7.8",
+      "p8.6"
+     ]
+    },
+    "ci_consumers": {
+     "effect": "opportunity",
+     "comment": "Residential societies without usable roof space can share an off-site or common plant across members' bills, with open access charges and losses waived for now.",
+     "basis": [
+      "p6.8",
+      "p6.9",
+      "p8.6"
+     ]
+    },
+    "re_developers": {
+     "effect": "opportunity",
+     "comment": "Off-site residential RE projects for societies become possible, with deemed acceptance up to 10 kW.",
+     "basis": [
+      "p6.8",
+      "p8.10"
+     ]
+    }
+   },
+   "open_questions": [
+    "MERC notified new Grid Interactive Rooftop RE System Regulations, 2026 on 21 December 2026; check whether they supersede this amendment.",
+    "How the discom will track the 5,000 MW rooftop threshold and announce when the waiver ends is not stated."
+   ]
+  },
+  "figures": [],
+  "source_url": "https://merc.gov.in/#rooftop-second-amendment-2024",
+  "pdf": "/pdf/8012c891fa43da11.pdf",
+  "source_listing": true
+ }
+]

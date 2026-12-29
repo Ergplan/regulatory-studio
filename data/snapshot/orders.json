@@ -688,6 +688,33 @@
   "sample": false,
   "links": [
    {
+    "type": "interprets",
+    "kind": "clause",
+    "target": "cerc/deviation-settlement-mechanism-related-matters-2024/8(4)",
+    "cited_as": "Regulation 8(4) of the DSM Regulations, 2024",
+    "pid": "p14.10",
+    "excerpt": "The Petitioner’s Project cannot be considered as a generating station based exclusively on wind resource for the purpose of Regulation 8(4) under the DSM Regulations 2024.",
+    "page": 14
+   },
+   {
+    "type": "interprets",
+    "kind": "clause",
+    "target": "cerc/deviation-settlement-mechanism-related-matters-2024/11",
+    "cited_as": "Regulations 11 and 12 of the DSM Regulations, 2024",
+    "pid": "p15.4",
+    "excerpt": "the power to relax or the power to remove difficulty under Regulations 11 and 12 of the DSM Regulations, 2024, respectively, cannot be exercised to create a new category or classification of generating station.",
+    "page": 15
+   },
+   {
+    "type": "interprets",
+    "kind": "clause",
+    "target": "cerc/deviation-settlement-mechanism-related-matters-2024/12",
+    "cited_as": "Regulations 11 and 12 of the DSM Regulations, 2024",
+    "pid": "p15.4",
+    "excerpt": "the power to relax or the power to remove difficulty under Regulations 11 and 12 of the DSM Regulations, 2024, respectively, cannot be exercised to create a new category or classification of generating station.",
+    "page": 15
+   },
+   {
     "type": "applies",
     "kind": "act_section",
     "target": "ea2003/s79",
@@ -1580,6 +1607,42 @@
     "pid": "p10.5",
     "excerpt": "The instant petition has been filed under Section 142 of the Electricity Act, 2003",
     "page": 10
+   },
+   {
+    "type": "interprets",
+    "kind": "clause",
+    "target": "rerc/terms-conditions-green-energy-open-access-2025/31",
+    "cited_as": "Regulation 31 of the GEOA Regulations, 2025 (saving clause)",
+    "pid": "p13.1",
+    "excerpt": "such migration is expressly addressed, recourse to the mutatis mutandis application of the RERC (Open Access) Regulations, 2016, under Regulation 31 of the GEOA Regulations does not arise for this purpose.",
+    "page": 13
+   },
+   {
+    "type": "applies",
+    "kind": "clause",
+    "target": "rerc/terms-conditions-green-energy-open-access-2025/7",
+    "cited_as": "Regulation 7 of the GEOA Regulations, 2025 (treatment for existing consumers)",
+    "pid": "p13.2",
+    "excerpt": "must exercise the prescribed option for conversion and comply with the applicable conditions of the GEOA Regulations, 2025, including the BESS requirement.",
+    "page": 13
+   },
+   {
+    "type": "interprets",
+    "kind": "clause",
+    "target": "rerc/terms-conditions-green-energy-open-access-2025/5",
+    "cited_as": "fourth proviso to Regulation 5(ii) of the RERC (Terms and Conditions for Green Energy Open Access) Regulations, 2025",
+    "pid": "p19.1",
+    "excerpt": "The fourth proviso to Regulation 5(ii) was intended to facilitate additional RE-based captive capacity, subject to the prescribed BESS requirement, and not to confer an entitlement to reduce contract demand merely to obtain a reduction in fixed charges.",
+    "page": 19
+   },
+   {
+    "type": "applies",
+    "kind": "clause",
+    "target": "rerc/terms-conditions-green-energy-open-access-2025/5",
+    "cited_as": "fourth and fifth provisos to Regulation 5(ii) of the GEOA Regulations, 2025",
+    "pid": "p19.3",
+    "excerpt": "The Commission holds that the fourth and fifth provisos to Regulation 5(ii) are unambiguous and that, on a plain reading, the interpretation adopted by the DISCOMs is justified.",
+    "page": 19
    }
   ]
  },
@@ -17340,6 +17403,624 @@
   "commercial": null,
   "summary": "Rosa Power Supply Company Limited owns the 1200 MW Rosa Thermal Power Project. It petitioned the Uttar Pradesh Electricity Regulatory Commission to true up the transmission tariff of its 7.2 km 400 kV dedicated transmission line for FY 2017-18 to FY 2024-25 and to set its tariff for FY 2025-26 to FY 2029-30. Under a 2012 MoU, UPPCL bears the line's transmission charges as determined by the Commission. In an order dated 09.05.2024, the Commission had treated the line as part of the generation business and directed that its cost be merged with the generating station. The petitioner invoked the Commission's removal-of-difficulty powers. The Commission noted three points. First, the line's tariff had always been set separately under transmission tariff regulations. Second, a merger would require revisiting generation tariffs already determined and could cause inconsistencies. Third, the proviso to Regulation 1(3) of the MYT Transmission Regulations, 2025 supports continuity for dedicated lines of existing generators. It decided to determine the tariff under the applicable transmission tariff regulations and admitted the petition. The petitioner must publish a public notice by 26 December 2026. Objections are due by 16 January 2027, and a public hearing is proposed for 21 January 2027.",
   "headline": "UPERC admits Rosa's dedicated-line tariff petition and will set it under transmission tariff rules",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "5e0a59e391ac0cf09da3013866bd80dfcedc8ee98a6e45a98e8c2f63d5986b32",
+  "path": "/orders/aperc/2026/o-p-no-31-of-2026-5e0a59",
+  "commission": "aperc",
+  "doc_type": "order",
+  "title": "Order in the matter of Annual Performance Review of APTRANSCO for FY2025- 26 in O. P. No. 31 of 2026",
+  "case_number": "O. P. No. 31 of 2026",
+  "date": null,
+  "source_url": "https://aperc.gov.in/upload/1798458895_e50ffd7648ba89c95f49.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/5e0a59e391ac0cf0.pdf",
+  "draft": true,
+  "topics": [
+   "transmission-tariff",
+   "arr-true-up"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Transmission Corporation of Andhra Pradesh Ltd. (APTRANSCO)",
+    "role": "petitioner"
+   }
+  ],
+  "issue": "The Commission had to review APTRANSCO's performance in FY 2025-26 against the approved Resource Plan, as required by para (38) of its Order dated 27.06.2024, and decide what corrections and directions were needed.",
+  "outcome": "The Commission disposed of the petition with observations and directions. APTRANSCO must file a transmission resource adequacy plan every year from FY 2027-28, re-phasing the remaining works, and must file performance, scheme-wise and network-loading data. No expenditure or capitalisation was approved, and the request for a public hearing was denied.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Capital expenditure FY 2025-26: approved vs actual",
+    "items": [
+     {
+      "label": "Approved in Resource Plan",
+      "basis": [
+       "p5.11"
+      ],
+      "value": 2098.84,
+      "tag": "approved",
+      "context": true
+     },
+     {
+      "label": "Net approved (after dropped/deferred)",
+      "basis": [
+       "p5.11"
+      ],
+      "value": 2018.84,
+      "tag": "approved",
+      "context": true
+     },
+     {
+      "label": "Actual spend, total",
+      "basis": [
+       "p5.11",
+       "p5.3"
+      ],
+      "value": 1787.69,
+      "tag": "APTRANSCO, provisional"
+     },
+     {
+      "label": "Actual on works scheduled for the year",
+      "basis": [
+       "p5.11",
+       "p9.3"
+      ],
+      "value": 760.92,
+      "tag": "APTRANSCO, provisional"
+     },
+     {
+      "label": "Actual on other works",
+      "basis": [
+       "p5.11",
+       "p9.3"
+      ],
+      "value": 1026.77,
+      "tag": "APTRANSCO, provisional"
+     }
+    ],
+    "unit": "Rs crore",
+    "note": "Actuals are APTRANSCO's provisional figures. The Commission approved no expenditure in this order."
+   },
+   {
+    "type": "bars",
+    "title": "Substations scheduled for FY 2025-26, by status",
+    "items": [
+     {
+      "label": "Scheduled",
+      "basis": [
+       "p10.3"
+      ],
+      "value": 19,
+      "context": true
+     },
+     {
+      "label": "Commissioned",
+      "basis": [
+       "p10.3"
+      ],
+      "value": 1
+     },
+     {
+      "label": "Under execution",
+      "basis": [
+       "p10.3"
+      ],
+      "value": 12
+     },
+     {
+      "label": "Dropped, short-closed or not started",
+      "basis": [
+       "p10.3"
+      ],
+      "value": 6
+     }
+    ],
+    "unit": "substations"
+   },
+   {
+    "type": "bars",
+    "title": "Transmission loss FY 2025-26 against the approved band",
+    "items": [
+     {
+      "label": "Actual loss",
+      "basis": [
+       "p8.8"
+      ],
+      "value": 2.6,
+      "tag": "actual"
+     },
+     {
+      "label": "Approved loss",
+      "basis": [
+       "p2.2",
+       "p10.5"
+      ],
+      "value": 2.75,
+      "tag": "approved",
+      "context": true
+     },
+     {
+      "label": "Band lower limit",
+      "basis": [
+       "p8.8"
+      ],
+      "value": 2.55,
+      "tag": "band limit",
+      "context": true
+     },
+     {
+      "label": "Band upper limit",
+      "basis": [
+       "p8.8"
+      ],
+      "value": 2.95,
+      "tag": "band limit",
+      "context": true
+     },
+     {
+      "label": "Incentive applies below",
+      "basis": [
+       "p8.8"
+      ],
+      "value": 2.45,
+      "tag": "incentive threshold",
+      "context": true
+     }
+    ],
+    "unit": "%"
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "APTRANSCO filed its annual performance review for FY 2025-26, as required by para (38) of the Commission's Order dated 27.06.2024. The Commission said the review is not a true-up: whether the expenditure was prudent is examined only in the true-up proceedings under Regulation No. 5 of 2005. Transmission loss was 2.60%, which is within the 2.55% to 2.95% band, so it earned neither an incentive nor a penalty. Availability was 99.35% against a 99.70% target, and APTRANSCO disclosed it only in its reply to objections. Peak demand was 14,005 MW against 15,600 MW approved, and installed capacity was 4,220 MW below approval. APTRANSCO spent Rs. 1,787.69 crore against Rs. 2,098.84 crore approved, but only Rs. 760.92 crore (36.3% of the approved outlay) went to works scheduled for the year. Only one of 19 scheduled substations was commissioned. The Commission held that the investment schedule must be re-phased to what can realistically be executed. It directed APTRANSCO to file a transmission resource adequacy plan by 30 October each year from FY 2027-28, with the performance review attached. It also directed APTRANSCO to file availability, outage, scheme-wise and network-loading data. Deposit works of Rs. 821.44 crore stay outside the rate base. No expenditure was approved, and the request for a public hearing was denied.",
+  "headline": "APTRANSCO must re-phase transmission investments after spending 36.3% of outlay on scheduled FY2025-26 works",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "32d29e8ec9fa3bf7f095d8caf818106facd2b0023308eeba6b1a6649482047ba",
+  "path": "/orders/aperc/2026/42-of-2026-32d29e",
+  "commission": "aperc",
+  "doc_type": "order",
+  "title": "Common order in O.P. No. 42 of 2026, O.P. No. 43 of 2026 and O.P. No. 44 of 2026 in the matter of performan...",
+  "case_number": "O.P. No. 42 of 2026",
+  "date": null,
+  "source_url": "https://aperc.gov.in/upload/1798458942_1400dbd12b2a7dc89a0d.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/32d29e8ec9fa3bf7.pdf",
+  "draft": true,
+  "topics": [
+   "arr-true-up",
+   "ppa-adoption",
+   "ists-charges",
+   "connectivity-gna",
+   "open-access"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Southern Power Distribution Company of Andhra Pradesh Limited (APSPDCL)",
+    "role": "petitioner"
+   },
+   {
+    "name": "Andhra Pradesh Central Power Distribution Corporation Limited (APCPDCL)",
+    "role": "petitioner"
+   },
+   {
+    "name": "Eastern Power Distribution Company of Andhra Pradesh Limited (APEPDCL)",
+    "role": "petitioner"
+   }
+  ],
+  "issue": "The Commission had to review the three Andhra Pradesh DISCOMs' performance for FY 2025-26 against the approved Resource Plan, covering sales, losses, RPPO and RCO compliance, capital expenditure and capacity additions. It also had to consider their suggested corrections to the Resource Plan for FY 2027-28.",
+  "outcome": "The Commission accepted the reasons for lower sales. It directed APSPDCL to file a loss reduction plan, set rules for meeting RCO shortfalls through RECs at least cost without burden on consumers, and moved Resource Plan corrections to annual Resource Adequacy filings. It refused a public hearing and disposed of the petitions.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "APSPDCL distribution losses, FY 2025-26: approved and actual by voltage",
+    "items": [
+     {
+      "label": "LT approved",
+      "basis": [
+       "p5.15"
+      ],
+      "value": 4.12,
+      "tag": "approved",
+      "context": true
+     },
+     {
+      "label": "LT actual",
+      "basis": [
+       "p5.15"
+      ],
+      "value": 4.42,
+      "tag": "actual (as filed)"
+     },
+     {
+      "label": "11 kV approved",
+      "basis": [
+       "p5.15"
+      ],
+      "value": 3.05,
+      "tag": "approved",
+      "context": true
+     },
+     {
+      "label": "11 kV actual",
+      "basis": [
+       "p5.15"
+      ],
+      "value": 3.78,
+      "tag": "actual (as filed)"
+     },
+     {
+      "label": "33 kV approved",
+      "basis": [
+       "p5.15"
+      ],
+      "value": 2.98,
+      "tag": "approved",
+      "context": true
+     },
+     {
+      "label": "33 kV actual",
+      "basis": [
+       "p5.15"
+      ],
+      "value": 3.3,
+      "tag": "actual (as filed)"
+     }
+    ],
+    "unit": "%",
+    "note": "Actual figures are as filed by APSPDCL. It exceeded the approved level at all three voltages."
+   },
+   {
+    "type": "bars",
+    "title": "RCO shortfall for FY 2025-26 by DISCOM",
+    "items": [
+     {
+      "label": "APSPDCL",
+      "basis": [
+       "p15.18"
+      ],
+      "value": 1767.209
+     },
+     {
+      "label": "APCPDCL",
+      "basis": [
+       "p15.18"
+      ],
+      "value": 753.218
+     },
+     {
+      "label": "APEPDCL",
+      "basis": [
+       "p15.18"
+      ],
+      "value": 1463.863
+     }
+    ],
+    "unit": "MU",
+    "note": "From the Commission's Table 11. The 33.01% RCO target is set by the Ministry of Power."
+   },
+   {
+    "type": "bars",
+    "title": "Total energy sales (LT + HT), FY 2025-26: approved and actual",
+    "items": [
+     {
+      "label": "APSPDCL approved",
+      "basis": [
+       "p4.6"
+      ],
+      "value": 29729,
+      "tag": "approved",
+      "context": true
+     },
+     {
+      "label": "APSPDCL actual",
+      "basis": [
+       "p4.6"
+      ],
+      "value": 28679,
+      "tag": "actual (as filed)"
+     },
+     {
+      "label": "APCPDCL approved",
+      "basis": [
+       "p4.6"
+      ],
+      "value": 16193,
+      "tag": "approved",
+      "context": true
+     },
+     {
+      "label": "APCPDCL actual",
+      "basis": [
+       "p4.6"
+      ],
+      "value": 15588,
+      "tag": "actual (as filed)"
+     },
+     {
+      "label": "APEPDCL approved",
+      "basis": [
+       "p4.6"
+      ],
+      "value": 29939,
+      "tag": "approved",
+      "context": true
+     },
+     {
+      "label": "APEPDCL actual",
+      "basis": [
+       "p4.6"
+      ],
+      "value": 26618,
+      "tag": "actual (as filed)"
+     }
+    ],
+    "unit": "MU",
+    "note": "Actual sales are as filed by the DISCOMs."
+   },
+   {
+    "type": "flow",
+    "title": "Order in which a DISCOM must meet an RCO shortfall",
+    "items": [
+     {
+      "label": "Actual RE consumption",
+      "basis": [
+       "p16.4"
+      ],
+      "detail": "First, from actual RE consumption, using fungibility among the Wind, Hydro and Other RE components"
+     },
+     {
+      "label": "Own RECs",
+      "basis": [
+       "p16.4"
+      ],
+      "detail": "Next, from the DISCOM's own RECs"
+     },
+     {
+      "label": "Buy RECs from another AP DISCOM",
+      "basis": [
+       "p16.4",
+       "p16.5"
+      ],
+      "detail": "Next, by buying surplus RECs from another AP DISCOM. No DISCOM may sell RECs outside the State while another AP DISCOM has a shortfall for the same year."
+     },
+     {
+      "label": "Power exchanges",
+      "basis": [
+       "p16.4"
+      ],
+      "detail": "Only then from the power exchanges, with the Commission's prior approval"
+     },
+     {
+      "label": "Penalty for late compliance",
+      "basis": [
+       "p17.2"
+      ],
+      "detail": "Any penalty or added cost from failing to comply on time is not passed on to consumers",
+      "otherwise": "unless the Commission specifically approves it"
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "APSPDCL, APCPDCL and APEPDCL filed reviews of their FY 2025-26 performance against the Resource Plan, with suggested corrections for FY 2027-28, as directed in the Commission's order of 27.06.2024. All three sold less energy than approved. The Commission accepted the reasons given as largely beyond their control: weather, rooftop solar, HT consumers moving to open access and captive generation, and lower consumption by energy-intensive industries. It said the variations will be corrected in the Retail Supply Tariff Order for FY 2027-28. APSPDCL's losses exceeded approved levels at all voltages without explanation, so it must file a voltage-wise loss reduction plan within three months. All three DISCOMs exceeded the 22% RPPO target but fell short of the 33.01% RCO target. The Commission held that they must meet the higher of the two. The REC retention and inter-DISCOM purchases it permitted cover the shortfall, subject to redemption. It set an order of compliance options, a price for REC transfers between DISCOMs and a quarterly REC ledger. Penalties for late RCO compliance cannot be passed to consumers without its approval. Corrections to the Resource Plan will be examined in annual Resource Adequacy filings under Regulation No. 4 of 2026. It refused a public hearing and disposed of the petitions.",
+  "headline": "Andhra Pradesh DISCOMs' RCO shortfall covered by RECs; late-compliance penalties kept off consumers",
+  "reviewed_by": null,
+  "approved_at": null,
+  "revised_at": null,
+  "language": "en",
+  "sample": false,
+  "links": []
+ },
+ {
+  "id": "495d47cbfa17140f1bf4ee49ad8a378d182ad250881934761f6f423b9bbb8199",
+  "path": "/orders/aperc/2026/47-of-2026-495d47",
+  "commission": "aperc",
+  "doc_type": "order",
+  "title": "Order in the matter of the Annual Performance Petition of APGENCO for FY 2025-26 in O.P. No. 47 of 2026",
+  "case_number": "O.P. No. 47 of 2026",
+  "date": null,
+  "source_url": "https://aperc.gov.in/upload/1798458863_eeeb4f03405acaf28f3e.pdf",
+  "source_listing": false,
+  "pdf": "/pdf/495d47cbfa17140f.pdf",
+  "draft": true,
+  "topics": [
+   "generation-tariff",
+   "arr-true-up"
+  ],
+  "significance": 3,
+  "parties": [
+   {
+    "name": "Andhra Pradesh Power Generation Corporation Limited (APGENCO)",
+    "role": "petitioner"
+   }
+  ],
+  "issue": "Whether, after a prudence check of APGENCO's actual FY 2025-26 performance against the MYT norms, the Commission should reset each station's variable cost ceiling for FY 2026-27 to the audited variable cost of FY 2025-26.",
+  "outcome": "The Commission refused to reset the ceilings because nine months of FY 2026-27 had elapsed. It left the amount billed above the FY 2025-26 ceilings to be decided in O.P. No. 61 of 2026, issued consolidated directions to APGENCO and disposed of the petition.",
+  "impact": null,
+  "rating": null,
+  "figures": [
+   {
+    "type": "bars",
+    "title": "Dr MVR RTPP: approved variable cost ceiling and average FCA rate billed, FY 2025-26",
+    "items": [
+     {
+      "label": "RTPP Stages I, II and III: ceiling",
+      "basis": [
+       "p4.9",
+       "p4.4"
+      ],
+      "value": 4.4,
+      "tag": "approved ceiling",
+      "context": true
+     },
+     {
+      "label": "RTPP Stages I, II and III: billed",
+      "basis": [
+       "p4.9",
+       "p4.4"
+      ],
+      "value": 4.57,
+      "tag": "average FCA billed"
+     },
+     {
+      "label": "RTPP Stage-IV: ceiling",
+      "basis": [
+       "p4.9",
+       "p4.4"
+      ],
+      "value": 4.1,
+      "tag": "approved ceiling",
+      "context": true
+     },
+     {
+      "label": "RTPP Stage-IV: billed",
+      "basis": [
+       "p4.9",
+       "p4.4"
+      ],
+      "value": 4.28,
+      "tag": "average FCA billed"
+     }
+    ],
+    "unit": "Rs/kWh",
+    "note": "Commission's Table 2. This order approves none of the amount billed above the ceiling; it will be decided in O.P. No. 61 of 2026."
+   },
+   {
+    "type": "bars",
+    "title": "Actual plant availability factor (PAF) by thermal station, FY 2025-26, with each norm",
+    "items": [
+     {
+      "label": "Dr NTTPS Units 1–6 (norm 80)",
+      "basis": [
+       "p2.18"
+      ],
+      "value": 72.17
+     },
+     {
+      "label": "Dr NTTPS-IV (norm 80)",
+      "basis": [
+       "p2.18"
+      ],
+      "value": 79.09
+     },
+     {
+      "label": "Dr NTTPS-V (norm 85)",
+      "basis": [
+       "p2.18"
+      ],
+      "value": 60.93
+     },
+     {
+      "label": "Dr MVR RTPP Stage-I (norm 80)",
+      "basis": [
+       "p2.18"
+      ],
+      "value": 72.01
+     },
+     {
+      "label": "Dr MVR RTPP Stage-II (norm 80)",
+      "basis": [
+       "p3.15",
+       "p8.3"
+      ],
+      "value": 85.21
+     },
+     {
+      "label": "Dr MVR RTPP Stage-III (norm 80)",
+      "basis": [
+       "p3.15"
+      ],
+      "value": 76.89
+     },
+     {
+      "label": "Dr MVR RTPP Stage-IV (norm 85)",
+      "basis": [
+       "p3.15"
+      ],
+      "value": 73.48
+     }
+    ],
+    "unit": "%",
+    "note": "Figures are from APGENCO's Annexures 1 and 2, which the Commission relied on. The norm for each station is shown in brackets."
+   },
+   {
+    "type": "timeline",
+    "title": "O.P. No. 47 of 2026: proceedings and the Stage-V rotor warranty date",
+    "items": [
+     {
+      "label": "APGENCO files the petition",
+      "basis": [
+       "p1.10"
+      ],
+      "start": "2026-10-27"
+     },
+     {
+      "label": "Public notice to deadline for objections",
+      "basis": [
+       "p1.12"
+      ],
+      "start": "2026-11-04",
+      "end": "2026-11-19"
+     },
+     {
+      "label": "APGENCO files replies to objections",
+      "basis": [
+       "p1.12"
+      ],
+      "start": "2026-12-07"
+     },
+     {
+      "label": "Order issued",
+      "basis": [
+       "p1.4"
+      ],
+      "start": "2026-12-24"
+     },
+     {
+      "label": "BHEL warranty on the Stage-V rotor ends",
+      "basis": [
+       "p10.1",
+       "p13.1"
+      ],
+      "start": "2027-03-31"
+     }
+    ]
+   }
+  ],
+  "checked": {
+   "reviewers": 2,
+   "numbers": true
+  },
+  "commercial": null,
+  "summary": "APGENCO filed its annual performance petition for FY 2025-26 under the Commission's Multi-Year Tariff Orders. It sought a prudence check of its thermal, hydel and solar stations and asked that each station's variable cost ceiling for FY 2026-27 be reset to its audited FY 2025-26 variable cost. The Commission found that only RTPP Stage-II met its availability norm and only Dr NTTPS-IV met its APC norm. Every station except Dr NTTPS-IV exceeded its heat-rate norm. It accepted that backing down affects old 210 MW units, but held that coal quality, coal feeding and auxiliary constraints are within APGENCO's sphere of management. It refused to reset the ceilings because nine months of FY 2026-27 have elapsed. The Rs. 140.10 crore billed above the ceilings, of which Rs. 139.64 crore relates to Dr MVR RTPP, will be decided in O.P. No. 61 of 2026, and this order approves none of it. Finding repeated partial compliance with earlier directions, the Commission issued consolidated directions covering boiler tube leaks, the Stage-V rotor failure, coal quality, a coal-handling audit, the 15-day coal stock direction and flexible operation. It declined a public hearing and disposed of the petition.",
+  "headline": "APERC refuses APGENCO's plea to reset FY 2026-27 variable cost ceilings to actual costs",
   "reviewed_by": null,
   "approved_at": null,
   "revised_at": null,
